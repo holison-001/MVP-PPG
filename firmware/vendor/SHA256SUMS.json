@@ -1,0 +1,50 @@
+[
+  {
+    "path": "cmsis/Include/cmsis_compiler.h",
+    "sha256": "b51963d271c1571ca3463654c76aa7ea50c4eac5d0a2710df10414ac64d9e0f8"
+  },
+  {
+    "path": "cmsis/Include/cmsis_gcc.h",
+    "sha256": "43bfd1fe69fbbc2ca70aaf7d43cc3e20f16e0c7f66e1bdef9b51af6dc14b2617"
+  },
+  {
+    "path": "cmsis/Include/cmsis_version.h",
+    "sha256": "184c19fd3ee73632edf35a0b4d49cd48be75fbf49e6ccb19d9db05fa83bea4b3"
+  },
+  {
+    "path": "cmsis/Include/core_cm0plus.h",
+    "sha256": "a09fa9c6b8b21d1920bce15b98aa56182b027e9278cca0b154812bac2aea3cfa"
+  },
+  {
+    "path": "cmsis/Include/mpu_armv7.h",
+    "sha256": "29206b52ee02290ed6f5a5415ebd4187de802cf176d9b3cb844390d8e5571372"
+  },
+  {
+    "path": "cmsis/LICENSE.txt",
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "path": "stm32c0/Include/stm32c011xx.h",
+    "sha256": "30bb4ccb5a560228684041d7968788407e12be8fdd44da4c8b2f2ead3147be3a"
+  },
+  {
+    "path": "stm32c0/Include/stm32c0xx.h",
+    "sha256": "c71d6090e31d69fd0b6f4008c34bee31480be7554970eb28f3c4da1a1457d4ca"
+  },
+  {
+    "path": "stm32c0/Include/system_stm32c0xx.h",
+    "sha256": "d64e9f7d68d622e037bba98eabbf03b4083814dfdecd091c1beebc616b94cfa0"
+  },
+  {
+    "path": "stm32c0/LICENSE.md",
+    "sha256": "eed2371e9f6cd0bdfd7ffa3151931c7c904a14e9faa1524af34e62fa17bc135b"
+  },
+  {
+    "path": "stm32c0/Source/startup_stm32c011xx.s",
+    "sha256": "a7a86ca405636f94680f8c69b366fb2eb6360cf6620e65db64fa43a1850d9c47"
+  },
+  {
+    "path": "stm32c0/Source/system_stm32c0xx.c",
+    "sha256": "ef7b2cb68648a83b658e6d7471e862d71701e63d640468c2d2930211f6ed490e"
+  }
+]
