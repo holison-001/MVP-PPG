@@ -6261,7 +6261,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm"
+		(property "Footprint" "SleepBud:MCP1703A_MC_DFN8_3x2mm_P0.5mm"
 			(at 81.28 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -6385,7 +6385,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm"
+		(property "Footprint" "SleepBud:MCP1703A_MC_DFN8_3x2mm_P0.5mm"
 			(at 81.28 248.92 0)
 			(hide yes)
 			(show_name no)

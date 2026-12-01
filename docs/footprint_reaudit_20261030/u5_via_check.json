@@ -1,0 +1,25 @@
+{
+  "date_kst": "2026-10-30T20:37:21",
+  "source_board_sha256": "d08114116627216c4faf02b03e067e9aa3ccc1bb5c4b4610bc459989487d2610",
+  "via_uuid": "5b5ac3f3-b7a1-4f21-8dd1-9f7a1ec4ee17",
+  "via_center_mm": [
+    24.0901,
+    21.2901
+  ],
+  "via_net": "GND",
+  "via_diameter_mm": 0.5,
+  "drill_mm": 0.25,
+  "IsTented_B_Mask": true,
+  "ep_mask_expansion_mm": 0.025,
+  "ep_copper_to_drill_mm": 0.005238462492840305,
+  "ep_paste_to_drill_mm": 0.0802377432393938,
+  "ep_mask_opening_drill_overlap_mm2": 0.0018074339162113939,
+  "mask_intrusion_depth_mm": 0.019761537507159695,
+  "ep_copper_via_annulus_overlap_mm2": 0.036100631026319524,
+  "classification": "풋프린트 패키지 치수 오류와 별개인 조립·제조 여유 문제",
+  "finding": "비아 자체는 B.Mask 텐팅 상태지만 인접 U5 EP의 마스크 개구가 드릴 홀 일부와 겹친다. 비아 텐팅 플래그만으로 이 홀의 마스크 덮임을 보증할 수 없다. EP 페이스트 개구 자체와 홀은 떨어져 있다.",
+  "judgement": "기하학적 마스크 개구/홀 겹침이 확인되어 제조 준비 완료로 무조건 통과시킬 항목은 아니다. 비아 이동 또는 승인된 충전/캡핑 공정을 검토해야 한다. 실제 납땜 흡입이나 불량 발생은 실물 시험 전 미확정이다.",
+  "minimum_geometric_separation_move_mm": 0.019761537507159695,
+  "limits": "필름 등록·드릴 위치·도금·솔더마스크 공정 공차 및 실장 위치 오차는 미포함. 최소 이동량은 겹침을 없애는 수학적 값일 뿐 제조 권장 여유가 아니다.",
+  "method": "현재 PCB 실제 EP 사각형과 유효 마스크확장 .025 mm를 적용한 개구, 0.25 mm 드릴 원, 4개 EP 페이스트 창 사이의 평면 거리·교차를 독립 계산. 원본 변경 없음."
+}

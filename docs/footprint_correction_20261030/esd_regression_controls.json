@@ -1,0 +1,315 @@
+{
+  "ok": true,
+  "source": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\backups\\U4_U5_before_footprint_fix_20261030_130606\\kicad\\ppg_pcb_v08.kicad_pcb",
+  "source_sha256": "d8ab57b499b6bec9f0e7d4ffc6dcf7341c4ac6b95dc3e1944c301da4cf5201eb",
+  "source_unchanged": true,
+  "positive_real_board": {
+    "ok": true,
+    "board_sha256": "d8ab57b499b6bec9f0e7d4ffc6dcf7341c4ac6b95dc3e1944c301da4cf5201eb",
+    "checked_paths": 3,
+    "required_paths": 3,
+    "error_count": 0,
+    "checks": {
+      "D6.1": {
+        "net": "/SWDIO",
+        "source": "J7.1",
+        "target": "U2.16",
+        "normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "5f17de3d-aede-4855-b5be-18ae5acf4a9d",
+            "a855db34-2e7b-4ecc-a2be-9db1fc7525f6"
+          ],
+          "source_via_count": 2,
+          "connected_item_count": 19
+        },
+        "geometric_normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "5f17de3d-aede-4855-b5be-18ae5acf4a9d",
+            "a855db34-2e7b-4ecc-a2be-9db1fc7525f6"
+          ],
+          "source_via_count": 2,
+          "connected_item_count": 19,
+          "polygon_node_count": 29,
+          "reached_polygon_node_count": 29
+        },
+        "without_TVS_signal_pad_copper": {
+          "source_found": true,
+          "source_reaches_IC": false,
+          "source_reaches_vias": [],
+          "source_via_count": 0,
+          "connected_item_count": 2,
+          "polygon_node_count": 28,
+          "reached_polygon_node_count": 2
+        },
+        "cut_method": "실제 TVS 랜드 영역을 같은 층의 모든 신호 구리에서 제거",
+        "TVS_landing_is_required_for_IC_path": true,
+        "no_via_before_TVS": true,
+        "no_via_before_TVS_required": true,
+        "entry_via_policy": "none"
+      },
+      "D7.1": {
+        "net": "/SWCLK",
+        "source": "J8.1",
+        "target": "U2.17",
+        "normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "41807256-542f-4e11-af12-f879e81dd8d3",
+            "91840650-4d9d-4f4e-8848-1688b00d7766"
+          ],
+          "source_via_count": 2,
+          "connected_item_count": 17
+        },
+        "geometric_normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "41807256-542f-4e11-af12-f879e81dd8d3",
+            "91840650-4d9d-4f4e-8848-1688b00d7766"
+          ],
+          "source_via_count": 2,
+          "connected_item_count": 17,
+          "polygon_node_count": 27,
+          "reached_polygon_node_count": 27
+        },
+        "without_TVS_signal_pad_copper": {
+          "source_found": true,
+          "source_reaches_IC": false,
+          "source_reaches_vias": [],
+          "source_via_count": 0,
+          "connected_item_count": 2,
+          "polygon_node_count": 26,
+          "reached_polygon_node_count": 2
+        },
+        "cut_method": "실제 TVS 랜드 영역을 같은 층의 모든 신호 구리에서 제거",
+        "TVS_landing_is_required_for_IC_path": true,
+        "no_via_before_TVS": true,
+        "no_via_before_TVS_required": true,
+        "entry_via_policy": "none"
+      },
+      "D8.1": {
+        "net": "/NRST",
+        "source": "J9.1",
+        "target": "U2.4",
+        "normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "14293515-030e-40be-aa53-bf1b8f4e4967"
+          ],
+          "source_via_count": 1,
+          "connected_item_count": 22
+        },
+        "geometric_normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "14293515-030e-40be-aa53-bf1b8f4e4967"
+          ],
+          "source_via_count": 1,
+          "connected_item_count": 22,
+          "polygon_node_count": 27,
+          "reached_polygon_node_count": 27
+        },
+        "without_TVS_signal_pad_copper": {
+          "source_found": true,
+          "source_reaches_IC": false,
+          "source_reaches_vias": [
+            "14293515-030e-40be-aa53-bf1b8f4e4967"
+          ],
+          "source_via_count": 1,
+          "connected_item_count": 11,
+          "polygon_node_count": 26,
+          "reached_polygon_node_count": 16
+        },
+        "cut_method": "실제 TVS 랜드 영역을 같은 층의 모든 신호 구리에서 제거",
+        "TVS_landing_is_required_for_IC_path": true,
+        "no_via_before_TVS": false,
+        "no_via_before_TVS_required": false,
+        "entry_via_policy": "allowed: D8 is on B.Cu"
+      }
+    },
+    "errors": [],
+    "method": "KiCad 도형 차집합으로 TVS 랜드 영역을 제거한 다층 구리 연결망 검사. ESD 과도 응답 해석은 아님.",
+    "polygon_error_mm": 3e-06,
+    "contact_tolerance_mm": 5e-06
+  },
+  "synthetic_controls": {
+    "normal": {
+      "source_found": true,
+      "source_reaches_IC": true,
+      "source_reaches_vias": [],
+      "source_via_count": 0,
+      "connected_item_count": 4
+    },
+    "continuous_track_cut": {
+      "source_found": true,
+      "source_reaches_IC": false,
+      "source_reaches_vias": [],
+      "source_via_count": 0,
+      "connected_item_count": 2,
+      "polygon_node_count": 4,
+      "reached_polygon_node_count": 2
+    },
+    "side_bypass_cut": {
+      "source_found": true,
+      "source_reaches_IC": true,
+      "source_reaches_vias": [],
+      "source_via_count": 0,
+      "connected_item_count": 6,
+      "polygon_node_count": 7,
+      "reached_polygon_node_count": 7
+    }
+  },
+  "negative_real_board_with_bypass": {
+    "ok": false,
+    "board_sha256": "b73b38e9fadcf8bd5a1711632a1faac1bd9c1d1c43dd527b1e8137a241dd4c4b",
+    "checked_paths": 3,
+    "required_paths": 3,
+    "error_count": 1,
+    "checks": {
+      "D6.1": {
+        "net": "/SWDIO",
+        "source": "J7.1",
+        "target": "U2.16",
+        "normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "5f17de3d-aede-4855-b5be-18ae5acf4a9d",
+            "a855db34-2e7b-4ecc-a2be-9db1fc7525f6"
+          ],
+          "source_via_count": 2,
+          "connected_item_count": 19
+        },
+        "geometric_normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "5f17de3d-aede-4855-b5be-18ae5acf4a9d",
+            "a855db34-2e7b-4ecc-a2be-9db1fc7525f6"
+          ],
+          "source_via_count": 2,
+          "connected_item_count": 19,
+          "polygon_node_count": 29,
+          "reached_polygon_node_count": 29
+        },
+        "without_TVS_signal_pad_copper": {
+          "source_found": true,
+          "source_reaches_IC": false,
+          "source_reaches_vias": [],
+          "source_via_count": 0,
+          "connected_item_count": 2,
+          "polygon_node_count": 28,
+          "reached_polygon_node_count": 2
+        },
+        "cut_method": "실제 TVS 랜드 영역을 같은 층의 모든 신호 구리에서 제거",
+        "TVS_landing_is_required_for_IC_path": true,
+        "no_via_before_TVS": true,
+        "no_via_before_TVS_required": true,
+        "entry_via_policy": "none"
+      },
+      "D7.1": {
+        "net": "/SWCLK",
+        "source": "J8.1",
+        "target": "U2.17",
+        "normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "41807256-542f-4e11-af12-f879e81dd8d3",
+            "91840650-4d9d-4f4e-8848-1688b00d7766"
+          ],
+          "source_via_count": 2,
+          "connected_item_count": 17
+        },
+        "geometric_normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "41807256-542f-4e11-af12-f879e81dd8d3",
+            "91840650-4d9d-4f4e-8848-1688b00d7766"
+          ],
+          "source_via_count": 2,
+          "connected_item_count": 17,
+          "polygon_node_count": 27,
+          "reached_polygon_node_count": 27
+        },
+        "without_TVS_signal_pad_copper": {
+          "source_found": true,
+          "source_reaches_IC": false,
+          "source_reaches_vias": [],
+          "source_via_count": 0,
+          "connected_item_count": 2,
+          "polygon_node_count": 26,
+          "reached_polygon_node_count": 2
+        },
+        "cut_method": "실제 TVS 랜드 영역을 같은 층의 모든 신호 구리에서 제거",
+        "TVS_landing_is_required_for_IC_path": true,
+        "no_via_before_TVS": true,
+        "no_via_before_TVS_required": true,
+        "entry_via_policy": "none"
+      },
+      "D8.1": {
+        "net": "/NRST",
+        "source": "J9.1",
+        "target": "U2.4",
+        "normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "14293515-030e-40be-aa53-bf1b8f4e4967",
+            "a179e168-0ad5-4c4b-8303-9c00ec5861b5"
+          ],
+          "source_via_count": 2,
+          "connected_item_count": 24
+        },
+        "geometric_normal": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "14293515-030e-40be-aa53-bf1b8f4e4967",
+            "a179e168-0ad5-4c4b-8303-9c00ec5861b5"
+          ],
+          "source_via_count": 2,
+          "connected_item_count": 24,
+          "polygon_node_count": 34,
+          "reached_polygon_node_count": 34
+        },
+        "without_TVS_signal_pad_copper": {
+          "source_found": true,
+          "source_reaches_IC": true,
+          "source_reaches_vias": [
+            "14293515-030e-40be-aa53-bf1b8f4e4967",
+            "a179e168-0ad5-4c4b-8303-9c00ec5861b5"
+          ],
+          "source_via_count": 2,
+          "connected_item_count": 23,
+          "polygon_node_count": 33,
+          "reached_polygon_node_count": 33
+        },
+        "cut_method": "실제 TVS 랜드 영역을 같은 층의 모든 신호 구리에서 제거",
+        "TVS_landing_is_required_for_IC_path": false,
+        "no_via_before_TVS": false,
+        "no_via_before_TVS_required": false,
+        "entry_via_policy": "allowed: D8 is on B.Cu"
+      }
+    },
+    "errors": [
+      {
+        "code": "ESD_TVS_PAD_BYPASS",
+        "message": "J9.1 reaches U2.4 without D8.1 copper",
+        "TVS_signal_pad": "D8.1"
+      }
+    ],
+    "method": "KiCad 도형 차집합으로 TVS 랜드 영역을 제거한 다층 구리 연결망 검사. ESD 과도 응답 해석은 아님.",
+    "polygon_error_mm": 3e-06,
+    "contact_tolerance_mm": 5e-06
+  },
+  "note": "음성 대조군은 임시 사본에만 추가하고 삭제했다. 원본 회로·배선은 수정하지 않았다."
+}

@@ -1,0 +1,419 @@
+{
+  "작성일시": "2026-10-30T13:13:18.478358+09:00",
+  "범위": "U4/U5용 제조사 MCP1703A /MC 패키지와 라이브러리 치수 검증. PCB 배선/현물 검사 결과와 별개.",
+  "부품": {
+    "U4": "MCP1703A-5002E/MC",
+    "U5": "MCP1703A-3302E/MC"
+  },
+  "제조사원문": {
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1703-Data-Sheet-DS20005122.pdf",
+    "document": "DS20005122C",
+    "패키지도면": "C04-123 Rev E, 페이지 29–30",
+    "권장랜드": "C04-2123 Rev E, 페이지 31",
+    "핀표": "페이지 12",
+    "확인방법": "2026-10-30 공식 URL 문서 확인 및 저장된 원문 페이지 12/29/30/31 시각 대조. 추가 URL 재호출 1회 시간초과; 저장 원문을 사용함.",
+    "local_copy": "C:\\Users\\LAPTOP\\AppData\\Local\\Temp\\ppg_ldo_candidates_20261029\\mcp1703a_C.pdf",
+    "sha256": "6fdfc2f20167c7292c92c9c4c8003fd4d8615e0f2f90e224e1e10dce6ed65b5f"
+  },
+  "좌표기준": {
+    "설명": "제조사 상면도/권장랜드를 시계방향 90도 회전해 KiCad F.Cu의 핀1을 왼쪽 위에 둠. 제조사 상면도의 핀1은 왼쪽 아래, 하면도는 왼쪽 위임. 원도 표기 2×3은 정규화 후 X3×Y2가 되며 다른 패키지로 바뀐 것이 아님.",
+    "핀1_정규화_mm": [
+      -1.5,
+      -0.75
+    ],
+    "핀8_정규화_mm": [
+      1.5,
+      -0.75
+    ],
+    "핀순서_왼쪽_위에서아래": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "핀순서_오른쪽_위에서아래": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "B_Cu_0도_설명": "KiCad 상면 투영에서 y축 부호가 반전되므로 핀1(-1.5,+0.75), 핀8(+1.5,+0.75). 부품을 실제 바닥면에서 보면 상면 라이브러리와 같은 핀 방향임."
+  },
+  "실제패키지금속공차_mm": {
+    "body_X": 3.0,
+    "body_Y": 2.0,
+    "pitch": 0.5,
+    "height_min_nom_max": [
+      0.8,
+      0.9,
+      1.0
+    ],
+    "exposed_metal_X_min_max": [
+      1.5,
+      1.75
+    ],
+    "exposed_metal_Y_min_max": [
+      1.3,
+      1.55
+    ],
+    "terminal_width_min_nom_max": [
+      0.2,
+      0.25,
+      0.3
+    ],
+    "terminal_length_min_nom_max": [
+      0.3,
+      0.4,
+      0.5
+    ],
+    "terminal_inner_abs_X_envelope": [
+      1.0,
+      1.2
+    ],
+    "terminal_to_EP_K_min": 0.2,
+    "주의": "공차 범위는 실제 부품 금속, 아래 권장랜드는 PCB 동박이다. 각 치수의 독립 최대치를 겹친 외접영역은 보수적 검사이며 K 최소 0.20 조건을 만족하지 않는 극단 조합을 실제 패키지로 단정하지 않는다. 노출 타이바 가능성을 제조사가 언급하므로 패키지 아래 타 신호 배선을 피한다."
+  },
+  "권장PCB랜드_mm": {
+    "pins_1_to_8_size": [
+      0.85,
+      0.3
+    ],
+    "shape": "oval",
+    "row_center_abs_X": 1.5,
+    "row_center_spacing": 3.0,
+    "pitch": 0.5,
+    "EP9_size": [
+      1.75,
+      1.55
+    ],
+    "EP9_shape": "rect",
+    "minimum_pin_to_EP_copper_gap": 0.2,
+    "minimum_adjacent_pin_copper_gap": 0.2,
+    "참고": "제조사 표에서 접점 X1/Y1 및 센터패드 X2/Y2는 최대값으로 표시됨. 본 라이브러리는 이 권장값으로 구성."
+  },
+  "핀기능": {
+    "1": "VOUT",
+    "2": "NC",
+    "3": "NC",
+    "4": "GND/VSS",
+    "5": "NC",
+    "6": "NC",
+    "7": "NC",
+    "8": "VIN",
+    "9": "EP/GND/VSS"
+  },
+  "EP접지": "제조사 페이지12에서 EP는 내부 VSS 접속이며 PCB에서도 VSS에 반드시 접속하도록 지시함. EP9는 GND로 연결해야 한다.",
+  "마스크_페이스트_조립영역": {
+    "근거구분": "다음 마스크·페이스트·조립영역은 프로젝트 조립 설계값이며 제조사 필수값이라고 주장하지 않는다.",
+    "mask_expansion_mm": 0.025,
+    "minimum_mask_web_mm": 0.15,
+    "EP_paste_aperture_count": 4,
+    "EP_paste_aperture_size_mm": [
+      0.7,
+      0.6
+    ],
+    "EP_paste_aperture_centers_mm": [
+      [
+        -0.45,
+        -0.4
+      ],
+      [
+        0.45,
+        -0.4
+      ],
+      [
+        -0.45,
+        0.4
+      ],
+      [
+        0.45,
+        0.4
+      ]
+    ],
+    "EP_paste_coverage_percent": 61.935483870967744,
+    "EP_paste_internal_web_mm": 0.2,
+    "EP_paste_edge_inset_mm": 0.075,
+    "courtyard_bounds_mm": [
+      -2.2,
+      -1.25,
+      2.2,
+      1.25
+    ],
+    "courtyard_margin_beyond_copper_X_mm": 0.275,
+    "courtyard_margin_beyond_body_Y_mm": 0.25,
+    "silkscreen_minimum_mask_clearance_mm": 0.155,
+    "thermal_via": "제조사의 선택 열비아 예시는 지름0.30/피치1.00mm이며 필수 아님. 라이브러리에 고정 비아를 넣지 않음. 실제 보드는 프로젝트 기본 드릴0.25mm 규칙으로 부모 작업에서 별도 검증."
+  },
+  "전기적범위": {
+    "input_operating_range_V": [
+      2.7,
+      16.0
+    ],
+    "fixed_output_selected_V": [
+      5.0,
+      3.3
+    ],
+    "rated_output_current_mA": 250,
+    "U4_입력_출력_V": [
+      9,
+      5
+    ],
+    "U5_입력_출력_V": [
+      5,
+      3.3
+    ],
+    "비고": "9V 입력은 입력정격 안에 있음. 본 패키지 검사만으로 실제 소비전류·발열·현물 쇼트 원인을 보증하지 않음."
+  },
+  "변경기록": {
+    "기존오류풋프린트": "Package_DFN_QFN:DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm",
+    "수정풋프린트": "SleepBud:MCP1703A_MC_DFN8_3x2mm_P0.5mm",
+    "작성파일": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\SleepBud.pretty\\MCP1703A_MC_DFN8_3x2mm_P0.5mm.kicad_mod",
+    "복원출처": "docs/footprint_audit_20261029/historical_correction_evidence/MCP1703A_MC_DFN8_3x2mm_P0.5mm.kicad_mod",
+    "복원후변경": "현재 존재와 정확성을 검증하지 못한 과거 STEP 모델 링크/관련 property를 제거. 전기·기하·마스크·페이스트 수치는 유지.",
+    "library_sha256": "86a1da1aa168b777a9ffce86f2aad78c179cac733be1982e1f5fbb81b4a87d43",
+    "PCB및회로도": "담당 범위에서 수정하지 않음"
+  },
+  "검사": {
+    "library_only": {
+      "ok": true,
+      "source": "DS20005122C pp.29-31, C04-123/C04-2123 Rev E",
+      "expected_fpid": "SleepBud:MCP1703A_MC_DFN8_3x2mm_P0.5mm",
+      "mode": "library_only",
+      "errors": [],
+      "library_sha256": "86a1da1aa168b777a9ffce86f2aad78c179cac733be1982e1f5fbb81b4a87d43",
+      "source_footprint": {
+        "pads": [
+          {
+            "pin": "1",
+            "position_mm": [
+              -1.5,
+              -0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "orientation_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "2",
+            "position_mm": [
+              -1.5,
+              -0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "orientation_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "3",
+            "position_mm": [
+              -1.5,
+              0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "orientation_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "4",
+            "position_mm": [
+              -1.5,
+              0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "orientation_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "5",
+            "position_mm": [
+              1.5,
+              0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "orientation_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "6",
+            "position_mm": [
+              1.5,
+              0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "orientation_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "7",
+            "position_mm": [
+              1.5,
+              -0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "orientation_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "8",
+            "position_mm": [
+              1.5,
+              -0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "orientation_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "9",
+            "position_mm": [
+              0.0,
+              0.0
+            ],
+            "size_mm": [
+              1.75,
+              1.55
+            ],
+            "orientation_deg": 0.0,
+            "shape": 1
+          }
+        ],
+        "body_bounds_mm": [
+          -1.5,
+          -1.0,
+          1.5,
+          1.0
+        ],
+        "paste_aperture_count": 4,
+        "row_center_spacing_mm": 3.0,
+        "pitch_mm": 0.5,
+        "ep_copper_mm": [
+          1.75,
+          1.55
+        ]
+      }
+    },
+    "independent_mirror_and_rotation": [
+      {
+        "layer": "F.Cu",
+        "angle_deg": 0,
+        "max_coordinate_error_mm": 0,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "F.Cu",
+        "angle_deg": 90,
+        "max_coordinate_error_mm": 0,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "F.Cu",
+        "angle_deg": 135,
+        "max_coordinate_error_mm": 4.764831835757377e-07,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "F.Cu",
+        "angle_deg": 180,
+        "max_coordinate_error_mm": 0,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "F.Cu",
+        "angle_deg": 225,
+        "max_coordinate_error_mm": 4.764831835757377e-07,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "F.Cu",
+        "angle_deg": 270,
+        "max_coordinate_error_mm": 0,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "F.Cu",
+        "angle_deg": 315,
+        "max_coordinate_error_mm": 4.764831835757377e-07,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "F.Cu",
+        "angle_deg": -135,
+        "max_coordinate_error_mm": 4.764831835757377e-07,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "B.Cu",
+        "angle_deg": 0,
+        "max_coordinate_error_mm": 0,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "B.Cu",
+        "angle_deg": 90,
+        "max_coordinate_error_mm": 0,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "B.Cu",
+        "angle_deg": 135,
+        "max_coordinate_error_mm": 4.764831835757377e-07,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "B.Cu",
+        "angle_deg": 180,
+        "max_coordinate_error_mm": 0,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "B.Cu",
+        "angle_deg": 225,
+        "max_coordinate_error_mm": 4.764831835757377e-07,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "B.Cu",
+        "angle_deg": 270,
+        "max_coordinate_error_mm": 0,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "B.Cu",
+        "angle_deg": 315,
+        "max_coordinate_error_mm": 4.764831835757377e-07,
+        "roundtrip_ok": true
+      },
+      {
+        "layer": "B.Cu",
+        "angle_deg": -135,
+        "max_coordinate_error_mm": 4.764831835757377e-07,
+        "roundtrip_ok": true
+      }
+    ],
+    "결과": "라이브러리 검사 및 독립 좌표식으로 앞뒤면 각각 8개 각도, 16개 조건을 확인하고 왕복 복원도 통과함."
+  }
+}

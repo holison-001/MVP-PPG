@@ -1,0 +1,135 @@
+{
+  "status": "원본 반영 완료",
+  "time_kst": "2026-10-30T20:18:19",
+  "pcb": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\ppg_pcb_v08.kicad_pcb",
+  "pcb_sha256": "d08114116627216c4faf02b03e067e9aa3ccc1bb5c4b4610bc459989487d2610",
+  "schematic_sha256": "563b6a61ee801f5fd92f1d3b1c7d3af9cb3f616f5718922d68e2b00ab73e5d3c",
+  "design_sha256": "7ef2f3cd862f1a40cf0e788a344527450a2d06a45a25f1d92d450e917ae2395f",
+  "backup": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\backups\\C13_VIN_before_20261030_193811",
+  "drc_errors": 0,
+  "drc_warnings": [
+    {
+      "description": "풋프린트 'ST_UFQFPN-20_3x3mm_P0.5mm'이(가) 라이브러리 'Package_DFN_QFN'의 사본과 일치하지 않습니다",
+      "items": [
+        {
+          "description": "풋프린트 U2",
+          "pos": {
+            "x": 18.3419,
+            "y": 17.2749
+          },
+          "uuid": "d82884e1-378d-4449-a414-f8b884646dbb"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    }
+  ],
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "netcheck": "PASS",
+  "package_check": "PASS",
+  "comparison": {
+    "before_sha256": "16260480483fb8f35ae755b19f3a5b50045c15df5cbc124fd95e4e9440aa2843",
+    "candidate_sha256": "d08114116627216c4faf02b03e067e9aa3ccc1bb5c4b4610bc459989487d2610",
+    "c13_vin_route_before_mm": 4.182676925569366,
+    "c13_vin_route_after_mm": 1.01202766760598,
+    "via_uuid_net_unchanged": true,
+    "via_count": 57,
+    "gnd_via_count": 26,
+    "placements": [
+      {
+        "ref": "C13",
+        "before": [
+          18.55,
+          22.77,
+          0.0
+        ],
+        "after": [
+          17.17,
+          19.75,
+          0.0
+        ]
+      },
+      {
+        "ref": "D8",
+        "before": [
+          16.1,
+          18.9,
+          90.0
+        ],
+        "after": [
+          15.77,
+          18.9,
+          90.0
+        ]
+      },
+      {
+        "ref": "C17",
+        "before": [
+          21.3,
+          19.7,
+          90.0
+        ],
+        "after": [
+          21.35,
+          19.7,
+          90.0
+        ]
+      },
+      {
+        "ref": "C15",
+        "before": [
+          20.0,
+          19.4,
+          0.0
+        ],
+        "after": [
+          20.27,
+          19.4,
+          0.0
+        ]
+      },
+      {
+        "ref": "U4",
+        "before": [
+          18.35,
+          21.05,
+          180.0
+        ],
+        "after": [
+          18.4,
+          21.49,
+          180.0
+        ]
+      },
+      {
+        "ref": "C11",
+        "before": [
+          18.55,
+          19.4,
+          180.0
+        ],
+        "after": [
+          18.82,
+          19.4,
+          180.0
+        ]
+      },
+      {
+        "ref": "FB1",
+        "before": [
+          15.2,
+          20.2,
+          -55.0
+        ],
+        "after": [
+          15.1,
+          20.25,
+          -45.0
+        ]
+      }
+    ]
+  },
+  "erc": "회로도 변경 없음. 앞선 ERC 결과 유지; 이번 작업에서 재실행하지 않음.",
+  "manufacturing": "거버·좌표·패널 재생성 및 Git 업로드 미실시"
+}

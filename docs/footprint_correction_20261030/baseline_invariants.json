@@ -1,0 +1,583 @@
+{
+  "source": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\backups\\U4_U5_before_footprint_fix_20261030_130606\\kicad\\ppg_pcb_v08.kicad_pcb",
+  "sha256": "d8ab57b499b6bec9f0e7d4ffc6dcf7341c4ac6b95dc3e1944c301da4cf5201eb",
+  "current_matches_backup": true,
+  "copper_layers": 6,
+  "thickness_mm": 0.8,
+  "references": [
+    "C1",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "D1",
+    "D6",
+    "D7",
+    "D8",
+    "FB1",
+    "J1",
+    "J10",
+    "J11",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "J9",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6"
+  ],
+  "pad_nets": {
+    "J8.1": "/SWCLK",
+    "U1.1": "/SDA",
+    "U1.2": "/SCL",
+    "U1.3": "/LDO_EN",
+    "U1.4": "/VLDO",
+    "U1.5": "5V_LED",
+    "U1.6": "unconnected-(U1-NC-Pad6)",
+    "U1.7": "unconnected-(U1-NC-Pad7)",
+    "U1.8": "unconnected-(U1-NC-Pad8)",
+    "U1.9": "GND",
+    "U1.10": "GND",
+    "U1.11": "GND",
+    "U1.12": "/VREF",
+    "U1.13": "unconnected-(U1-GPIO-Pad13)",
+    "U1.14": "unconnected-(U1-INTB-Pad14)",
+    "J10.1": "GND",
+    "J7.1": "/SWDIO",
+    "J9.1": "/NRST",
+    "D6.1": "/SWDIO",
+    "D6.2": "GND",
+    "D7.1": "/SWCLK",
+    "D7.2": "GND",
+    "J11.1": "3V3",
+    "J2.1": "GND",
+    "C14.1": "3V3",
+    "C14.2": "GND",
+    "R1.1": "/SDA",
+    "R1.2": "3V3",
+    "J6.1": "/RXN",
+    "C6.1": "3V3",
+    "C6.2": "GND",
+    "R5.1": "/TXP_DRV",
+    "R5.2": "/TXP",
+    "D1.1": "/12V_IN",
+    "D1.2": "GND",
+    "J1.1": "/12V_IN",
+    "C4.1": "/VLDO",
+    "C4.2": "GND",
+    "C13.1": "12V",
+    "C13.2": "GND",
+    "R4.1": "/UART_TX",
+    "R4.2": "3V3",
+    "U3.1": "/UART_TX",
+    "U3.2": "3V3",
+    "U3.3": "3V3",
+    "U3.4": "/TXN_DRV",
+    "U3.5": "GND",
+    "U3.6": "/TXP_DRV",
+    "D8.1": "/NRST",
+    "D8.2": "GND",
+    "R8.1": "/RXN_RCV",
+    "R8.2": "/RXN",
+    "J4.1": "/TXN",
+    "C16.1": "3V3",
+    "C16.2": "GND",
+    "C17.1": "5V_LED",
+    "C17.2": "GND",
+    "R7.1": "/RXP_RCV",
+    "R7.2": "/RXP",
+    "C15.1": "3V3",
+    "C15.2": "GND",
+    "R3.1": "/RXP",
+    "R3.2": "/RXN",
+    "J5.1": "/RXP",
+    "C7.1": "3V3",
+    "C7.2": "GND",
+    "C1.1": "5V_LED",
+    "C1.2": "GND",
+    "R2.1": "/SCL",
+    "R2.2": "3V3",
+    "C12.1": "3V3",
+    "C12.2": "GND",
+    "C5.1": "/VREF",
+    "C5.2": "GND",
+    "U2.1": "unconnected-(U2-PC15-Pad1)",
+    "U2.2": "3V3",
+    "U2.3": "GND",
+    "U2.4": "/NRST",
+    "U2.5": "unconnected-(U2-PA0-Pad5)",
+    "U2.6": "unconnected-(U2-PA1-Pad6)",
+    "U2.7": "unconnected-(U2-PA2-Pad7)",
+    "U2.8": "unconnected-(U2-PA3-Pad8)",
+    "U2.9": "unconnected-(U2-PA4-Pad9)",
+    "U2.10": "unconnected-(U2-PA5-Pad10)",
+    "U2.11": "unconnected-(U2-PA6-Pad11)",
+    "U2.12": "/LDO_EN",
+    "U2.13": "unconnected-(U2-PA8-Pad13)",
+    "U2.14": "/UART_TX",
+    "U2.15": "/UART_RX",
+    "U2.16": "/SWDIO",
+    "U2.17": "/SWCLK",
+    "U2.18": "/SCL",
+    "U2.19": "/SDA",
+    "U2.20": "unconnected-(U2-PC14-Pad20)",
+    "U4.1": "5V_LED",
+    "U4.2": "unconnected-(U4-NC-Pad2)",
+    "U4.3": "unconnected-(U4-NC-Pad3)",
+    "U4.4": "GND",
+    "U4.5": "unconnected-(U4-NC-Pad5)",
+    "U4.6": "unconnected-(U4-NC-Pad6)",
+    "U4.7": "unconnected-(U4-NC-Pad7)",
+    "U4.8": "12V",
+    "U4.9": "GND",
+    "U6.1": "3V3",
+    "U6.2": "GND",
+    "U6.3": "/UART_RX",
+    "U6.4": "/RXN_RCV",
+    "U6.5": "GND",
+    "U6.6": "/RXP_RCV",
+    "C11.1": "3V3",
+    "C11.2": "GND",
+    "FB1.1": "/12V_IN",
+    "FB1.2": "12V",
+    "U5.1": "3V3",
+    "U5.2": "unconnected-(U5-NC-Pad2)",
+    "U5.3": "unconnected-(U5-NC-Pad3)",
+    "U5.4": "GND",
+    "U5.5": "unconnected-(U5-NC-Pad5)",
+    "U5.6": "unconnected-(U5-NC-Pad6)",
+    "U5.7": "unconnected-(U5-NC-Pad7)",
+    "U5.8": "5V_LED",
+    "U5.9": "GND",
+    "R6.1": "/TXN_DRV",
+    "R6.2": "/TXN",
+    "J3.1": "/TXP"
+  },
+  "top_placement": {
+    "J8": {
+      "xy_mm": [
+        21.27,
+        21.85
+      ],
+      "angle_deg": 0.0,
+      "fpid": "SleepBud:TestPad_D0.8_Front"
+    },
+    "U1": {
+      "xy_mm": [
+        20.0,
+        17.0
+      ],
+      "angle_deg": 0.0,
+      "fpid": "SleepBud:MAXM86161_OLGA-14"
+    },
+    "J10": {
+      "xy_mm": [
+        20.0,
+        21.85
+      ],
+      "angle_deg": 0.0,
+      "fpid": "SleepBud:TestPad_D0.8_Front"
+    },
+    "J7": {
+      "xy_mm": [
+        18.73,
+        21.85
+      ],
+      "angle_deg": 0.0,
+      "fpid": "SleepBud:TestPad_D0.8_Front"
+    },
+    "J9": {
+      "xy_mm": [
+        17.46,
+        21.85
+      ],
+      "angle_deg": 0.0,
+      "fpid": "SleepBud:TestPad_D0.8_Front"
+    },
+    "D6": {
+      "xy_mm": [
+        19.65,
+        21.1
+      ],
+      "angle_deg": 0.0,
+      "fpid": "SleepBud:TI_DPY0002A_1x0.6"
+    },
+    "D7": {
+      "xy_mm": [
+        21.3,
+        21.0
+      ],
+      "angle_deg": 180.0,
+      "fpid": "SleepBud:TI_DPY0002A_1x0.6"
+    },
+    "J11": {
+      "xy_mm": [
+        22.54,
+        21.85
+      ],
+      "angle_deg": 0.0,
+      "fpid": "SleepBud:TestPad_D0.8_Front"
+    }
+  },
+  "all_placement": {
+    "J8": {
+      "xy_mm": [
+        21.27,
+        21.85
+      ],
+      "angle_deg": 0.0,
+      "side": "F.Cu"
+    },
+    "U1": {
+      "xy_mm": [
+        20.0,
+        17.0
+      ],
+      "angle_deg": 0.0,
+      "side": "F.Cu"
+    },
+    "J10": {
+      "xy_mm": [
+        20.0,
+        21.85
+      ],
+      "angle_deg": 0.0,
+      "side": "F.Cu"
+    },
+    "J7": {
+      "xy_mm": [
+        18.73,
+        21.85
+      ],
+      "angle_deg": 0.0,
+      "side": "F.Cu"
+    },
+    "J9": {
+      "xy_mm": [
+        17.46,
+        21.85
+      ],
+      "angle_deg": 0.0,
+      "side": "F.Cu"
+    },
+    "D6": {
+      "xy_mm": [
+        19.65,
+        21.1
+      ],
+      "angle_deg": 0.0,
+      "side": "F.Cu"
+    },
+    "D7": {
+      "xy_mm": [
+        21.3,
+        21.0
+      ],
+      "angle_deg": 180.0,
+      "side": "F.Cu"
+    },
+    "J11": {
+      "xy_mm": [
+        22.54,
+        21.85
+      ],
+      "angle_deg": 0.0,
+      "side": "F.Cu"
+    },
+    "J2": {
+      "xy_mm": [
+        20.6976,
+        22.711
+      ],
+      "angle_deg": -135.0,
+      "side": "B.Cu"
+    },
+    "C14": {
+      "xy_mm": [
+        24.4,
+        19.9
+      ],
+      "angle_deg": -45.0,
+      "side": "B.Cu"
+    },
+    "R1": {
+      "xy_mm": [
+        21.2,
+        17.6
+      ],
+      "angle_deg": 0.0,
+      "side": "B.Cu"
+    },
+    "J6": {
+      "xy_mm": [
+        15.0655,
+        13.9497
+      ],
+      "angle_deg": 90.0,
+      "side": "B.Cu"
+    },
+    "C6": {
+      "xy_mm": [
+        20.8,
+        13.1
+      ],
+      "angle_deg": 45.0,
+      "side": "B.Cu"
+    },
+    "R5": {
+      "xy_mm": [
+        25.1,
+        17.3
+      ],
+      "angle_deg": 0.0,
+      "side": "B.Cu"
+    },
+    "D1": {
+      "xy_mm": [
+        21.1,
+        11.2
+      ],
+      "angle_deg": 0.0,
+      "side": "B.Cu"
+    },
+    "J1": {
+      "xy_mm": [
+        19.2172,
+        11.209
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "C4": {
+      "xy_mm": [
+        20.4,
+        15.1
+      ],
+      "angle_deg": 0.0,
+      "side": "B.Cu"
+    },
+    "C13": {
+      "xy_mm": [
+        16.6,
+        21.2
+      ],
+      "angle_deg": -90.0,
+      "side": "B.Cu"
+    },
+    "R4": {
+      "xy_mm": [
+        22.6,
+        16.9
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "U3": {
+      "xy_mm": [
+        23.0,
+        13.9
+      ],
+      "angle_deg": 45.0,
+      "side": "B.Cu"
+    },
+    "D8": {
+      "xy_mm": [
+        16.1,
+        18.9
+      ],
+      "angle_deg": 90.0,
+      "side": "B.Cu"
+    },
+    "R8": {
+      "xy_mm": [
+        15.6,
+        16.3
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "J4": {
+      "xy_mm": [
+        25.1031,
+        18.6808
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "C16": {
+      "xy_mm": [
+        24.3,
+        16.4
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "C17": {
+      "xy_mm": [
+        20.5,
+        19.9
+      ],
+      "angle_deg": 90.0,
+      "side": "B.Cu"
+    },
+    "R7": {
+      "xy_mm": [
+        15.6,
+        17.3
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "C15": {
+      "xy_mm": [
+        19.4,
+        19.4
+      ],
+      "angle_deg": 0.0,
+      "side": "B.Cu"
+    },
+    "R3": {
+      "xy_mm": [
+        14.2,
+        16.8
+      ],
+      "angle_deg": 90.0,
+      "side": "B.Cu"
+    },
+    "J5": {
+      "xy_mm": [
+        14.4,
+        18.5
+      ],
+      "angle_deg": -90.0,
+      "side": "B.Cu"
+    },
+    "C7": {
+      "xy_mm": [
+        20.025,
+        12.33
+      ],
+      "angle_deg": 90.0,
+      "side": "B.Cu"
+    },
+    "C1": {
+      "xy_mm": [
+        21.1,
+        18.5
+      ],
+      "angle_deg": 0.0,
+      "side": "B.Cu"
+    },
+    "R2": {
+      "xy_mm": [
+        21.2,
+        16.9
+      ],
+      "angle_deg": 0.0,
+      "side": "B.Cu"
+    },
+    "C12": {
+      "xy_mm": [
+        17.8,
+        11.6
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "C5": {
+      "xy_mm": [
+        21.2,
+        16.2
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "U2": {
+      "xy_mm": [
+        18.3419,
+        17.2749
+      ],
+      "angle_deg": 90.0,
+      "side": "B.Cu"
+    },
+    "U4": {
+      "xy_mm": [
+        18.7257,
+        21.7439
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "U6": {
+      "xy_mm": [
+        17.81,
+        13.7663
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "C11": {
+      "xy_mm": [
+        18.0,
+        19.6
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "FB1": {
+      "xy_mm": [
+        15.2,
+        20.2
+      ],
+      "angle_deg": -55.0,
+      "side": "B.Cu"
+    },
+    "U5": {
+      "xy_mm": [
+        22.7848,
+        21.1348
+      ],
+      "angle_deg": -135.0,
+      "side": "B.Cu"
+    },
+    "R6": {
+      "xy_mm": [
+        23.7,
+        18.2
+      ],
+      "angle_deg": -90.0,
+      "side": "B.Cu"
+    },
+    "J3": {
+      "xy_mm": [
+        25.5,
+        15.9
+      ],
+      "angle_deg": -90.0,
+      "side": "B.Cu"
+    }
+  },
+  "track_count": 340
+}

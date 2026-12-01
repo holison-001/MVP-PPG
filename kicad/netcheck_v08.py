@@ -7,17 +7,21 @@ general connectivity and routing clearance are checked separately by DRC.
 
 import argparse
 from collections import Counter
+import gc
 import json
 import math
 from pathlib import Path
 
 import pcbnew
 
+gc.disable()
+
 import design_v08 as D
 from schematic_metadata import load_schematic_metadata
 from layer_policy_v08 import check_layers
 from via_policy_v08 import check_vias_and_widths
 from esd_flow_policy_v08 import check_esd_flow
+from verify_mcp1703a_v08 import check_mcp1703a
 from board_coordinates_v08 import BOARD_CENTER_MM, SHEET_SIZE_MM, SHEET_MARGIN_MM, saved_sheet_size
 
 
@@ -121,6 +125,9 @@ def check_board(board, metadata):
     errors.extend(layer_policy['errors'])
     via_policy = check_vias_and_widths(board)
     errors.extend(via_policy['errors'])
+    # ERC/DRC와 메타데이터 일치만으로 제조사 패키지 적합성을 판단하지 않는다.
+    mcp1703a_policy = check_mcp1703a(board, metadata, D)
+    errors.extend(mcp1703a_policy['errors'])
     return {
         "ok": not errors,
         "footprints": len(footprints),
@@ -137,6 +144,7 @@ def check_board(board, metadata):
         "inner_layer_track_count": layer_policy['inner_layer_track_count'],
         "layer_policy": layer_policy,
         "via_policy": via_policy,
+        "mcp1703a_policy": mcp1703a_policy,
         "errors": errors,
     }
 

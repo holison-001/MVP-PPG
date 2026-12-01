@@ -1,0 +1,99 @@
+{
+  "timeline": [
+    {
+      "commit": "b29c1f2eb4e29ad6631fda4748409b191100399e",
+      "date": "2026-09-30 23:07:30 +0900",
+      "subject": "Save PPG v0.8 schematic cleanup and ESD/bead work in progress",
+      "parents": [],
+      "ancestor_of_current_main": false,
+      "u4_u5_mapping": [
+        "\"U4\": dict(value=\"MCP1703A-5002E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(-1.85, 4.37), rot=90,",
+        "\"U5\": dict(value=\"MCP1703A-3302E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(1.85, 4.37), rot=90,"
+      ]
+    },
+    {
+      "commit": "a9470df464afec60e9458b264e8e17b5daab6723",
+      "date": "2026-09-30 23:10:15 +0900",
+      "subject": "Save PPG v0.8 schematic cleanup and ESD/bead work in progress",
+      "parents": [
+        "e969e025d714aa301ccaba3004c9c37d94832067"
+      ],
+      "ancestor_of_current_main": true,
+      "u4_u5_mapping": [
+        "\"U4\": dict(value=\"MCP1703A-5002E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(-1.85, 4.37), rot=90,",
+        "\"U5\": dict(value=\"MCP1703A-3302E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(1.85, 4.37), rot=90,"
+      ]
+    },
+    {
+      "commit": "2886442db6727a1416f45e8613698ad23eb1174f",
+      "date": "2026-10-01 22:53:16 +0900",
+      "subject": "Import RS-422 workspace snapshot from supplied 1fee929 archive",
+      "parents": [
+        "a9470df464afec60e9458b264e8e17b5daab6723"
+      ],
+      "ancestor_of_current_main": false,
+      "u4_u5_mapping": [
+        "\"U4\": dict(value=\"MCP1703A-5002E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(-1.85, 4.37), rot=90,",
+        "\"U5\": dict(value=\"MCP1703A-3302E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(1.85, 4.37), rot=90,"
+      ]
+    },
+    {
+      "commit": "593deb82aa18981ab8cd8fb0f09f9d05f01cff00",
+      "date": "2026-10-02 00:47:37 +0900",
+      "subject": "Correct MCP1703A MC footprints and reroute RS-422 PCB",
+      "parents": [
+        "dc427e6c2d1cac23eac6a9de2e187bd1560e7e17"
+      ],
+      "ancestor_of_current_main": false,
+      "u4_u5_mapping": [
+        "\"U4\": dict(value=\"MCP1703A-5002E/MC\", lib=\"custom\", fp=\"MCP1703A_MC_DFN8_3x2mm_P0.5mm\", side=\"B\", pos=(-1.85, 4.37), rot=90,",
+        "\"U5\": dict(value=\"MCP1703A-3302E/MC\", lib=\"custom\", fp=\"MCP1703A_MC_DFN8_3x2mm_P0.5mm\", side=\"B\", pos=(1.85, 4.37), rot=90,"
+      ]
+    },
+    {
+      "commit": "1f7504be57062e10379618695cc825354d94a17f",
+      "date": "2026-10-04 16:55:06 +0900",
+      "subject": "Import RS-422 project snapshot from MVP-PPG.zip",
+      "parents": [
+        "a9470df464afec60e9458b264e8e17b5daab6723"
+      ],
+      "ancestor_of_current_main": true,
+      "u4_u5_mapping": [
+        "\"U4\": dict(value=\"MCP1703A-5002E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(-1.85, 4.37), rot=90,",
+        "\"U5\": dict(value=\"MCP1703A-3302E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(1.85, 4.37), rot=90,"
+      ]
+    },
+    {
+      "commit": "47a7b78fe8cb8e606418062a582565d041d3dda8",
+      "date": "2026-10-19 13:33:50 +0900",
+      "subject": "Save PPG routing, UART adapter, BOMs and 10-set panel",
+      "parents": [
+        "b9a4a25f6ca6b740dacfc15c264294c56073523d"
+      ],
+      "ancestor_of_current_main": true,
+      "u4_u5_mapping": [
+        "\"U4\": dict(value=\"MCP1703A-5002E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(-1.85, 4.37), rot=90,",
+        "\"U5\": dict(value=\"MCP1703A-3302E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(1.85, 4.37), rot=90,"
+      ]
+    },
+    {
+      "commit": "ea38d6ab1923afb85f2ea2b0d7a24f4ef6d89439",
+      "date": "2026-10-25 04:37:48 +0900",
+      "subject": "docs(firmware): add PC GUI workflow and screen design in v0.4",
+      "parents": [
+        "2ddc1ceabf84dcaab262091ad9a602fd68a84ea4"
+      ],
+      "ancestor_of_current_main": true,
+      "u4_u5_mapping": [
+        "\"U4\": dict(value=\"MCP1703A-5002E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(-1.85, 4.37), rot=90,",
+        "\"U5\": dict(value=\"MCP1703A-3302E/MC\", lib=\"Package_DFN_QFN\", fp=\"DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm\", side=\"B\", pos=(1.85, 4.37), rot=90,"
+      ]
+    }
+  ],
+  "current_main_missing_corrected_files": [
+    "kicad/verify_mcp1703a_v08.py",
+    "kicad/SleepBud.pretty/MCP1703A_MC_DFN8_3x2mm_P0.5mm.kicad_mod",
+    "docs/footprint_correction_20261001/README.md"
+  ],
+  "conclusion": "2026-10-02 교정 커밋은 별도 브랜치에 존재하며 현재 main의 조상이 아니다. main은 2026-10-04 수정 전 풋프린트를 포함한 ZIP을 가져왔고 이후 이를 사용했다. 최초 매핑 선택의 사고 과정은 기록만으로 단정할 수 없다."
+}

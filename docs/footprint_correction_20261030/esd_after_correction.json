@@ -1,0 +1,136 @@
+{
+  "ok": true,
+  "board_sha256": "d8ab57b499b6bec9f0e7d4ffc6dcf7341c4ac6b95dc3e1944c301da4cf5201eb",
+  "checked_paths": 3,
+  "required_paths": 3,
+  "error_count": 0,
+  "checks": {
+    "D6.1": {
+      "net": "/SWDIO",
+      "source": "J7.1",
+      "target": "U2.16",
+      "normal": {
+        "source_found": true,
+        "source_reaches_IC": true,
+        "source_reaches_vias": [
+          "5f17de3d-aede-4855-b5be-18ae5acf4a9d",
+          "a855db34-2e7b-4ecc-a2be-9db1fc7525f6"
+        ],
+        "source_via_count": 2,
+        "connected_item_count": 19
+      },
+      "geometric_normal": {
+        "source_found": true,
+        "source_reaches_IC": true,
+        "source_reaches_vias": [
+          "5f17de3d-aede-4855-b5be-18ae5acf4a9d",
+          "a855db34-2e7b-4ecc-a2be-9db1fc7525f6"
+        ],
+        "source_via_count": 2,
+        "connected_item_count": 19,
+        "polygon_node_count": 29,
+        "reached_polygon_node_count": 29
+      },
+      "without_TVS_signal_pad_copper": {
+        "source_found": true,
+        "source_reaches_IC": false,
+        "source_reaches_vias": [],
+        "source_via_count": 0,
+        "connected_item_count": 2,
+        "polygon_node_count": 28,
+        "reached_polygon_node_count": 2
+      },
+      "cut_method": "\uc2e4\uc81c TVS \ub79c\ub4dc \uc601\uc5ed\uc744 \uac19\uc740 \uce35\uc758 \ubaa8\ub4e0 \uc2e0\ud638 \uad6c\ub9ac\uc5d0\uc11c \uc81c\uac70",
+      "TVS_landing_is_required_for_IC_path": true,
+      "no_via_before_TVS": true,
+      "no_via_before_TVS_required": true,
+      "entry_via_policy": "none"
+    },
+    "D7.1": {
+      "net": "/SWCLK",
+      "source": "J8.1",
+      "target": "U2.17",
+      "normal": {
+        "source_found": true,
+        "source_reaches_IC": true,
+        "source_reaches_vias": [
+          "41807256-542f-4e11-af12-f879e81dd8d3",
+          "91840650-4d9d-4f4e-8848-1688b00d7766"
+        ],
+        "source_via_count": 2,
+        "connected_item_count": 17
+      },
+      "geometric_normal": {
+        "source_found": true,
+        "source_reaches_IC": true,
+        "source_reaches_vias": [
+          "41807256-542f-4e11-af12-f879e81dd8d3",
+          "91840650-4d9d-4f4e-8848-1688b00d7766"
+        ],
+        "source_via_count": 2,
+        "connected_item_count": 17,
+        "polygon_node_count": 27,
+        "reached_polygon_node_count": 27
+      },
+      "without_TVS_signal_pad_copper": {
+        "source_found": true,
+        "source_reaches_IC": false,
+        "source_reaches_vias": [],
+        "source_via_count": 0,
+        "connected_item_count": 2,
+        "polygon_node_count": 26,
+        "reached_polygon_node_count": 2
+      },
+      "cut_method": "\uc2e4\uc81c TVS \ub79c\ub4dc \uc601\uc5ed\uc744 \uac19\uc740 \uce35\uc758 \ubaa8\ub4e0 \uc2e0\ud638 \uad6c\ub9ac\uc5d0\uc11c \uc81c\uac70",
+      "TVS_landing_is_required_for_IC_path": true,
+      "no_via_before_TVS": true,
+      "no_via_before_TVS_required": true,
+      "entry_via_policy": "none"
+    },
+    "D8.1": {
+      "net": "/NRST",
+      "source": "J9.1",
+      "target": "U2.4",
+      "normal": {
+        "source_found": true,
+        "source_reaches_IC": true,
+        "source_reaches_vias": [
+          "14293515-030e-40be-aa53-bf1b8f4e4967"
+        ],
+        "source_via_count": 1,
+        "connected_item_count": 22
+      },
+      "geometric_normal": {
+        "source_found": true,
+        "source_reaches_IC": true,
+        "source_reaches_vias": [
+          "14293515-030e-40be-aa53-bf1b8f4e4967"
+        ],
+        "source_via_count": 1,
+        "connected_item_count": 22,
+        "polygon_node_count": 27,
+        "reached_polygon_node_count": 27
+      },
+      "without_TVS_signal_pad_copper": {
+        "source_found": true,
+        "source_reaches_IC": false,
+        "source_reaches_vias": [
+          "14293515-030e-40be-aa53-bf1b8f4e4967"
+        ],
+        "source_via_count": 1,
+        "connected_item_count": 11,
+        "polygon_node_count": 26,
+        "reached_polygon_node_count": 16
+      },
+      "cut_method": "\uc2e4\uc81c TVS \ub79c\ub4dc \uc601\uc5ed\uc744 \uac19\uc740 \uce35\uc758 \ubaa8\ub4e0 \uc2e0\ud638 \uad6c\ub9ac\uc5d0\uc11c \uc81c\uac70",
+      "TVS_landing_is_required_for_IC_path": true,
+      "no_via_before_TVS": false,
+      "no_via_before_TVS_required": false,
+      "entry_via_policy": "allowed: D8 is on B.Cu"
+    }
+  },
+  "errors": [],
+  "method": "KiCad \ub3c4\ud615 \ucc28\uc9d1\ud569\uc73c\ub85c TVS \ub79c\ub4dc \uc601\uc5ed\uc744 \uc81c\uac70\ud55c \ub2e4\uce35 \uad6c\ub9ac \uc5f0\uacb0\ub9dd \uac80\uc0ac. ESD \uacfc\ub3c4 \uc751\ub2f5 \ud574\uc11d\uc740 \uc544\ub2d8.",
+  "polygon_error_mm": 3e-06,
+  "contact_tolerance_mm": 5e-06
+}

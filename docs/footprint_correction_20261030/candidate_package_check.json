@@ -1,0 +1,539 @@
+{
+  "ok": true,
+  "source": "Microchip DS20005122C pp.12,29–31; C04-123/C04-2123 Rev E",
+  "source_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1703-Data-Sheet-DS20005122.pdf",
+  "expected_fpid": "SleepBud:MCP1703A_MC_DFN8_3x2mm_P0.5mm",
+  "errors": [],
+  "components": {
+    "U4": {
+      "geometry": {
+        "pads": [
+          {
+            "pin": "1",
+            "position_mm": [
+              -1.5,
+              -0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "2",
+            "position_mm": [
+              -1.5,
+              -0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "3",
+            "position_mm": [
+              -1.5,
+              0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "4",
+            "position_mm": [
+              -1.5,
+              0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "5",
+            "position_mm": [
+              1.5,
+              0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "6",
+            "position_mm": [
+              1.5,
+              0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "7",
+            "position_mm": [
+              1.5,
+              -0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "8",
+            "position_mm": [
+              1.5,
+              -0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "9",
+            "position_mm": [
+              0.0,
+              0.0
+            ],
+            "size_mm": [
+              1.75,
+              1.55
+            ],
+            "angle_deg": 0.0,
+            "shape": 1
+          }
+        ],
+        "bounds_mm": {
+          "body": [
+            -1.5,
+            -1.0,
+            1.5,
+            1.0
+          ]
+        },
+        "paste_aperture_count": 4
+      },
+      "physical_metal": {
+        "max_metal_bounds_mm": {
+          "9": [
+            -0.875,
+            -0.775,
+            0.875,
+            0.775
+          ],
+          "1": [
+            -1.5,
+            -0.9,
+            -1.0,
+            -0.6
+          ],
+          "4": [
+            -1.5,
+            0.6,
+            -1.0,
+            0.9
+          ],
+          "8": [
+            1.0,
+            -0.9,
+            1.5,
+            -0.6
+          ]
+        },
+        "min_metal_bounds_mm": {
+          "9": [
+            -0.75,
+            -0.65,
+            0.75,
+            0.65
+          ],
+          "1": [
+            -1.5,
+            -0.85,
+            -1.2,
+            -0.65
+          ],
+          "4": [
+            -1.5,
+            0.65,
+            -1.2,
+            0.85
+          ],
+          "8": [
+            1.2,
+            -0.85,
+            1.5,
+            -0.65
+          ]
+        },
+        "minimum_terminal_ep_gap_mm": 0.2,
+        "overlaps": [],
+        "minimum_contact": {
+          "9": true,
+          "1": true,
+          "4": true,
+          "8": true
+        }
+      }
+    },
+    "U5": {
+      "geometry": {
+        "pads": [
+          {
+            "pin": "1",
+            "position_mm": [
+              -1.5,
+              -0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "2",
+            "position_mm": [
+              -1.5,
+              -0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "3",
+            "position_mm": [
+              -1.5,
+              0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "4",
+            "position_mm": [
+              -1.5,
+              0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "5",
+            "position_mm": [
+              1.5,
+              0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "6",
+            "position_mm": [
+              1.5,
+              0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "7",
+            "position_mm": [
+              1.5,
+              -0.25
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "8",
+            "position_mm": [
+              1.5,
+              -0.75
+            ],
+            "size_mm": [
+              0.85,
+              0.3
+            ],
+            "angle_deg": 0.0,
+            "shape": 2
+          },
+          {
+            "pin": "9",
+            "position_mm": [
+              0.0,
+              0.0
+            ],
+            "size_mm": [
+              1.75,
+              1.55
+            ],
+            "angle_deg": 0.0,
+            "shape": 1
+          }
+        ],
+        "bounds_mm": {
+          "body": [
+            -1.5,
+            -1.0,
+            1.5,
+            1.0
+          ]
+        },
+        "paste_aperture_count": 4
+      },
+      "physical_metal": {
+        "max_metal_bounds_mm": {
+          "9": [
+            -0.875,
+            -0.775,
+            0.875,
+            0.775
+          ],
+          "1": [
+            -1.5,
+            -0.9,
+            -1.0,
+            -0.6
+          ],
+          "4": [
+            -1.5,
+            0.6,
+            -1.0,
+            0.9
+          ],
+          "8": [
+            1.0,
+            -0.9,
+            1.5,
+            -0.6
+          ]
+        },
+        "min_metal_bounds_mm": {
+          "9": [
+            -0.75,
+            -0.65,
+            0.75,
+            0.65
+          ],
+          "1": [
+            -1.5,
+            -0.85,
+            -1.2,
+            -0.65
+          ],
+          "4": [
+            -1.5,
+            0.65,
+            -1.2,
+            0.85
+          ],
+          "8": [
+            1.2,
+            -0.85,
+            1.5,
+            -0.65
+          ]
+        },
+        "minimum_terminal_ep_gap_mm": 0.2,
+        "overlaps": [],
+        "minimum_contact": {
+          "9": true,
+          "1": true,
+          "4": true,
+          "8": true
+        }
+      }
+    }
+  },
+  "scope_note": "제조사 형상·전기 접속 검증이며 DRC/현물 검사/열 검증을 대체하지 않음",
+  "library_sha256": "86a1da1aa168b777a9ffce86f2aad78c179cac733be1982e1f5fbb81b4a87d43",
+  "library_geometry": {
+    "pads": [
+      {
+        "pin": "1",
+        "position_mm": [
+          -1.5,
+          -0.75
+        ],
+        "size_mm": [
+          0.85,
+          0.3
+        ],
+        "angle_deg": 0.0,
+        "shape": 2
+      },
+      {
+        "pin": "2",
+        "position_mm": [
+          -1.5,
+          -0.25
+        ],
+        "size_mm": [
+          0.85,
+          0.3
+        ],
+        "angle_deg": 0.0,
+        "shape": 2
+      },
+      {
+        "pin": "3",
+        "position_mm": [
+          -1.5,
+          0.25
+        ],
+        "size_mm": [
+          0.85,
+          0.3
+        ],
+        "angle_deg": 0.0,
+        "shape": 2
+      },
+      {
+        "pin": "4",
+        "position_mm": [
+          -1.5,
+          0.75
+        ],
+        "size_mm": [
+          0.85,
+          0.3
+        ],
+        "angle_deg": 0.0,
+        "shape": 2
+      },
+      {
+        "pin": "5",
+        "position_mm": [
+          1.5,
+          0.75
+        ],
+        "size_mm": [
+          0.85,
+          0.3
+        ],
+        "angle_deg": 0.0,
+        "shape": 2
+      },
+      {
+        "pin": "6",
+        "position_mm": [
+          1.5,
+          0.25
+        ],
+        "size_mm": [
+          0.85,
+          0.3
+        ],
+        "angle_deg": 0.0,
+        "shape": 2
+      },
+      {
+        "pin": "7",
+        "position_mm": [
+          1.5,
+          -0.25
+        ],
+        "size_mm": [
+          0.85,
+          0.3
+        ],
+        "angle_deg": 0.0,
+        "shape": 2
+      },
+      {
+        "pin": "8",
+        "position_mm": [
+          1.5,
+          -0.75
+        ],
+        "size_mm": [
+          0.85,
+          0.3
+        ],
+        "angle_deg": 0.0,
+        "shape": 2
+      },
+      {
+        "pin": "9",
+        "position_mm": [
+          0.0,
+          0.0
+        ],
+        "size_mm": [
+          1.75,
+          1.55
+        ],
+        "angle_deg": 0.0,
+        "shape": 1
+      }
+    ],
+    "bounds_mm": {
+      "body": [
+        -1.5,
+        -1.0,
+        1.5,
+        1.0
+      ]
+    },
+    "paste_aperture_count": 4
+  },
+  "input_sha256": {
+    "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\ppg_pcb_v08_footprint_routed.kicad_pcb": "fc048895ab98e929496e1be080bbbe94b654e20d5b36b536edff83bee62a1cc9",
+    "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\ppg_pcb_v08.kicad_sch": "563b6a61ee801f5fd92f1d3b1c7d3af9cb3f616f5718922d68e2b00ab73e5d3c",
+    "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\design_v08.py": "b3d7475ad1c480f5752e54691adeb37288629fdb8e68b9b108554cff03d6636f"
+  },
+  "invariants": {
+    "ok": true,
+    "errors": [],
+    "baseline": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\docs\\footprint_correction_20261030\\baseline_invariants.json"
+  }
+}

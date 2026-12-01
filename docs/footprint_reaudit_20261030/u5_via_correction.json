@@ -1,0 +1,58 @@
+{
+  "status": "원본 반영 완료",
+  "source_sha256": "d08114116627216c4faf02b03e067e9aa3ccc1bb5c4b4610bc459989487d2610",
+  "candidate_sha256": "6ecb01c4b25c261f8b1177eeaa588a2399bdd461b8742e29ae4dc79dee950d23",
+  "backup": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\backups\\U5_EP_via_before_20261030_203844",
+  "uuid": "5b5ac3f3-b7a1-4f21-8dd1-9f7a1ec4ee17",
+  "net": "GND",
+  "diameter_mm": 0.5,
+  "drill_mm": 0.25,
+  "before": {
+    "xy_mm": [
+      24.0901,
+      21.2901
+    ],
+    "hole_to_ep_copper_mm": 0.005238462492840305,
+    "hole_to_ep_mask_opening_mm": 0.0,
+    "hole_mask_overlap_mm2": 0.0018073814796556477,
+    "B_mask_tented": true
+  },
+  "after": {
+    "xy_mm": [
+      24.25,
+      21.45
+    ],
+    "hole_to_ep_copper_mm": 0.23137121111629871,
+    "hole_to_ep_mask_opening_mm": 0.20637121111629741,
+    "hole_mask_overlap_mm2": 0.0,
+    "B_mask_tented": true
+  },
+  "change": "부품 위치·풋프린트·배선 트랙은 변경하지 않고 GND 비아 한 개 위치만 변경 후 기존 규칙으로 전층 재푸어",
+  "applied_at_kst": "2026-10-30T20:42:31",
+  "final_source": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\ppg_pcb_v08.kicad_pcb",
+  "final_sha256": "6ecb01c4b25c261f8b1177eeaa588a2399bdd461b8742e29ae4dc79dee950d23",
+  "footprints_unchanged": 42,
+  "tracks_unchanged": 242,
+  "via_count": 57,
+  "gnd_via_count": 26,
+  "drc_errors": 0,
+  "drc_warnings": [
+    {
+      "description": "풋프린트 'ST_UFQFPN-20_3x3mm_P0.5mm'이(가) 라이브러리 'Package_DFN_QFN'의 사본과 일치하지 않습니다",
+      "items": [
+        {
+          "description": "풋프린트 U2",
+          "pos": {
+            "x": 18.3419,
+            "y": 17.2749
+          },
+          "uuid": "d82884e1-378d-4449-a414-f8b884646dbb"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    }
+  ],
+  "unconnected": 0,
+  "schematic_parity": 0
+}

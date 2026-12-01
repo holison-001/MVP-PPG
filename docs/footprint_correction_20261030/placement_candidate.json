@@ -1,0 +1,120 @@
+{
+  "상태": "root 요청에 따라 묶음 탐색 종료 후 전달한 독립 배치 후보. 완성 배치/배선 승인안이 아님.",
+  "원본PCB_SHA256": "d8ab57b499b6bec9f0e7d4ffc6dcf7341c4ac6b95dc3e1944c301da4cf5201eb",
+  "최초중심고정90도회전비교": {
+    "각도조합": [
+      [
+        90,
+        -45
+      ],
+      [
+        90,
+        135
+      ],
+      [
+        270,
+        -45
+      ],
+      [
+        270,
+        135
+      ]
+    ],
+    "U4_동박외곽돌출_mm": 0.225165,
+    "U5_동박외곽돌출_mm": 0.282117,
+    "U4_C11_동박간격_mm": 0.021782,
+    "U4_C11_courtyard침범_mm": 0.4061,
+    "U4_C15_courtyard침범_mm": 0.2061,
+    "U5_C17_courtyard침범_mm": 0.453729,
+    "U5_C1_courtyard침범_mm": 0.114317
+  },
+  "독립후보": {
+    "U4": {
+      "position": [
+        18.35,
+        21.25,
+        180
+      ],
+      "copper_edge_clearance_mm": 0.53943,
+      "body_edge_clearance_mm": 0.627501,
+      "fixed_component_collisions": [],
+      "candidate_component_collisions": []
+    },
+    "U5": {
+      "position": [
+        23.05,
+        21.05,
+        225
+      ],
+      "copper_edge_clearance_mm": 0.320799,
+      "body_edge_clearance_mm": 0.337728,
+      "fixed_component_collisions": [],
+      "candidate_component_collisions": [
+        "R6"
+      ]
+    },
+    "C13": {
+      "position": [
+        21.3,
+        19.45,
+        0
+      ],
+      "copper_edge_clearance_mm": 3.363368,
+      "body_edge_clearance_mm": 3.505004,
+      "fixed_component_collisions": [],
+      "candidate_component_collisions": [
+        "C17"
+      ]
+    },
+    "C14": {
+      "position": [
+        22.875,
+        18.3,
+        90
+      ],
+      "copper_edge_clearance_mm": 3.199399,
+      "body_edge_clearance_mm": 3.327921,
+      "fixed_component_collisions": [],
+      "candidate_component_collisions": [
+        "R6"
+      ]
+    },
+    "C17": {
+      "position": [
+        21.3,
+        19.7,
+        90
+      ],
+      "copper_edge_clearance_mm": 3.202932,
+      "body_edge_clearance_mm": 3.417959,
+      "fixed_component_collisions": [],
+      "candidate_component_collisions": [
+        "C13"
+      ]
+    },
+    "R6": {
+      "position": [
+        23.7,
+        17.68,
+        -90
+      ],
+      "copper_edge_clearance_mm": 2.510533,
+      "body_edge_clearance_mm": 2.601154,
+      "fixed_component_collisions": [
+        "R5",
+        "R4",
+        "C16"
+      ],
+      "candidate_component_collisions": [
+        "U5",
+        "C14"
+      ]
+    }
+  },
+  "남은작업": [
+    "C13/C17 상호 겹침 해소",
+    "C13 입력 디커플링 거리 단축 검토",
+    "root의 실제 배선 및 비아 간섭 검사"
+  ],
+  "실행제한": "이 에이전트는 원본 PCB를 편집하지 않았음."
+}

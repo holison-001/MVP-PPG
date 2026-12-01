@@ -1,0 +1,154 @@
+[
+  {
+    "reference": "C14",
+    "before": {
+      "xy_mm": [
+        24.4,
+        19.9
+      ],
+      "angle_deg": -45.0,
+      "side": "B.Cu"
+    },
+    "after": {
+      "xy_mm": [
+        22.475,
+        19.35
+      ],
+      "angle_deg": 45.0,
+      "side": "B.Cu"
+    }
+  },
+  {
+    "reference": "C13",
+    "before": {
+      "xy_mm": [
+        16.6,
+        21.2
+      ],
+      "angle_deg": -90.0,
+      "side": "B.Cu"
+    },
+    "after": {
+      "xy_mm": [
+        18.55,
+        22.77
+      ],
+      "angle_deg": 0.0,
+      "side": "B.Cu"
+    }
+  },
+  {
+    "reference": "C17",
+    "before": {
+      "xy_mm": [
+        20.5,
+        19.9
+      ],
+      "angle_deg": 90.0,
+      "side": "B.Cu"
+    },
+    "after": {
+      "xy_mm": [
+        21.3,
+        19.7
+      ],
+      "angle_deg": 90.0,
+      "side": "B.Cu"
+    }
+  },
+  {
+    "reference": "C15",
+    "before": {
+      "xy_mm": [
+        19.4,
+        19.4
+      ],
+      "angle_deg": 0.0,
+      "side": "B.Cu"
+    },
+    "after": {
+      "xy_mm": [
+        20.0,
+        19.4
+      ],
+      "angle_deg": 0.0,
+      "side": "B.Cu"
+    }
+  },
+  {
+    "reference": "U4",
+    "before": {
+      "xy_mm": [
+        18.7257,
+        21.7439
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "after": {
+      "xy_mm": [
+        18.35,
+        21.05
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    }
+  },
+  {
+    "reference": "C11",
+    "before": {
+      "xy_mm": [
+        18.0,
+        19.6
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    },
+    "after": {
+      "xy_mm": [
+        18.55,
+        19.4
+      ],
+      "angle_deg": 180.0,
+      "side": "B.Cu"
+    }
+  },
+  {
+    "reference": "U5",
+    "before": {
+      "xy_mm": [
+        22.7848,
+        21.1348
+      ],
+      "angle_deg": -135.0,
+      "side": "B.Cu"
+    },
+    "after": {
+      "xy_mm": [
+        23.05,
+        21.05
+      ],
+      "angle_deg": -135.0,
+      "side": "B.Cu"
+    }
+  },
+  {
+    "reference": "R6",
+    "before": {
+      "xy_mm": [
+        23.7,
+        18.2
+      ],
+      "angle_deg": -90.0,
+      "side": "B.Cu"
+    },
+    "after": {
+      "xy_mm": [
+        23.2,
+        18.1
+      ],
+      "angle_deg": 0.0,
+      "side": "B.Cu"
+    }
+  }
+]

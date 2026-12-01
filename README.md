@@ -1,9 +1,19 @@
-# 현재 작업 자료 (2026-10-19)
+# 현재 아트웍 — 2026-12-01 저장 기준
+
+- 최신 PPG 원본: [PCB](kicad/ppg_pcb_v08.kicad_pcb), [회로도](kicad/ppg_pcb_v08.kicad_sch), [MCP1703A /MC 전용 풋프린트](kicad/SleepBud.pretty/MCP1703A_MC_DFN8_3x2mm_P0.5mm.kicad_mod).
+- U4·U5 풋프린트 교정, C13 입력 디커플링 배치·배선 정리, U5 EP 주변 GND 비아 보완을 반영했다.
+- [업로드 대상과 검사 기록](docs/artwork_commit_20261201/README.md), [풋프린트 재점검·미확정 항목](docs/footprint_reaudit_20261030/REPORT.md), [사고 및 교정 로그](docs/footprint_correction_20261030/INCIDENT_LOG.md).
+- 동일 원본의 기존 검사: ERC 오류 0, DRC 오류 0·기존 경고 1, 미연결 0. 2026-12-01 넷·ESD·패키지 검사 재실행 통과. 제조 적합성 미확정 항목은 재점검 보고서에 구분했다.
+- **기존 거버·패널·좌표·BOM은 이 교정본에서 재출력하지 않았다. 아래 이전 제조 자료를 최신 PPG 제조 파일로 사용하지 않는다.** [제조 자료 버전 안내](manufacturing/README.md).
+
+아래는 각 날짜 당시의 이전 작업 기록이다.
+
+# 이전 작업 자료 (2026-10-19)
 
 - PPG 원본: [회로도](kicad/ppg_pcb_v08.kicad_sch), [PCB](kicad/ppg_pcb_v08.kicad_pcb).
 - UART 연결 보드 원본: [회로도](kicad/ppg_uart_adapter/ppg_uart_adapter_v01.kicad_sch), [PCB](kicad/ppg_uart_adapter/ppg_uart_adapter_v01.kicad_pcb), [설계 설명](kicad/ppg_uart_adapter/README.md).
 - 업체 전달용 UART 추가 소요 BOM: [PPG 양식 적용본](kicad/MVP-UART_BOM_20261013.xlsx). UART 1개당 14종·25개, 제작 수량 10개에서 250개다. 제작 수량에 따라 필요 수량이 자동 계산되며, 미지정 품번 7종은 검토사항 시트에 표시했다.
-- 최신 제조 자료: 아래의 2026-10-09 PPG 10개 + UART 10개 패널 거버 및 부품 좌표 Excel.
+- 당시 제조 자료(현재 풋프린트 교정 미반영): 아래의 2026-10-09 PPG 10개 + UART 10개 패널 거버 및 부품 좌표 Excel.
 
 위 UART BOM의 비교·양식 기준인 [PPG BOM 2026-10-06](kicad/MVP-PPG_BOM_20261006.xlsx)은 C17 추가 전 이력이다. UART 추가 소요 수량에서 기존 PPG 수량을 차감하지 않는다. 아래 날짜별 검증과 제조 출력은 각 작업 시점의 기록이며, 백업과 임시 파일은 로컬에 보관한다.
 

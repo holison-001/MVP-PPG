@@ -1,0 +1,1463 @@
+{
+  "date": "2026-10-30",
+  "source": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\ppg_pcb_v08.kicad_pcb",
+  "source_sha256": "d08114116627216c4faf02b03e067e9aa3ccc1bb5c4b4610bc459989487d2610",
+  "read_only_source_unchanged": true,
+  "scope_count": 25,
+  "known_mpn_count": 10,
+  "unknown_mpn_count": 15,
+  "recommended_land_differences_count": 9,
+  "summary": "지정된패키지/핀배열의다른패키지적용오류는담당범위에서발견하지못함. 그러나9개권장랜드/도형차이와15개품번미정이있어전체문제없음/모든제조사검증완료라고판정불가.",
+  "generic_body_metric_sizes": {
+    "C1,C13": "1005,1.0×0.5 mm",
+    "C4,C5,C6,C7,C11,C12,C14,C15,C16,C17,R1,R2,R4": "0603,0.6×0.3 mm",
+    "R3,R5,R6,R7,R8,FB1": "1005,1.0×0.5 mm"
+  },
+  "entries": [
+    {
+      "ref": "C1",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.56,
+            0.62
+          ],
+          [
+            0.56,
+            0.62
+          ]
+        ],
+        "pitch_mm": 0.9599999999999973,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "5V_LED",
+          "schematic_net": "5V_LED",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "C11",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6400000000000006,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216435658509806,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "3V3",
+          "schematic_net": "3V3",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "C12",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6400000000000006,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216435658509788,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "3V3",
+          "schematic_net": "3V3",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "C13",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.56,
+            0.62
+          ],
+          [
+            0.56,
+            0.62
+          ]
+        ],
+        "pitch_mm": 0.9599999999999973,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "12V",
+          "schematic_net": "12V",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "C14",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6399995192248197,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216443479119849,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "3V3",
+          "schematic_net": "3V3",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "C15",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6400000000000006,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216435658509805,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "3V3",
+          "schematic_net": "3V3",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "C16",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6400000000000006,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216435658509786,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "3V3",
+          "schematic_net": "3V3",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "C17",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6400000000000006,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216435658509786,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "5V_LED",
+          "schematic_net": "5V_LED",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가.",
+        "Description이 U2 VDD bypass이나실제5V_LED–GND이며설명속성불일치. 패드네트는회로도와일치. 과거추출BOM에는C17누락이나현재xlsx재독출은하지않아현재BOM누락으로확정하지않음."
+      ]
+    },
+    {
+      "ref": "C4",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6400000000000006,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216435658509795,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/VLDO",
+          "schematic_net": "/VLDO",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "C5",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6400000000000006,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216435658509801,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/VREF",
+          "schematic_net": "/VREF",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "C6",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6399995192248197,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216443479119851,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "3V3",
+          "schematic_net": "3V3",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "C7",
+      "mpn": "",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6400000000000006,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216435658509779,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "3V3",
+          "schematic_net": "3V3",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "D1",
+      "mpn": "SPHV15-01ETG",
+      "footprint": "SleepBud:TVS_SOD882_1x0.6",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.325,
+            0.65
+          ],
+          [
+            0.325,
+            0.65
+          ]
+        ],
+        "pitch_mm": 0.6500000000000021,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/12V_IN",
+          "schematic_net": "/12V_IN",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "랜드 치수·핀 극성 일치, 새 원문 시각 검증 제한",
+      "sources": [
+        {
+          "url": "https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_array_sphv_datasheet.pdf?assetguid=4bdc7e09-5dd4-4010-a86a-0008bb6e228c",
+          "page": "1,6",
+          "revision": "2022-09-16"
+        }
+      ],
+      "observations": [
+        "실제 랜드 0.325×0.650 mm, 피치0.650 mm, 총 외폭0.975 mm가 제조사 권장과 일치.",
+        "핀1 K는 /12V_IN, 핀2 A는GND이며 현재PCB·회로도 일치.",
+        "공식PDF 웹 본문을 다시 확인했으나 직접다운로드403, 웹스크린샷이미지미전달로 이번에 도면 픽셀을 새로 시각검증하지 못했다. 이전시각검사와 이번수치검사 범위를 구분한다.",
+        "D1 클램프전압의 시스템 보호 적합성은 이 풋프린트검사 판정에 포함하지 않는다."
+      ]
+    },
+    {
+      "ref": "D6",
+      "mpn": "ESD351DPYR",
+      "footprint": "SleepBud:TI_DPY0002A_1x0.6",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.3,
+            0.5
+          ],
+          [
+            0.3,
+            0.5
+          ]
+        ],
+        "pitch_mm": 0.6999999999999993,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/SWDIO",
+          "schematic_net": "/SWDIO",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "패키지·핀 일치 / 권장 도형과 마스크 방식 차이",
+      "physical_model": {
+        "pins": [
+          {
+            "pin": "1",
+            "minimum_model_pad_contact_mm2": 0.09000000000000025,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.11582247949253696,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.15065624559291751,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.3105287713851986
+          },
+          {
+            "pin": "2",
+            "minimum_model_pad_contact_mm2": 0.09000000000000025,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.375,
+            "nearest_foreign_copper": {
+              "kind": "패드 D6.1",
+              "net": "/SWDIO"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.0,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.375
+          }
+        ],
+        "model_scope": "명목 중심·회전·반전 및 도면의 전극 길이/폭 범위. 부품 위치도 공차, 실장 정렬 공차와 실제 납땜 품질은 별도이며 이 모델만으로 양산 보증하지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/esd351.pdf",
+          "page": "3,17-19",
+          "drawing": "DPY0002A, 4224561/C 07/2024"
+        }
+      ],
+      "observations": [
+        "1.0×0.6 mm 2단자, 실제랜드0.30×0.50 mm/피치0.70 mm/핀1 IO와핀2GND가일치.",
+        "제조사구리·스텐실예 R0.05인데현재둘다직각. 면적차이약1.45%의작은권고도형차이이며 다른패키지/핀오류와같이판정하지않음.",
+        "현재마스크확장0 mm. 제조사는NSMD여유0.07 MAX와선호SMD겹침0.07 MIN을도시한다. 현재선호SMD구현과다르나실장불량으로단정할근거는없음.",
+        "제조사랜드와스텐실은1:1예시이며현재도1:1. 스텐실두께는PCB파일에서확정할수없음."
+      ]
+    },
+    {
+      "ref": "D7",
+      "mpn": "ESD351DPYR",
+      "footprint": "SleepBud:TI_DPY0002A_1x0.6",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.3,
+            0.5
+          ],
+          [
+            0.3,
+            0.5
+          ]
+        ],
+        "pitch_mm": 0.6999980000000008,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/SWCLK",
+          "schematic_net": "/SWCLK",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "패키지·핀 일치 / 권장 도형과 마스크 방식 차이",
+      "physical_model": {
+        "pins": [
+          {
+            "pin": "1",
+            "minimum_model_pad_contact_mm2": 0.09000000000000025,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.11582467623082632,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.15065803334195352,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.3749990000000025
+          },
+          {
+            "pin": "2",
+            "minimum_model_pad_contact_mm2": 0.09000000000000025,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.19635817290871146,
+            "nearest_foreign_copper": {
+              "kind": "패드 J8.1",
+              "net": "/SWCLK"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.0,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.19635817290871146
+          }
+        ],
+        "model_scope": "명목 중심·회전·반전 및 도면의 전극 길이/폭 범위. 부품 위치도 공차, 실장 정렬 공차와 실제 납땜 품질은 별도이며 이 모델만으로 양산 보증하지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/esd351.pdf",
+          "page": "3,17-19",
+          "drawing": "DPY0002A, 4224561/C 07/2024"
+        }
+      ],
+      "observations": [
+        "1.0×0.6 mm 2단자, 실제랜드0.30×0.50 mm/피치0.70 mm/핀1 IO와핀2GND가일치.",
+        "제조사구리·스텐실예 R0.05인데현재둘다직각. 면적차이약1.45%의작은권고도형차이이며 다른패키지/핀오류와같이판정하지않음.",
+        "현재마스크확장0 mm. 제조사는NSMD여유0.07 MAX와선호SMD겹침0.07 MIN을도시한다. 현재선호SMD구현과다르나실장불량으로단정할근거는없음.",
+        "제조사랜드와스텐실은1:1예시이며현재도1:1. 스텐실두께는PCB파일에서확정할수없음."
+      ]
+    },
+    {
+      "ref": "D8",
+      "mpn": "ESD351DPYR",
+      "footprint": "SleepBud:TI_DPY0002A_1x0.6",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.3,
+            0.5
+          ],
+          [
+            0.3,
+            0.5
+          ]
+        ],
+        "pitch_mm": 0.6999999999999993,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/NRST",
+          "schematic_net": "/NRST",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "match": true
+        }
+      ],
+      "status": "패키지·핀 일치 / 권장 도형과 마스크 방식 차이",
+      "physical_model": {
+        "pins": [
+          {
+            "pin": "1",
+            "minimum_model_pad_contact_mm2": 0.08999999999999954,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.11582347635199168,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.1506574008253413,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.375
+          },
+          {
+            "pin": "2",
+            "minimum_model_pad_contact_mm2": 0.08999999999999954,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.3750000000000035,
+            "nearest_foreign_copper": {
+              "kind": "패드 D8.1",
+              "net": "/NRST"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.0,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.3750000000000035
+          }
+        ],
+        "model_scope": "명목 중심·회전·반전 및 도면의 전극 길이/폭 범위. 부품 위치도 공차, 실장 정렬 공차와 실제 납땜 품질은 별도이며 이 모델만으로 양산 보증하지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.ti.com/lit/ds/symlink/esd351.pdf",
+          "page": "3,17-19",
+          "drawing": "DPY0002A, 4224561/C 07/2024"
+        }
+      ],
+      "observations": [
+        "1.0×0.6 mm 2단자, 실제랜드0.30×0.50 mm/피치0.70 mm/핀1 IO와핀2GND가일치.",
+        "제조사구리·스텐실예 R0.05인데현재둘다직각. 면적차이약1.45%의작은권고도형차이이며 다른패키지/핀오류와같이판정하지않음.",
+        "현재마스크확장0 mm. 제조사는NSMD여유0.07 MAX와선호SMD겹침0.07 MIN을도시한다. 현재선호SMD구현과다르나실장불량으로단정할근거는없음.",
+        "제조사랜드와스텐실은1:1예시이며현재도1:1. 스텐실두께는PCB파일에서확정할수없음."
+      ]
+    },
+    {
+      "ref": "FB1",
+      "mpn": "BLM15PX601SN1D",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.59,
+            0.64
+          ],
+          [
+            0.59,
+            0.64
+          ]
+        ],
+        "pitch_mm": 0.9699991829377979,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/12V_IN",
+          "schematic_net": "/12V_IN",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "12V",
+          "schematic_net": "12V",
+          "match": true
+        }
+      ],
+      "status": "패키지 일치 / 제조사 권장 랜드 차이",
+      "physical_model": {
+        "pins": [
+          {
+            "pin": "1",
+            "minimum_model_pad_contact_mm2": 0.0449999999999997,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.314999340609565,
+            "nearest_foreign_copper": {
+              "kind": "패드 FB1.2",
+              "net": "12V"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.0,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.314999340609565
+          },
+          {
+            "pin": "2",
+            "minimum_model_pad_contact_mm2": 0.0449999999999997,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.314999340609565,
+            "nearest_foreign_copper": {
+              "kind": "패드 FB1.1",
+              "net": "/12V_IN"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.0,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.314999340609565
+          }
+        ],
+        "model_scope": "명목 중심·회전·반전 및 도면의 전극 길이/폭 범위. 부품 위치도 공차, 실장 정렬 공차와 실제 납땜 품질은 별도이며 이 모델만으로 양산 보증하지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.murata.com/products/productdata/8796740059166/ENFA0018.pdf?1641439816000=",
+          "page": "3,4,8",
+          "drawing": "JENF243A_0018AP-01",
+          "access": "공식서버500/timeout. 제조사 작성 동일식별문서 사본을 새로 내려받아 도면·품번행시각검증"
+        },
+        {
+          "url": "https://store.comet.bg/download-file.php?id=31638",
+          "role": "제조사작성문서의배포사열람사본"
+        }
+      ],
+      "observations": [
+        "몸체1.00±0.05×0.50±0.05 mm, 양끝전극0.25±0.10 mm, 무극성1005패키지일치.",
+        "제조사노출랜드0.40×0.50 mm, 내측간극0.40, 총외폭1.20. 현재0.59×0.64 mm, 간극0.38, 총외폭1.56로더큼.",
+        "권장치수차이만으로오패키지나불량으로단정하지않음. 납량·열응력·실장조건을포함한공정확정이남아있다."
+      ]
+    },
+    {
+      "ref": "R1",
+      "mpn": "",
+      "footprint": "Resistor_SMD:R_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6400000000000006,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216435658509786,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/SDA",
+          "schematic_net": "/SDA",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "3V3",
+          "schematic_net": "3V3",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "R2",
+      "mpn": "",
+      "footprint": "Resistor_SMD:R_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6400000000000006,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216435658509785,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/SCL",
+          "schematic_net": "/SCL",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "3V3",
+          "schematic_net": "3V3",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "R3",
+      "mpn": "CRCW0402120RFKEDHP",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.54,
+            0.64
+          ],
+          [
+            0.54,
+            0.64
+          ]
+        ],
+        "pitch_mm": 1.0199999999999996,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/RXP",
+          "schematic_net": "/RXP",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "/RXN",
+          "schematic_net": "/RXN",
+          "match": true
+        }
+      ],
+      "status": "패키지 일치 / 제조사 권장 랜드 차이",
+      "physical_model": {
+        "pins": [
+          {
+            "pin": "1",
+            "minimum_model_pad_contact_mm2": 0.04500000000000057,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.36064099999999755,
+            "nearest_foreign_copper": {
+              "kind": "배선 또는 비아",
+              "net": "/RXN"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.00435900000000089,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.36499999999999844
+          },
+          {
+            "pin": "2",
+            "minimum_model_pad_contact_mm2": 0.04500000000000057,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.3191605512731773,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.15935730985631968,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.365000000000002
+          }
+        ],
+        "model_scope": "명목 중심·회전·반전 및 도면의 전극 길이/폭 범위. 부품 위치도 공차, 실장 정렬 공차와 실제 납땜 품질은 별도이며 이 모델만으로 양산 보증하지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.vishay.com/docs/20043/crcwhpe3.pdf",
+          "page": "9",
+          "revision": "17-Mar-2026, 20043"
+        }
+      ],
+      "observations": [
+        "CRCW0402-HP 몸체1.00±0.05×0.50±0.05 mm와무극성양끝전극에대응.",
+        "제조사리플로랜드0.60×0.60 mm/간극0.45/외폭1.65. 현재0.54×0.64 mm/간극0.48/외폭1.56.",
+        "권장랜드보다길이0.06 mm짧고폭0.04 mm넓지만명목정렬의최소전극접촉영역존재, 최대금속모델의다른넷겹침0. 공정검증없이불량또는양산적합확정둘다하지않음."
+      ]
+    },
+    {
+      "ref": "R4",
+      "mpn": "",
+      "footprint": "Resistor_SMD:R_0201_0603Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.46,
+            0.4
+          ],
+          [
+            0.46,
+            0.4
+          ]
+        ],
+        "pitch_mm": 0.6400000000000006,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 0.6216435658509791,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/UART_TX",
+          "schematic_net": "/UART_TX",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "3V3",
+          "schematic_net": "3V3",
+          "match": true
+        }
+      ],
+      "status": "제조사·품번 미정: 일반 규격까지만 확인",
+      "observations": [
+        "현재PCB와회로도에확정제조사품번없음. 예시MPN을실장품번으로간주하지않음.",
+        "1005는1.0×0.5 mm/인치0402, 0603은0.6×0.3 mm/인치0201이다. 현재풋프린트명·일반랜드규격에두규격혼동없음.",
+        "해당납땜패드·페이스트가존재하고피치/형상/층을현재PCB에서추출했으나, 특정제조사전극치수·유효용량·전압정격·실장적합성최종대조는품번미정으로불가."
+      ]
+    },
+    {
+      "ref": "R5",
+      "mpn": "CRCW040222R0JNEDHP",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.54,
+            0.64
+          ],
+          [
+            0.54,
+            0.64
+          ]
+        ],
+        "pitch_mm": 1.0199979999999975,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/TXP_DRV",
+          "schematic_net": "/TXP_DRV",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "/TXP",
+          "schematic_net": "/TXP",
+          "match": true
+        }
+      ],
+      "status": "패키지 일치 / 제조사 권장 랜드 차이",
+      "physical_model": {
+        "pins": [
+          {
+            "pin": "1",
+            "minimum_model_pad_contact_mm2": 0.04500000000000092,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.020449048194717878,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.15133430657844016,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.3649989999999974
+          },
+          {
+            "pin": "2",
+            "minimum_model_pad_contact_mm2": 0.04500000000000092,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.020449048194721126,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.15133430657843785,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.36499900000000096
+          }
+        ],
+        "model_scope": "명목 중심·회전·반전 및 도면의 전극 길이/폭 범위. 부품 위치도 공차, 실장 정렬 공차와 실제 납땜 품질은 별도이며 이 모델만으로 양산 보증하지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.vishay.com/docs/20043/crcwhpe3.pdf",
+          "page": "9",
+          "revision": "17-Mar-2026, 20043"
+        }
+      ],
+      "observations": [
+        "CRCW0402-HP 몸체1.00±0.05×0.50±0.05 mm와무극성양끝전극에대응.",
+        "제조사리플로랜드0.60×0.60 mm/간극0.45/외폭1.65. 현재0.54×0.64 mm/간극0.48/외폭1.56.",
+        "권장랜드보다길이0.06 mm짧고폭0.04 mm넓지만명목정렬의최소전극접촉영역존재, 최대금속모델의다른넷겹침0. 공정검증없이불량또는양산적합확정둘다하지않음.",
+        "최대 하부전극 포락선과 GND 존 사이 계산 간격은 약0.02045 mm로 작지만 겹침은0이며 해당 최근접 GND는 현재 마스크 개구 밖이다. 실제 노출 동박과 마스크 피복 동박을 구분하며 이를 곧바로 쇼트·납브리지 결함이라고 판정하지 않는다. 위치도·실장 오차와 마스크 공정 공차는 이 모델에 포함하지 않았다."
+      ]
+    },
+    {
+      "ref": "R6",
+      "mpn": "CRCW040222R0JNEDHP",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.54,
+            0.64
+          ],
+          [
+            0.54,
+            0.64
+          ]
+        ],
+        "pitch_mm": 1.019998000000001,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/TXN_DRV",
+          "schematic_net": "/TXN_DRV",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "/TXN",
+          "schematic_net": "/TXN",
+          "match": true
+        }
+      ],
+      "status": "패키지 일치 / 제조사 권장 랜드 차이",
+      "physical_model": {
+        "pins": [
+          {
+            "pin": "1",
+            "minimum_model_pad_contact_mm2": 0.04500000000000092,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.02044904819472007,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.15133430657843785,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.36499900000000096
+          },
+          {
+            "pin": "2",
+            "minimum_model_pad_contact_mm2": 0.04500000000000092,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.020449048194717878,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.15133430657844016,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.36499900000000096
+          }
+        ],
+        "model_scope": "명목 중심·회전·반전 및 도면의 전극 길이/폭 범위. 부품 위치도 공차, 실장 정렬 공차와 실제 납땜 품질은 별도이며 이 모델만으로 양산 보증하지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.vishay.com/docs/20043/crcwhpe3.pdf",
+          "page": "9",
+          "revision": "17-Mar-2026, 20043"
+        }
+      ],
+      "observations": [
+        "CRCW0402-HP 몸체1.00±0.05×0.50±0.05 mm와무극성양끝전극에대응.",
+        "제조사리플로랜드0.60×0.60 mm/간극0.45/외폭1.65. 현재0.54×0.64 mm/간극0.48/외폭1.56.",
+        "권장랜드보다길이0.06 mm짧고폭0.04 mm넓지만명목정렬의최소전극접촉영역존재, 최대금속모델의다른넷겹침0. 공정검증없이불량또는양산적합확정둘다하지않음.",
+        "최대 하부전극 포락선과 GND 존 사이 계산 간격은 약0.02045 mm로 작지만 겹침은0이며 해당 최근접 GND는 현재 마스크 개구 밖이다. 실제 노출 동박과 마스크 피복 동박을 구분하며 이를 곧바로 쇼트·납브리지 결함이라고 판정하지 않는다. 위치도·실장 오차와 마스크 공정 공차는 이 모델에 포함하지 않았다."
+      ]
+    },
+    {
+      "ref": "R7",
+      "mpn": "CRCW040222R0JNEDHP",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.54,
+            0.64
+          ],
+          [
+            0.54,
+            0.64
+          ]
+        ],
+        "pitch_mm": 1.0199999999999996,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/RXP_RCV",
+          "schematic_net": "/RXP_RCV",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "/RXP",
+          "schematic_net": "/RXP",
+          "match": true
+        }
+      ],
+      "status": "패키지 일치 / 제조사 권장 랜드 차이",
+      "physical_model": {
+        "pins": [
+          {
+            "pin": "1",
+            "minimum_model_pad_contact_mm2": 0.04500000000000012,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.020448107721938443,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.1513343547319277,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.36500000000000016
+          },
+          {
+            "pin": "2",
+            "minimum_model_pad_contact_mm2": 0.04500000000000012,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.02044813340222927,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.15133434803061016,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.36500000000000016
+          }
+        ],
+        "model_scope": "명목 중심·회전·반전 및 도면의 전극 길이/폭 범위. 부품 위치도 공차, 실장 정렬 공차와 실제 납땜 품질은 별도이며 이 모델만으로 양산 보증하지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.vishay.com/docs/20043/crcwhpe3.pdf",
+          "page": "9",
+          "revision": "17-Mar-2026, 20043"
+        }
+      ],
+      "observations": [
+        "CRCW0402-HP 몸체1.00±0.05×0.50±0.05 mm와무극성양끝전극에대응.",
+        "제조사리플로랜드0.60×0.60 mm/간극0.45/외폭1.65. 현재0.54×0.64 mm/간극0.48/외폭1.56.",
+        "권장랜드보다길이0.06 mm짧고폭0.04 mm넓지만명목정렬의최소전극접촉영역존재, 최대금속모델의다른넷겹침0. 공정검증없이불량또는양산적합확정둘다하지않음.",
+        "최대 하부전극 포락선과 GND 존 사이 계산 간격은 약0.02045 mm로 작지만 겹침은0이며 해당 최근접 GND는 현재 마스크 개구 밖이다. 실제 노출 동박과 마스크 피복 동박을 구분하며 이를 곧바로 쇼트·납브리지 결함이라고 판정하지 않는다. 위치도·실장 오차와 마스크 공정 공차는 이 모델에 포함하지 않았다."
+      ]
+    },
+    {
+      "ref": "R8",
+      "mpn": "CRCW040222R0JNEDHP",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "actual": {
+        "pad_sizes_mm": [
+          [
+            0.54,
+            0.64
+          ],
+          [
+            0.54,
+            0.64
+          ]
+        ],
+        "pitch_mm": 1.0199999999999996,
+        "mask_expansion_mm": [
+          0.0,
+          0.0
+        ],
+        "paste_copper_area_ratio": 1.0,
+        "paste_outside_copper_mm2": 0.0
+      },
+      "pin_check": [
+        {
+          "pin": "1",
+          "pcb_net": "/RXN_RCV",
+          "schematic_net": "/RXN_RCV",
+          "match": true
+        },
+        {
+          "pin": "2",
+          "pcb_net": "/RXN",
+          "schematic_net": "/RXN",
+          "match": true
+        }
+      ],
+      "status": "패키지 일치 / 제조사 권장 랜드 차이",
+      "physical_model": {
+        "pins": [
+          {
+            "pin": "1",
+            "minimum_model_pad_contact_mm2": 0.04500000000000012,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.020448133402228175,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.15133434803061016,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.36500000000000016
+          },
+          {
+            "pin": "2",
+            "minimum_model_pad_contact_mm2": 0.04500000000000012,
+            "maximum_model_foreign_copper_overlap_mm2": 0.0,
+            "maximum_model_foreign_copper_min_distance_mm": 0.02044813340222927,
+            "nearest_foreign_copper": {
+              "kind": "존",
+              "net": "GND"
+            },
+            "nearest_foreign_point_distance_to_mask_opening_mm": 0.15133434803061016,
+            "maximum_model_exposed_foreign_copper_min_distance_mm": 0.36500000000000016
+          }
+        ],
+        "model_scope": "명목 중심·회전·반전 및 도면의 전극 길이/폭 범위. 부품 위치도 공차, 실장 정렬 공차와 실제 납땜 품질은 별도이며 이 모델만으로 양산 보증하지 않음."
+      },
+      "sources": [
+        {
+          "url": "https://www.vishay.com/docs/20043/crcwhpe3.pdf",
+          "page": "9",
+          "revision": "17-Mar-2026, 20043"
+        }
+      ],
+      "observations": [
+        "CRCW0402-HP 몸체1.00±0.05×0.50±0.05 mm와무극성양끝전극에대응.",
+        "제조사리플로랜드0.60×0.60 mm/간극0.45/외폭1.65. 현재0.54×0.64 mm/간극0.48/외폭1.56.",
+        "권장랜드보다길이0.06 mm짧고폭0.04 mm넓지만명목정렬의최소전극접촉영역존재, 최대금속모델의다른넷겹침0. 공정검증없이불량또는양산적합확정둘다하지않음.",
+        "최대 하부전극 포락선과 GND 존 사이 계산 간격은 약0.02045 mm로 작지만 겹침은0이며 해당 최근접 GND는 현재 마스크 개구 밖이다. 실제 노출 동박과 마스크 피복 동박을 구분하며 이를 곧바로 쇼트·납브리지 결함이라고 판정하지 않는다. 위치도·실장 오차와 마스크 공정 공차는 이 모델에 포함하지 않았다."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2055 @@
+{
+  "note": "C13 후보 스크립트 import의 HERE 변수 충돌로 이 보고가 일시 덮어써져, 2026-10-30 보존 원본과 수정 전 백업의 실제 동박 UUID 차이로 재구성함. 당시 탐색 과정이 아닌 확정 형상의 차이이다.",
+  "before_pcb_sha256": "d8ab57b499b6bec9f0e7d4ffc6dcf7341c4ac6b95dc3e1944c301da4cf5201eb",
+  "after_pcb_sha256": "16260480483fb8f35ae755b19f3a5b50045c15df5cbc124fd95e4e9440aa2843",
+  "removed": [
+    {
+      "uuid": "582eec86-e4d7-42fa-beba-46b3ba1a72fe",
+      "net": "/SWCLK",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        22.3,
+        19.2
+      ],
+      "end": [
+        22.3,
+        20.099999
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "0dc32dff-14e0-43ab-a891-ea687f2d3d1d",
+      "net": "/SWCLK",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        22.3,
+        19.166625
+      ],
+      "end": [
+        20.503199,
+        17.369824
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "43d1d160-d6ff-4082-80c6-397a98f3e87a",
+      "net": "/SWCLK",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        22.3,
+        19.2
+      ],
+      "end": [
+        22.3,
+        19.166625
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "0b841028-9e0f-4a2f-ab6b-ab2760834796",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        19.708607,
+        17.977367
+      ],
+      "end": [
+        20.228893,
+        18.960131
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "19768e8c-9be1-4ca0-b7cd-8a201335351e",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        20.281898,
+        19.031897
+      ],
+      "end": [
+        20.861533,
+        19.611532
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "64edfc06-cc15-4200-8e58-0834d8fea663",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        20.949524,
+        19.67251
+      ],
+      "end": [
+        21.725,
+        20.025
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "0f71382e-a019-4fb5-bc7b-7fee64d75cfb",
+      "net": "5V_LED",
+      "class": "PCB_VIA",
+      "layer": "F.Cu",
+      "xy": [
+        21.725,
+        20.025
+      ]
+    },
+    {
+      "uuid": "78fa5bdf-7664-4072-8fbc-86314dfeaac4",
+      "net": "5V_LED",
+      "class": "PCB_VIA",
+      "layer": "F.Cu",
+      "xy": [
+        19.375575,
+        20.441262
+      ]
+    },
+    {
+      "uuid": "c86e583d-abb0-4dbd-b21f-783ea8639b0f",
+      "net": "5V_LED",
+      "class": "PCB_ARC",
+      "layer": "F.Cu",
+      "start": [
+        20.228893,
+        18.960131
+      ],
+      "end": [
+        20.281898,
+        19.031897
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "cd625e9a-293d-4ec9-9ed8-a98107273e54",
+      "net": "5V_LED",
+      "class": "PCB_ARC",
+      "layer": "F.Cu",
+      "start": [
+        20.861533,
+        19.611532
+      ],
+      "end": [
+        20.949524,
+        19.67251
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "271cc1b4-a16f-49e7-8ba1-d68f69d02eeb",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        19.375575,
+        20.441262
+      ],
+      "end": [
+        19.375575,
+        20.703775
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "32390601-b7c1-41e7-9eb8-670d239ab64a",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        20.62,
+        18.5
+      ],
+      "end": [
+        20.62,
+        18.563907
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "3cda628a-89e8-46e7-a774-09cc7e01ab50",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        21.511168,
+        20.435884
+      ],
+      "end": [
+        21.725,
+        20.025
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "995c425f-5d4b-4fe9-aa6d-92719d5f6857",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        19.375575,
+        20.703775
+      ],
+      "end": [
+        19.6657,
+        20.9939
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "b012b0db-48db-4570-a2ee-42a7532abe88",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        21.58979,
+        21.26915
+      ],
+      "end": [
+        21.481432,
+        20.624074
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "bd5153ef-f6d9-4f53-b70a-8d6ad5c86d49",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        20.62,
+        18.563907
+      ],
+      "end": [
+        20.223242,
+        18.960665
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "cae5b83a-6534-4fa1-aea0-7cdb9b308811",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        19.6657,
+        20.9939
+      ],
+      "end": [
+        20.5,
+        20.22
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "354671a0-3d46-40f0-9945-60160b18a0fa",
+      "net": "5V_LED",
+      "class": "PCB_ARC",
+      "layer": "B.Cu",
+      "start": [
+        21.481432,
+        20.624074
+      ],
+      "end": [
+        21.511168,
+        20.435884
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "6f94ce8f-27ac-436b-a8ce-0e22bb5e4daf",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        19.468019,
+        20.348818
+      ],
+      "end": [
+        19.617231,
+        20.348818
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "70662355-9064-452f-9953-3555b312c713",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        21.7125,
+        20.0375
+      ],
+      "end": [
+        21.725,
+        20.025
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "7eaf5558-3685-4f2c-9c2e-885d07ac1704",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        19.375575,
+        20.441262
+      ],
+      "end": [
+        19.468019,
+        20.348818
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "9a53da8c-e51f-441b-9568-728875648080",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        20.5,
+        20.230905
+      ],
+      "end": [
+        21.7125,
+        20.0375
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "d1ace449-239b-43fc-b4c2-c86cd3353225",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        19.733626,
+        20.353149
+      ],
+      "end": [
+        20.5,
+        20.230905
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "325de7a8-f6b0-48cf-bbd3-b15a4dfd6122",
+      "net": "5V_LED",
+      "class": "PCB_ARC",
+      "layer": "In2.Cu",
+      "start": [
+        19.617231,
+        20.348818
+      ],
+      "end": [
+        19.733626,
+        20.353149
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "17c28a85-edd1-4bab-92d5-67234cb1fe68",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "In3.Cu",
+      "start": [
+        21.725,
+        20.025
+      ],
+      "end": [
+        21.287577,
+        20.025
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "1d1b9d7b-544c-40f9-98e8-aa2159709165",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "In3.Cu",
+      "start": [
+        21.287577,
+        20.025
+      ],
+      "end": [
+        20.223242,
+        18.960665
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "19804070-807c-45f5-949e-cd735efde261",
+      "net": "GND",
+      "class": "PCB_VIA",
+      "layer": "F.Cu",
+      "xy": [
+        16.5375,
+        21.9875
+      ]
+    },
+    {
+      "uuid": "4333f549-9bfb-4e25-abdd-b191d0e772ac",
+      "net": "GND",
+      "class": "PCB_VIA",
+      "layer": "F.Cu",
+      "xy": [
+        21.6875,
+        22.8375
+      ]
+    },
+    {
+      "uuid": "4750009c-3a52-42e4-af4d-78780a6e2e74",
+      "net": "GND",
+      "class": "PCB_VIA",
+      "layer": "F.Cu",
+      "xy": [
+        19.7,
+        19.8
+      ]
+    },
+    {
+      "uuid": "671038f5-3506-4a54-9434-0d5f89a1b4f5",
+      "net": "GND",
+      "class": "PCB_VIA",
+      "layer": "F.Cu",
+      "xy": [
+        17.1,
+        19.8
+      ]
+    },
+    {
+      "uuid": "af54aa7f-5fbf-462f-890f-bb6d5767c70d",
+      "net": "GND",
+      "class": "PCB_VIA",
+      "layer": "F.Cu",
+      "xy": [
+        15.75,
+        21.325
+      ]
+    },
+    {
+      "uuid": "d475599c-512f-4389-b0b2-903f20eca7f4",
+      "net": "GND",
+      "class": "PCB_VIA",
+      "layer": "F.Cu",
+      "xy": [
+        23.035,
+        18.105
+      ]
+    },
+    {
+      "uuid": "0c7a277b-2b19-4a0d-84f9-5c16dfa11b0e",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        23.97981,
+        21.00045
+      ],
+      "end": [
+        24.0901,
+        21.2901
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "2715f1c6-4ae0-4844-9881-86408d4e4524",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        23.97981,
+        21.00045
+      ],
+      "end": [
+        23.525,
+        21.225
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "326752d2-8c3b-4d54-8c00-4bc46bf86788",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        24.626274,
+        20.126274
+      ],
+      "end": [
+        25.1,
+        20.15
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "4551785e-286e-447c-a6eb-28a4c6effcd8",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        22.725,
+        17.88
+      ],
+      "end": [
+        23.035,
+        18.105
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "4593dce8-f4dd-4f65-90ae-438ae6f96d2c",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        15.8125,
+        21.375
+      ],
+      "end": [
+        15.875,
+        21.375
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "461654c3-6909-4170-b578-f18792c50547",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        23.525,
+        21.225
+      ],
+      "end": [
+        23.4,
+        21.3
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "495425a3-7655-43e6-bb69-0b0610e924b1",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        15.875,
+        21.425
+      ],
+      "end": [
+        15.9392,
+        21.425
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "543120e0-9dea-435e-a62b-4304349d7227",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        18.7257,
+        21.7439
+      ],
+      "end": [
+        18.975,
+        22.9
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "6391216c-7cdf-4f52-b0c9-6be9faf91ea4",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        15.9392,
+        21.425
+      ],
+      "end": [
+        16.1566,
+        21.6424
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "687190e9-5ddc-4626-bfe9-8d5c73093aec",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        23.4,
+        21.3
+      ],
+      "end": [
+        22.925,
+        21.2
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "7889bb14-c710-47f5-8af2-914a8cd5ead3",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        22.925,
+        21.2
+      ],
+      "end": [
+        22.7848,
+        21.1348
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "891013f2-807a-44c8-8393-65cbd79a8c74",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        17.68,
+        19.6
+      ],
+      "end": [
+        17.1,
+        19.8
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "97eb3cd8-c766-4afe-80af-48322138f420",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        15.8125,
+        21.375
+      ],
+      "end": [
+        15.75,
+        21.325
+      ],
+      "width": 0.2
+    },
+    {
+      "uuid": "a1fdf5c0-0b76-4051-a0f8-3ae5333d9fc9",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        19.6657,
+        22.4939
+      ],
+      "end": [
+        18.975,
+        22.9
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "a76ef549-b5c8-4153-b928-a4be648b0ead",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        19.72,
+        19.4
+      ],
+      "end": [
+        19.7,
+        19.8
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "ab06ea04-7fbc-4c67-a3db-3f48a7f10c77",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        15.875,
+        21.425
+      ],
+      "end": [
+        15.875,
+        21.375
+      ],
+      "width": 0.2
+    },
+    {
+      "uuid": "c9e6b172-044f-4082-942b-5e6d9cc3feac",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        21.58,
+        18.5
+      ],
+      "end": [
+        21.525,
+        19.275
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "e574ff03-90b3-4dd8-a40c-8448b7d0ca54",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        20.5,
+        19.58
+      ],
+      "end": [
+        19.7,
+        19.8
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "e8c2a1e5-577b-4d7a-bf3c-a52f2bef9ebb",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        20.6976,
+        22.711
+      ],
+      "end": [
+        18.975,
+        22.9
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "e68e012c-815e-419a-b864-e21a15c01acd",
+      "net": "/SWDIO",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        17.65,
+        20.25
+      ],
+      "end": [
+        18.3,
+        20.9
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "411f8431-c4d0-40ca-be68-bcf0ff5fbdb2",
+      "net": "/SWDIO",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        17.316993,
+        17.785254
+      ],
+      "end": [
+        17.65,
+        20.25
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "02bb8448-d49a-46f5-bf25-e554bce39cad",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        16.232239,
+        20.503198
+      ],
+      "end": [
+        16.4,
+        19.94
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "36796a1b-3755-41cb-8201-0b387dc9f469",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.1,
+        19.64
+      ],
+      "end": [
+        16.4,
+        19.94
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "488475eb-f127-485d-9017-ec7a5b9ea2ab",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.1951,
+        19.1549
+      ],
+      "end": [
+        16.1,
+        19.25
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "58cef2c2-d1a5-4a94-b9b0-30d1c6dfc32e",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        17.58717,
+        19.1549
+      ],
+      "end": [
+        17.09663,
+        19.1549
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "689ad53d-87aa-409c-91eb-a293c7c1e907",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        17.625,
+        19.1249
+      ],
+      "end": [
+        17.595,
+        19.1549
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "735a1c9a-35e5-48dc-9c6b-246964d5e817",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        17.09663,
+        19.1549
+      ],
+      "end": [
+        16.1951,
+        19.1549
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "91e65448-0f74-461d-a2e5-a7fb29a567e2",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        17.595,
+        19.1549
+      ],
+      "end": [
+        17.58717,
+        19.1549
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "ab7fcaba-9241-46d5-a31e-2ece2e142dc3",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        17.8419,
+        18.5749
+      ],
+      "end": [
+        17.7219,
+        18.980618
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "baacab11-cce1-4626-9202-474a8640df1c",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        17.7219,
+        19.02017
+      ],
+      "end": [
+        17.652406,
+        19.089664
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "de28b2a0-686d-4872-acd7-a31f79a6b0df",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        17.652406,
+        19.089664
+      ],
+      "end": [
+        17.625,
+        19.1249
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "e6fda1a5-bbd8-4726-be4d-03d23b3ef617",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.1,
+        19.25
+      ],
+      "end": [
+        16.1,
+        19.64
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "fc75370d-49b5-4724-8e70-b49ab6f2e522",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        17.7219,
+        18.980618
+      ],
+      "end": [
+        17.7219,
+        19.02017
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "6838033e-28da-4a81-82c8-f0cb2572cb56",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        22.54,
+        21.85
+      ],
+      "end": [
+        23.9,
+        19.4
+      ],
+      "width": 0.2
+    },
+    {
+      "uuid": "0a408a6d-ed6c-4ff7-a317-cb78bffcfdcf",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        23.437859,
+        19.587348
+      ],
+      "end": [
+        23.9,
+        19.4
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "297c6ac8-b932-4cbe-acb4-93d914fc855e",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        18.8419,
+        18.5749
+      ],
+      "end": [
+        18.8419,
+        19.462658
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "622295a3-2555-41b6-a224-b8b3d3ef3c74",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        18.7,
+        19.5
+      ],
+      "end": [
+        18.7,
+        19.8
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "85e54449-fbdf-4f3b-b054-dc6a1beaf8c6",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        18.32,
+        19.6
+      ],
+      "end": [
+        19.08,
+        19.4
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "ccf46cdc-b18f-4474-8d95-8940843b34cb",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        22.91915,
+        19.93979
+      ],
+      "end": [
+        23.379023,
+        19.619256
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "cecb77df-ee4e-4372-97d3-441fe6922d50",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        24.173726,
+        19.673726
+      ],
+      "end": [
+        23.9,
+        19.4
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "066ded62-e016-47dd-a3a2-9622bc9881a6",
+      "net": "3V3",
+      "class": "PCB_ARC",
+      "layer": "B.Cu",
+      "start": [
+        23.379023,
+        19.619256
+      ],
+      "end": [
+        23.437859,
+        19.587348
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "9c54f217-0470-4683-8177-1a95c41a931b",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "In3.Cu",
+      "start": [
+        23.9,
+        19.4
+      ],
+      "end": [
+        22.676104,
+        18.591991
+      ],
+      "width": 0.4
+    },
+    {
+      "uuid": "ceddb99e-c246-4376-a4c5-3363b7c5048f",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "In3.Cu",
+      "start": [
+        18.7,
+        19.8
+      ],
+      "end": [
+        18.7,
+        20.7
+      ],
+      "width": 0.35
+    },
+    {
+      "uuid": "ed0828e9-5a8c-4a2a-896a-a38d76ca3963",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "In3.Cu",
+      "start": [
+        23.9,
+        19.4
+      ],
+      "end": [
+        24.675,
+        18.225
+      ],
+      "width": 0.4
+    },
+    {
+      "uuid": "f38e74dc-e8ac-4c5f-acf2-10ed2957fb92",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "In3.Cu",
+      "start": [
+        22.2,
+        21.1
+      ],
+      "end": [
+        23.9,
+        19.4
+      ],
+      "width": 0.35
+    },
+    {
+      "uuid": "1a91d52a-642f-47ac-97cf-0b4d37ab9f16",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.477289,
+        20.597289
+      ],
+      "end": [
+        16.6,
+        20.72
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "39972136-6267-4ac1-a859-551ca3a4135e",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.7087,
+        20.6824
+      ],
+      "end": [
+        17.7857,
+        20.9939
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "4338ee4f-27c4-4e59-9439-ead37d6c7125",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        15.478184,
+        20.597289
+      ],
+      "end": [
+        15.580895,
+        20.7
+      ],
+      "width": 0.35
+    },
+    {
+      "uuid": "80c04baf-0483-4f24-b1e7-2282e91324af",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.374578,
+        20.7
+      ],
+      "end": [
+        16.477289,
+        20.597289
+      ],
+      "width": 0.35
+    },
+    {
+      "uuid": "ac625e3f-52c0-4bd4-a61a-52d419aef1f5",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        15.580895,
+        20.7
+      ],
+      "end": [
+        16.374578,
+        20.7
+      ],
+      "width": 0.35
+    },
+    {
+      "uuid": "7b7e8dcf-9377-4ae5-9f24-e9de01927f0b",
+      "net": "/TXN_DRV",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        24.1,
+        18.0
+      ],
+      "end": [
+        23.7,
+        17.690001
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "4fd5c4ee-515c-4881-ae7e-abb2e1132a8a",
+      "net": "/TXN_DRV",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        22.85,
+        13.15
+      ],
+      "end": [
+        24.1,
+        18.0
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "210480b1-e165-4755-a32d-a52eb3b22a87",
+      "net": "/TXN",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        23.7,
+        18.709999
+      ],
+      "end": [
+        25.1031,
+        18.6808
+      ],
+      "width": 0.15
+    }
+  ],
+  "added": [
+    {
+      "uuid": "1f027ca2-4db9-4e83-974a-65e50add48df",
+      "net": "/SWCLK",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        22.0,
+        20.2
+      ],
+      "end": [
+        22.3,
+        20.099999
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "0412cdd9-f491-47d6-b2e4-2fb90d356a9f",
+      "net": "/SWCLK",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        22.0,
+        20.2
+      ],
+      "end": [
+        22.025,
+        19.225
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "426f74eb-8607-491d-8e33-900b50b1c86e",
+      "net": "/SWCLK",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        21.925,
+        18.975
+      ],
+      "end": [
+        20.503199,
+        17.369824
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "b1a96f8a-c054-496e-b349-e5d1b022bc94",
+      "net": "/SWCLK",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        22.025,
+        19.225
+      ],
+      "end": [
+        21.925,
+        18.975
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "b44eb7ca-306d-4235-939e-dd7d46c5a04b",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        20.15,
+        18.8
+      ],
+      "end": [
+        19.7,
+        17.975
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "d01f52a5-9f5e-44cb-9498-4299f056d16f",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        19.7,
+        17.975
+      ],
+      "end": [
+        19.708607,
+        17.977367
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "dc24b589-99cf-497d-ae68-5ad99d09ce26",
+      "net": "5V_LED",
+      "class": "PCB_VIA",
+      "layer": "F.Cu",
+      "xy": [
+        19.849999,
+        19.999999
+      ]
+    },
+    {
+      "uuid": "90fdbe79-3eac-4802-af11-3b1cc00ed4c3",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        21.3,
+        20.02
+      ],
+      "end": [
+        19.85,
+        20.3
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "a14a89d0-4fd7-485f-9304-ec8381b97dda",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        19.849999,
+        19.999999
+      ],
+      "end": [
+        19.85,
+        20.3
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "ae2035ee-a753-4eaf-9c19-96afbdaa7528",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        21.3,
+        20.02
+      ],
+      "end": [
+        21.45901,
+        21.58033
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "f67c0cf9-b512-4e8f-9af5-8c4d10d9034c",
+      "net": "5V_LED",
+      "class": "PCB_TRACK",
+      "layer": "In4.Cu",
+      "start": [
+        19.849999,
+        19.999999
+      ],
+      "end": [
+        20.15,
+        18.8
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "03bcce86-91d5-4f81-b445-6e9dafd71dd1",
+      "net": "GND",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        20.32,
+        19.4
+      ],
+      "end": [
+        21.3,
+        19.38
+      ],
+      "width": 0.2
+    },
+    {
+      "uuid": "32e77804-43f4-4ae2-a080-05d47e30a613",
+      "net": "/SWDIO",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        17.65,
+        19.8
+      ],
+      "end": [
+        18.3,
+        20.9
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "f5e5d652-a4bb-4465-b905-89d2f22a3348",
+      "net": "/SWDIO",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        17.3,
+        17.775
+      ],
+      "end": [
+        17.316993,
+        17.785254
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "f8d30138-a542-48a7-9dcf-fc58903f7378",
+      "net": "/SWDIO",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        17.65,
+        19.8
+      ],
+      "end": [
+        17.3,
+        17.775
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "785f33d4-2d32-4399-86dc-680c20014988",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        16.3,
+        19.8
+      ],
+      "end": [
+        16.232239,
+        20.503198
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "35ed1c93-e46b-48b9-b11a-8180d6ed8767",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        17.725,
+        19.0
+      ],
+      "end": [
+        17.8419,
+        18.5749
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "477c9e41-780b-49e0-804a-5a3575f47564",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.3,
+        19.8
+      ],
+      "end": [
+        16.1,
+        19.25
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "da063dac-c260-4480-a86b-d9f1babb40aa",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        17.6,
+        19.15
+      ],
+      "end": [
+        17.725,
+        19.0
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "e04a48cd-99d4-4880-8ce7-b079cc8943cd",
+      "net": "/NRST",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.1,
+        19.25
+      ],
+      "end": [
+        17.6,
+        19.15
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "a80b1eae-052b-4b4a-8446-c35e8d65b209",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "F.Cu",
+      "start": [
+        24.15,
+        19.0
+      ],
+      "end": [
+        22.54,
+        21.85
+      ],
+      "width": 0.2
+    },
+    {
+      "uuid": "21bb5e48-e12c-421b-98f3-781eddab9f43",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        22.248726,
+        19.576274
+      ],
+      "end": [
+        22.65,
+        19.7
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "3bcfbd68-0e0b-40cc-871d-ff08375a3ea0",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        22.9,
+        19.65
+      ],
+      "end": [
+        23.075,
+        19.575
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "6b5f6260-7750-4772-83e5-42ba58f1feea",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        19.0,
+        19.8
+      ],
+      "end": [
+        19.68,
+        19.4
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "d5c3bb98-398c-4a48-9ff1-d705a6ed41e9",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        23.075,
+        19.575
+      ],
+      "end": [
+        23.58033,
+        19.45901
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "eb394cf5-d2a9-4acd-a62d-273f63502709",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        22.65,
+        19.7
+      ],
+      "end": [
+        22.9,
+        19.65
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "f9644543-544c-4e8d-b715-6ba337e68877",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        24.15,
+        19.0
+      ],
+      "end": [
+        23.58033,
+        19.45901
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "fd532718-f0f3-4d0a-becb-ebf8e02abec5",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        18.87,
+        19.4
+      ],
+      "end": [
+        18.8419,
+        18.5749
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "10dbd3b2-f2f3-42a1-b218-4a98fefaf9ec",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "In3.Cu",
+      "start": [
+        24.15,
+        19.0
+      ],
+      "end": [
+        22.676104,
+        18.591991
+      ],
+      "width": 0.4
+    },
+    {
+      "uuid": "591d6e89-e155-448d-a482-dbd03675df61",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "In3.Cu",
+      "start": [
+        24.15,
+        19.0
+      ],
+      "end": [
+        22.2,
+        21.1
+      ],
+      "width": 0.35
+    },
+    {
+      "uuid": "60de744e-a733-4007-8d13-67b29718c797",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "In3.Cu",
+      "start": [
+        19.0,
+        19.8
+      ],
+      "end": [
+        18.7,
+        20.7
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "86064c84-8553-409a-ac89-ef5e0b79e0dc",
+      "net": "3V3",
+      "class": "PCB_TRACK",
+      "layer": "In3.Cu",
+      "start": [
+        24.15,
+        19.0
+      ],
+      "end": [
+        24.675,
+        18.225
+      ],
+      "width": 0.4
+    },
+    {
+      "uuid": "37bdd548-cc94-4e79-bba1-00a233327a05",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.3,
+        22.125
+      ],
+      "end": [
+        16.175,
+        21.925
+      ],
+      "width": 0.2
+    },
+    {
+      "uuid": "775de7c1-d921-48eb-a2ed-325e043b297c",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.85,
+        20.3
+      ],
+      "end": [
+        15.725,
+        20.475
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "98a9c336-2e4b-4358-968c-1dbc18260da7",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.175,
+        21.925
+      ],
+      "end": [
+        16.175,
+        20.65
+      ],
+      "width": 0.2
+    },
+    {
+      "uuid": "a31f3b61-d7ab-4920-aca5-0bc27401c8c6",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        18.07,
+        22.77
+      ],
+      "end": [
+        16.3,
+        22.125
+      ],
+      "width": 0.2
+    },
+    {
+      "uuid": "c1aeee86-bb7f-41ce-873e-10eff5e77348",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.35,
+        20.45
+      ],
+      "end": [
+        16.575,
+        20.375
+      ],
+      "width": 0.2
+    },
+    {
+      "uuid": "de84628b-4da6-498e-beb1-9ba947ac7545",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.575,
+        20.375
+      ],
+      "end": [
+        16.85,
+        20.3
+      ],
+      "width": 0.2
+    },
+    {
+      "uuid": "e95c4c02-0dd3-4f06-b38f-9b331b506aa4",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        16.175,
+        20.65
+      ],
+      "end": [
+        16.35,
+        20.45
+      ],
+      "width": 0.2
+    },
+    {
+      "uuid": "eb25500c-f8da-4879-aede-059b62f2bc81",
+      "net": "12V",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        15.725,
+        20.475
+      ],
+      "end": [
+        15.478184,
+        20.597289
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "2d5a6095-76d6-4cc7-8779-83cd9f82040e",
+      "net": "/TXN_DRV",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        23.7,
+        17.35
+      ],
+      "end": [
+        23.225,
+        17.6
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "960c0e79-986b-44cc-a9e0-e56d3a8e6513",
+      "net": "/TXN_DRV",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        23.225,
+        17.6
+      ],
+      "end": [
+        22.690001,
+        18.1
+      ],
+      "width": 0.3
+    },
+    {
+      "uuid": "9e89225d-5ce0-4c3e-b9f4-24c449d4cf09",
+      "net": "/TXN_DRV",
+      "class": "PCB_TRACK",
+      "layer": "In2.Cu",
+      "start": [
+        23.7,
+        17.35
+      ],
+      "end": [
+        22.85,
+        13.15
+      ],
+      "width": 0.15
+    },
+    {
+      "uuid": "26bcb0dc-3076-46cf-84a0-39e0379b2ea0",
+      "net": "/TXN",
+      "class": "PCB_TRACK",
+      "layer": "B.Cu",
+      "start": [
+        25.1031,
+        18.6808
+      ],
+      "end": [
+        23.709999,
+        18.1
+      ],
+      "width": 0.3
+    }
+  ],
+  "changed": [
+    {
+      "before": {
+        "uuid": "41807256-542f-4e11-af12-f879e81dd8d3",
+        "net": "/SWCLK",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          22.3,
+          19.2
+        ]
+      },
+      "after": {
+        "uuid": "41807256-542f-4e11-af12-f879e81dd8d3",
+        "net": "/SWCLK",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          22.0,
+          20.2
+        ]
+      }
+    },
+    {
+      "before": {
+        "uuid": "06336394-295f-4a59-a7a9-9101672984bb",
+        "net": "5V_LED",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          20.223242,
+          18.960665
+        ]
+      },
+      "after": {
+        "uuid": "06336394-295f-4a59-a7a9-9101672984bb",
+        "net": "5V_LED",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          20.15,
+          18.8
+        ]
+      }
+    },
+    {
+      "before": {
+        "uuid": "5f17de3d-aede-4855-b5be-18ae5acf4a9d",
+        "net": "/SWDIO",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          17.65,
+          20.25
+        ]
+      },
+      "after": {
+        "uuid": "5f17de3d-aede-4855-b5be-18ae5acf4a9d",
+        "net": "/SWDIO",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          17.65,
+          19.8
+        ]
+      }
+    },
+    {
+      "before": {
+        "uuid": "14293515-030e-40be-aa53-bf1b8f4e4967",
+        "net": "/NRST",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          16.4,
+          19.94
+        ]
+      },
+      "after": {
+        "uuid": "14293515-030e-40be-aa53-bf1b8f4e4967",
+        "net": "/NRST",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          16.3,
+          19.8
+        ]
+      }
+    },
+    {
+      "before": {
+        "uuid": "7b1ed53c-e051-4f1f-aa83-9d479bd4f2f6",
+        "net": "3V3",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          23.9,
+          19.4
+        ]
+      },
+      "after": {
+        "uuid": "7b1ed53c-e051-4f1f-aa83-9d479bd4f2f6",
+        "net": "3V3",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          24.15,
+          19.0
+        ]
+      }
+    },
+    {
+      "before": {
+        "uuid": "7f6370a6-a828-4bb4-99b2-477bb9db6440",
+        "net": "3V3",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          18.7,
+          19.8
+        ]
+      },
+      "after": {
+        "uuid": "7f6370a6-a828-4bb4-99b2-477bb9db6440",
+        "net": "3V3",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          19.0,
+          19.8
+        ]
+      }
+    },
+    {
+      "before": {
+        "uuid": "ea5765bb-e119-487e-84d7-c5e2cea0ee67",
+        "net": "/TXN_DRV",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          24.1,
+          18.0
+        ]
+      },
+      "after": {
+        "uuid": "ea5765bb-e119-487e-84d7-c5e2cea0ee67",
+        "net": "/TXN_DRV",
+        "class": "PCB_VIA",
+        "layer": "F.Cu",
+        "xy": [
+          23.7,
+          17.35
+        ]
+      }
+    }
+  ]
+}

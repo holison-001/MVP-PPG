@@ -1,0 +1,238 @@
+{
+  "ok": true,
+  "note": "원본을 저장하지 않고 메모리 복사본으로만 검사. 올바른 도형 16조건 통과, ID만 바꾼 이전 도형 실패.",
+  "valid_geometry_controls": [
+    {
+      "side": "F",
+      "angle": 0,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "F",
+      "angle": 45,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "F",
+      "angle": 90,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "F",
+      "angle": 135,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "F",
+      "angle": 180,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "F",
+      "angle": 225,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "F",
+      "angle": 270,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "F",
+      "angle": 315,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "B",
+      "angle": 0,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "B",
+      "angle": 45,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "B",
+      "angle": 90,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "B",
+      "angle": 135,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "B",
+      "angle": 180,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "B",
+      "angle": 225,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "B",
+      "angle": 270,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    },
+    {
+      "side": "B",
+      "angle": 315,
+      "geometry_errors": [],
+      "minimum_contacts": {
+        "1": true,
+        "4": true,
+        "8": true,
+        "9": true
+      }
+    }
+  ],
+  "renamed_bad_geometry_controls": [
+    {
+      "reference": "U4",
+      "renamed_id": "SleepBud:MCP1703A_MC_DFN8_3x2mm_P0.5mm",
+      "error_count": 20,
+      "errors": [
+        "U4.1: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U4.1: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U4.2: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U4.2: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U4.3: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U4.3: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U4.4: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U4.4: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U4.5: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U4.5: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U4.6: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U4.6: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U4.7: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U4.7: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U4.8: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U4.8: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U4.9: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U4: EP 페이스트는 무번호·비구리 0.70×0.60 mm 창 네 개여야 함",
+        "U4: 풋프린트 마스크 확장 0.025 mm가 명시되지 않음",
+        "U4: F.Fab 몸체 외곽이 3.00×2.00 mm와 다름"
+      ]
+    },
+    {
+      "reference": "U5",
+      "renamed_id": "SleepBud:MCP1703A_MC_DFN8_3x2mm_P0.5mm",
+      "error_count": 20,
+      "errors": [
+        "U5.1: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U5.1: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U5.2: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U5.2: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U5.3: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U5.3: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U5.4: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U5.4: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U5.5: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U5.5: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U5.6: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U5.6: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U5.7: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U5.7: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U5.8: 패드 중심/피치가 /MC 권장 랜드와 다름",
+        "U5.8: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U5.9: 패드 크기/형상이 /MC 권장 랜드와 다름",
+        "U5: EP 페이스트는 무번호·비구리 0.70×0.60 mm 창 네 개여야 함",
+        "U5: 풋프린트 마스크 확장 0.025 mm가 명시되지 않음",
+        "U5: F.Fab 몸체 외곽이 3.00×2.00 mm와 다름"
+      ]
+    }
+  ]
+}

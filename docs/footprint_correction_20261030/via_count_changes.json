@@ -1,0 +1,38 @@
+{
+  "before": {
+    "/SWCLK": 2,
+    "/SDA": 2,
+    "/SCL": 2,
+    "/LDO_EN": 1,
+    "/VLDO": 1,
+    "5V_LED": 3,
+    "GND": 32,
+    "/VREF": 1,
+    "/SWDIO": 2,
+    "/NRST": 1,
+    "3V3": 6,
+    "/RXN": 2,
+    "/12V_IN": 3,
+    "/UART_TX": 2,
+    "/TXN_DRV": 2,
+    "/RXP_RCV": 2
+  },
+  "after": {
+    "/SWCLK": 2,
+    "/SDA": 2,
+    "/SCL": 2,
+    "/LDO_EN": 1,
+    "/VLDO": 1,
+    "5V_LED": 2,
+    "GND": 26,
+    "/VREF": 1,
+    "/SWDIO": 2,
+    "/NRST": 1,
+    "3V3": 6,
+    "/RXN": 2,
+    "/12V_IN": 3,
+    "/UART_TX": 2,
+    "/TXN_DRV": 2,
+    "/RXP_RCV": 2
+  }
+}

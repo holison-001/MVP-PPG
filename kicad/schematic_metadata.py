@@ -73,6 +73,7 @@ def load_schematic_metadata(schematic_path=None):
             "value": comp.findtext("value", ""),
             "path": "/" + "/".join(path_parts),
             "fields": {
+                **{key: value for key, value in fields.items() if key not in {"Reference", "Value", "Footprint"}},
                 "MPN": fields.get("MPN", ""),
                 "Manufacturer": fields.get("Manufacturer", ""),
                 "Datasheet": fields.get("Datasheet", comp.findtext("datasheet", "")),

@@ -1,0 +1,169 @@
+{
+  "작성시각": "2026-10-30T20:48:14+09:00",
+  "상태": "재점검 완료, 발견한 U5 비아 마스크 간섭 보완 완료. 전체 제조 적합 확정은 아님",
+  "범위": {
+    "보드": "PPG 센서 보드",
+    "풋프린트": 42,
+    "실장부품": 31,
+    "납땜_검사패드": 11,
+    "품번확정_실장부품": 16,
+    "품번미정_실장부품": 15,
+    "UART보드_포함": false
+  },
+  "원본": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\ppg_pcb_v08.kicad_pcb",
+  "PCB_SHA256": "6ecb01c4b25c261f8b1177eeaa588a2399bdd461b8742e29ae4dc79dee950d23",
+  "회로도": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\ppg_pcb_v08.kicad_sch",
+  "SCH_SHA256": "563b6a61ee801f5fd92f1d3b1c7d3af9cb3f616f5718922d68e2b00ab73e5d3c",
+  "검사": {
+    "KiCad": "10.0.5",
+    "ERC_오류": 0,
+    "ERC_경고": 0,
+    "DRC_오류": 0,
+    "DRC_경고": 1,
+    "미연결": 0,
+    "회로도_불일치": 0,
+    "넷_층_비아_ESD": true,
+    "MCP_기존검사": true,
+    "MCP_전체단자_독립검사": true,
+    "DRC_실행파일_원본과동일해시": true
+  },
+  "보완": {
+    "status": "원본 반영 완료",
+    "source_sha256": "d08114116627216c4faf02b03e067e9aa3ccc1bb5c4b4610bc459989487d2610",
+    "candidate_sha256": "6ecb01c4b25c261f8b1177eeaa588a2399bdd461b8742e29ae4dc79dee950d23",
+    "backup": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\backups\\U5_EP_via_before_20261030_203844",
+    "uuid": "5b5ac3f3-b7a1-4f21-8dd1-9f7a1ec4ee17",
+    "net": "GND",
+    "diameter_mm": 0.5,
+    "drill_mm": 0.25,
+    "before": {
+      "xy_mm": [
+        24.0901,
+        21.2901
+      ],
+      "hole_to_ep_copper_mm": 0.005238462492840305,
+      "hole_to_ep_mask_opening_mm": 0.0,
+      "hole_mask_overlap_mm2": 0.0018073814796556477,
+      "B_mask_tented": true
+    },
+    "after": {
+      "xy_mm": [
+        24.25,
+        21.45
+      ],
+      "hole_to_ep_copper_mm": 0.23137121111629871,
+      "hole_to_ep_mask_opening_mm": 0.20637121111629741,
+      "hole_mask_overlap_mm2": 0.0,
+      "B_mask_tented": true
+    },
+    "change": "부품 위치·풋프린트·배선 트랙은 변경하지 않고 GND 비아 한 개 위치만 변경 후 기존 규칙으로 전층 재푸어",
+    "applied_at_kst": "2026-10-30T20:42:31",
+    "final_source": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\ppg_pcb_v08.kicad_pcb",
+    "final_sha256": "6ecb01c4b25c261f8b1177eeaa588a2399bdd461b8742e29ae4dc79dee950d23",
+    "footprints_unchanged": 42,
+    "tracks_unchanged": 242,
+    "via_count": 57,
+    "gnd_via_count": 26,
+    "drc_errors": 0,
+    "drc_warnings": [
+      {
+        "description": "풋프린트 'ST_UFQFPN-20_3x3mm_P0.5mm'이(가) 라이브러리 'Package_DFN_QFN'의 사본과 일치하지 않습니다",
+        "items": [
+          {
+            "description": "풋프린트 U2",
+            "pos": {
+              "x": 18.3419,
+              "y": 17.2749
+            },
+            "uuid": "d82884e1-378d-4449-a414-f8b884646dbb"
+          }
+        ],
+        "severity": "warning",
+        "type": "lib_footprint_mismatch"
+      }
+    ],
+    "unconnected": 0,
+    "schematic_parity": 0
+  },
+  "품번미정": [
+    "C1",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "R1",
+    "R2",
+    "R4"
+  ],
+  "제조사_권장랜드_도형_마스크차이": [
+    "D6",
+    "D7",
+    "D8",
+    "FB1",
+    "R3",
+    "R5",
+    "R6",
+    "R7",
+    "R8"
+  ],
+  "추가_문구오류": {
+    "C17": "Description은 U2 VDD bypass, 실제 연결은 5V_LED–GND. 이번에는 문구 변경 없이 기록함"
+  },
+  "남은_검증한계": [
+    "품번 미정 15개의 제조사 전극 도면·실장 품번 대조 불가",
+    "권장 랜드·마스크 차이 9개는 실장 공정 적합성 미확정이며 패키지 오적용으로 판정하지 않음",
+    "U2와 D1의 공식 도면 이미지는 이번 다운로드/표시 제한으로 새 시각 대조 미완료; 공식 문서 수치·핀맵은 확인",
+    "실장 위치 오차·납땜 품질·실물 쇼트 원인·전원 및 열 시험 미실시",
+    "현재 BOM 엑셀 재독출 검사는 이번 범위에 포함하지 않음"
+  ],
+  "DRC_기존제외검사": [
+    {
+      "description": "Footprint has no courtyard defined",
+      "key": "missing_courtyard"
+    },
+    {
+      "description": "Track endpoint not centered on via",
+      "key": "track_not_centered_on_via"
+    },
+    {
+      "description": "Tuning profile track geometries",
+      "key": "tuning_profile_track_geometries"
+    },
+    {
+      "description": "Footprint doesn't match symbol's footprint filters",
+      "key": "footprint_filters_mismatch"
+    },
+    {
+      "description": "Footprint component type doesn't match footprint pads",
+      "key": "footprint_type_mismatch"
+    }
+  ],
+  "ERC_기존제외검사": [
+    {
+      "description": "Global label only appears once in the schematic",
+      "key": "single_global_label"
+    },
+    {
+      "description": "Four connection points are joined together",
+      "key": "four_way_junction"
+    },
+    {
+      "description": "SPICE model issue",
+      "key": "simulation_model_issue"
+    },
+    {
+      "description": "Assigned footprint doesn't match footprint filters",
+      "key": "footprint_filter"
+    }
+  ],
+  "거버_패널_좌표_BOM_재출력": false,
+  "Git_커밋_업로드": false,
+  "상세보고서": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\docs\\footprint_reaudit_20261030\\REPORT.md"
+}

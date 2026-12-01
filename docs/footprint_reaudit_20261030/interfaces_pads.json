@@ -1,0 +1,609 @@
+{
+  "date_kst": "2026-10-30T20:32:05",
+  "source_board": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\ppg_pcb_v08.kicad_pcb",
+  "source_board_sha256": "d08114116627216c4faf02b03e067e9aa3ccc1bb5c4b4610bc459989487d2610",
+  "source_schematic_sha256": "563b6a61ee801f5fd92f1d3b1c7d3af9cb3f616f5718922d68e2b00ab73e5d3c",
+  "ok": true,
+  "errors": [],
+  "entries": [
+    {
+      "refs": [
+        "U3"
+      ],
+      "mpn": "XR33194ESBTR",
+      "status": "일치",
+      "errors": [],
+      "side": "B.Cu",
+      "rotation_deg": 45.0,
+      "body_nominal_mm": [
+        1.6,
+        2.9
+      ],
+      "body_min_max_mm": {
+        "x": [
+          1.5,
+          1.7
+        ],
+        "y": [
+          2.8,
+          3.0
+        ]
+      },
+      "height_mm": [
+        0.75,
+        0.8
+      ],
+      "pitch_mm": 0.95,
+      "pad_column_spacing_mm": 2.4,
+      "recommended_land_mm": [
+        0.8,
+        0.63
+      ],
+      "exposed_pad": false,
+      "NC": false,
+      "pin_rows": [
+        {
+          "pin": "1",
+          "function": "DI",
+          "net": "/UART_TX",
+          "schematic_net": "/UART_TX",
+          "absolute_mm": [
+            22.823223,
+            15.42028
+          ],
+          "normalized_top_view_mm": [
+            -1.200001,
+            -0.95
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.12950006649205886,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.05049938606643507
+        },
+        {
+          "pin": "2",
+          "function": "VCC",
+          "net": "3V3",
+          "schematic_net": "3V3",
+          "absolute_mm": [
+            22.151472,
+            14.748528
+          ],
+          "normalized_top_view_mm": [
+            -1.2,
+            0.0
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.1295000664920593,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.05050009317321447
+        },
+        {
+          "pin": "3",
+          "function": "DE",
+          "net": "3V3",
+          "schematic_net": "3V3",
+          "absolute_mm": [
+            21.47972,
+            14.076777
+          ],
+          "normalized_top_view_mm": [
+            -1.200001,
+            0.95
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.1295000664920593,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.06992539805109649
+        },
+        {
+          "pin": "4",
+          "function": "Z",
+          "net": "/TXN_DRV",
+          "schematic_net": "/TXN_DRV",
+          "absolute_mm": [
+            23.176777,
+            12.37972
+          ],
+          "normalized_top_view_mm": [
+            1.200001,
+            0.95
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.12950006649205886,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.05049938606643419
+        },
+        {
+          "pin": "5",
+          "function": "GND",
+          "net": "GND",
+          "schematic_net": "GND",
+          "absolute_mm": [
+            23.848528,
+            13.051472
+          ],
+          "normalized_top_view_mm": [
+            1.2,
+            0.0
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.1295000664920593,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.22544578764538087
+        },
+        {
+          "pin": "6",
+          "function": "Y",
+          "net": "/TXP_DRV",
+          "schematic_net": "/TXP_DRV",
+          "absolute_mm": [
+            24.52028,
+            13.723223
+          ],
+          "normalized_top_view_mm": [
+            1.200001,
+            -0.95
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.1295000664920593,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.0504993860664324
+        }
+      ],
+      "source_pdf": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\docs\\footprint_reaudit_20261030\\sources\\XR33194_current.pdf",
+      "source_pdf_sha256": "a06a598663910b7c559a1fcba75c066119532e70b47b577d4009be98ad17ad72",
+      "source_pages": [
+        5,
+        11
+      ],
+      "package_document": "POD-00000179 Rev.B; 데이터시트 Rev.2A",
+      "visual_verified": true
+    },
+    {
+      "refs": [
+        "U6"
+      ],
+      "mpn": "XR33183ESBTR",
+      "status": "일치",
+      "errors": [],
+      "side": "B.Cu",
+      "rotation_deg": 180.0,
+      "body_nominal_mm": [
+        1.6,
+        2.9
+      ],
+      "body_min_max_mm": {
+        "x": [
+          1.5,
+          1.7
+        ],
+        "y": [
+          2.8,
+          3.0
+        ]
+      },
+      "height_mm": [
+        0.75,
+        0.8
+      ],
+      "pitch_mm": 0.95,
+      "pad_column_spacing_mm": 2.4,
+      "recommended_land_mm": [
+        0.8,
+        0.63
+      ],
+      "exposed_pad": false,
+      "NC": false,
+      "pin_rows": [
+        {
+          "pin": "1",
+          "function": "VCC",
+          "net": "3V3",
+          "schematic_net": "3V3",
+          "absolute_mm": [
+            19.01,
+            12.8163
+          ],
+          "normalized_top_view_mm": [
+            -1.2,
+            -0.95
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.12949999999999898,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.08141721377310007
+        },
+        {
+          "pin": "2",
+          "function": "GND",
+          "net": "GND",
+          "schematic_net": "GND",
+          "absolute_mm": [
+            19.01,
+            13.7663
+          ],
+          "normalized_top_view_mm": [
+            -1.2,
+            0.0
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.12949999999999964,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.17058031857309788
+        },
+        {
+          "pin": "3",
+          "function": "RO",
+          "net": "/UART_RX",
+          "schematic_net": "/UART_RX",
+          "absolute_mm": [
+            19.01,
+            14.7163
+          ],
+          "normalized_top_view_mm": [
+            -1.2,
+            0.95
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.12949999999999898,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.07962475856929643
+        },
+        {
+          "pin": "4",
+          "function": "B",
+          "net": "/RXN_RCV",
+          "schematic_net": "/RXN_RCV",
+          "absolute_mm": [
+            16.61,
+            14.7163
+          ],
+          "normalized_top_view_mm": [
+            1.2,
+            0.95
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.12949999999999898,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.1195556977671142
+        },
+        {
+          "pin": "5",
+          "function": "EN(액티브 로우)",
+          "net": "GND",
+          "schematic_net": "GND",
+          "absolute_mm": [
+            16.61,
+            13.7663
+          ],
+          "normalized_top_view_mm": [
+            1.2,
+            0.0
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.12949999999999964,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.38499999999999984
+        },
+        {
+          "pin": "6",
+          "function": "A",
+          "net": "/RXP_RCV",
+          "schematic_net": "/RXP_RCV",
+          "absolute_mm": [
+            16.61,
+            12.8163
+          ],
+          "normalized_top_view_mm": [
+            1.2,
+            -0.95
+          ],
+          "pad_mm": [
+            0.8,
+            0.63
+          ],
+          "matches_official_land": true,
+          "layers_correct": true,
+          "net_correct": true,
+          "minimum_contact_extreme_cases_mm2": 0.12949999999999898,
+          "max_lead_envelope_foreign_copper_intersections": [],
+          "max_lead_envelope_min_other_net_gap_mm": 0.050499999999999545
+        }
+      ],
+      "source_pdf": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\docs\\footprint_reaudit_20261030\\sources\\XR33183_current.pdf",
+      "source_pdf_sha256": "a444cd1dddcaa40c120b9f088f623adb3ba02bf392c71365c64c78fb6bb56bab",
+      "source_pages": [
+        4,
+        11
+      ],
+      "package_document": "POD-00000179 Rev.B; 데이터시트 Rev.2A",
+      "visual_verified": true
+    }
+  ],
+  "custom_pads": [
+    {
+      "ref": "J1",
+      "kind": "전선 납땜 랜드",
+      "mounted_component": false,
+      "diameter_mm": 1.2,
+      "net": "/12V_IN",
+      "position_mm": [
+        19.2172,
+        11.209
+      ],
+      "layers": [
+        "B.Cu",
+        "B.Mask",
+        "B.Paste"
+      ],
+      "has_solder_paste": true,
+      "status": "설계 형상·연결 일치",
+      "mechanical_fit_limit": "전선 굵기/포고핀 제조사 품번 미지정으로 상대 실물 부품의 기계 적합성까지 확정하지 않음"
+    },
+    {
+      "ref": "J2",
+      "kind": "전선 납땜 랜드",
+      "mounted_component": false,
+      "diameter_mm": 1.2,
+      "net": "GND",
+      "position_mm": [
+        20.6976,
+        22.711
+      ],
+      "layers": [
+        "B.Cu",
+        "B.Mask",
+        "B.Paste"
+      ],
+      "has_solder_paste": true,
+      "status": "설계 형상·연결 일치",
+      "mechanical_fit_limit": "전선 굵기/포고핀 제조사 품번 미지정으로 상대 실물 부품의 기계 적합성까지 확정하지 않음"
+    },
+    {
+      "ref": "J3",
+      "kind": "전선 납땜 랜드",
+      "mounted_component": false,
+      "diameter_mm": 1.2,
+      "net": "/TXP",
+      "position_mm": [
+        25.5,
+        15.9
+      ],
+      "layers": [
+        "B.Cu",
+        "B.Mask",
+        "B.Paste"
+      ],
+      "has_solder_paste": true,
+      "status": "설계 형상·연결 일치",
+      "mechanical_fit_limit": "전선 굵기/포고핀 제조사 품번 미지정으로 상대 실물 부품의 기계 적합성까지 확정하지 않음"
+    },
+    {
+      "ref": "J4",
+      "kind": "전선 납땜 랜드",
+      "mounted_component": false,
+      "diameter_mm": 1.2,
+      "net": "/TXN",
+      "position_mm": [
+        25.1031,
+        18.6808
+      ],
+      "layers": [
+        "B.Cu",
+        "B.Mask",
+        "B.Paste"
+      ],
+      "has_solder_paste": true,
+      "status": "설계 형상·연결 일치",
+      "mechanical_fit_limit": "전선 굵기/포고핀 제조사 품번 미지정으로 상대 실물 부품의 기계 적합성까지 확정하지 않음"
+    },
+    {
+      "ref": "J5",
+      "kind": "전선 납땜 랜드",
+      "mounted_component": false,
+      "diameter_mm": 1.2,
+      "net": "/RXP",
+      "position_mm": [
+        14.4,
+        18.5
+      ],
+      "layers": [
+        "B.Cu",
+        "B.Mask",
+        "B.Paste"
+      ],
+      "has_solder_paste": true,
+      "status": "설계 형상·연결 일치",
+      "mechanical_fit_limit": "전선 굵기/포고핀 제조사 품번 미지정으로 상대 실물 부품의 기계 적합성까지 확정하지 않음"
+    },
+    {
+      "ref": "J6",
+      "kind": "전선 납땜 랜드",
+      "mounted_component": false,
+      "diameter_mm": 1.2,
+      "net": "/RXN",
+      "position_mm": [
+        15.0655,
+        13.9497
+      ],
+      "layers": [
+        "B.Cu",
+        "B.Mask",
+        "B.Paste"
+      ],
+      "has_solder_paste": true,
+      "status": "설계 형상·연결 일치",
+      "mechanical_fit_limit": "전선 굵기/포고핀 제조사 품번 미지정으로 상대 실물 부품의 기계 적합성까지 확정하지 않음"
+    },
+    {
+      "ref": "J7",
+      "kind": "포고 테스트 랜드",
+      "mounted_component": false,
+      "diameter_mm": 0.8,
+      "net": "/SWDIO",
+      "position_mm": [
+        18.73,
+        21.85
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "has_solder_paste": false,
+      "status": "설계 형상·연결 일치",
+      "mechanical_fit_limit": "전선 굵기/포고핀 제조사 품번 미지정으로 상대 실물 부품의 기계 적합성까지 확정하지 않음"
+    },
+    {
+      "ref": "J8",
+      "kind": "포고 테스트 랜드",
+      "mounted_component": false,
+      "diameter_mm": 0.8,
+      "net": "/SWCLK",
+      "position_mm": [
+        21.27,
+        21.85
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "has_solder_paste": false,
+      "status": "설계 형상·연결 일치",
+      "mechanical_fit_limit": "전선 굵기/포고핀 제조사 품번 미지정으로 상대 실물 부품의 기계 적합성까지 확정하지 않음"
+    },
+    {
+      "ref": "J9",
+      "kind": "포고 테스트 랜드",
+      "mounted_component": false,
+      "diameter_mm": 0.8,
+      "net": "/NRST",
+      "position_mm": [
+        17.46,
+        21.85
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "has_solder_paste": false,
+      "status": "설계 형상·연결 일치",
+      "mechanical_fit_limit": "전선 굵기/포고핀 제조사 품번 미지정으로 상대 실물 부품의 기계 적합성까지 확정하지 않음"
+    },
+    {
+      "ref": "J10",
+      "kind": "포고 테스트 랜드",
+      "mounted_component": false,
+      "diameter_mm": 0.8,
+      "net": "GND",
+      "position_mm": [
+        20.0,
+        21.85
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "has_solder_paste": false,
+      "status": "설계 형상·연결 일치",
+      "mechanical_fit_limit": "전선 굵기/포고핀 제조사 품번 미지정으로 상대 실물 부품의 기계 적합성까지 확정하지 않음"
+    },
+    {
+      "ref": "J11",
+      "kind": "포고 테스트 랜드",
+      "mounted_component": false,
+      "diameter_mm": 0.8,
+      "net": "3V3",
+      "position_mm": [
+        22.54,
+        21.85
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "has_solder_paste": false,
+      "status": "설계 형상·연결 일치",
+      "mechanical_fit_limit": "전선 굵기/포고핀 제조사 품번 미지정으로 상대 실물 부품의 기계 적합성까지 확정하지 않음"
+    }
+  ],
+  "manufacturing_notes": [
+    "J1~J6는 B.Paste를 포함한다. Ø1.2 mm 전선 납땜 랜드에 스텐실 인쇄가 포함되는 현재 설계이며 무페이스트로 판정하지 않았다.",
+    "J7~J11는 Ø0.8 mm 구리/마스크만 있고 페이스트가 없다. 포고패드 배열 피치는 1.27 mm이다."
+  ],
+  "method": "현재 저장 PCB 실형상, 현재 회로도 XML, 제조사 공식 최신 다운로드 PDF 도면의 독립 대조. 바닥면 미러/회전을 제거한 복사본으로 권장 랜드 대조 후 실제 배치 좌표로 단자 포락선과 타넷 구리·비아·배선·푸어를 검사. 원본 수정 없음.",
+  "limits": [
+    "최대 단자 포락선 검사는 도면 기계 공차 범위의 평면 투영이며 실물 실장 위치 오차·납땜 높이·공정 신뢰성을 검증한 것이 아니다.",
+    "ST/다른 IC 및 수동소자는 별도 담당 검사 범위이다."
+  ],
+  "sources": [
+    "https://www.maxlinear.com/ds/xr33193_xr33194_xr33195.pdf",
+    "https://www.maxlinear.com/ds/xr33180_xr33181_xr33183_xr33184.pdf"
+  ]
+}

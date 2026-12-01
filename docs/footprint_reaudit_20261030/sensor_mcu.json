@@ -1,0 +1,1340 @@
+{
+  "source_board": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\ppg_pcb_v08.kicad_pcb",
+  "source_board_sha256": "d08114116627216c4faf02b03e067e9aa3ccc1bb5c4b4610bc459989487d2610",
+  "method": "현재 PCB를 새로 읽어 패드 실제 폴리곤·마스크/페이스트 층·핀별 넷을 대조. 제조사 공식 자료 재조회. 원본 수정 없음.",
+  "entries": [
+    {
+      "ref": "U1",
+      "mpn": "MAXM86161EFD+",
+      "status": "수치 및 핀맵 대조 일치",
+      "errors": [],
+      "pcb_side": "F.Cu",
+      "pcb_rotation_deg": 0.0,
+      "pads": [
+        {
+          "pin": "1",
+          "pcb_net": "/SDA",
+          "schematic_net": "/SDA",
+          "canonical_center_mm": [
+            -0.95,
+            -1.8
+          ],
+          "effective_copper_bbox_mm": [
+            -1.28,
+            -2.0,
+            -0.62,
+            -1.6
+          ],
+          "copper_area_mm2": 0.25461471727999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "2",
+          "pcb_net": "/SCL",
+          "schematic_net": "/SCL",
+          "canonical_center_mm": [
+            -0.95,
+            -1.2
+          ],
+          "effective_copper_bbox_mm": [
+            -1.28,
+            -1.4,
+            -0.62,
+            -1.0
+          ],
+          "copper_area_mm2": 0.25461471727999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "3",
+          "pcb_net": "/LDO_EN",
+          "schematic_net": "/LDO_EN",
+          "canonical_center_mm": [
+            -0.95,
+            -0.6
+          ],
+          "effective_copper_bbox_mm": [
+            -1.28,
+            -0.8,
+            -0.62,
+            -0.4
+          ],
+          "copper_area_mm2": 0.25461471727999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "4",
+          "pcb_net": "/VLDO",
+          "schematic_net": "/VLDO",
+          "canonical_center_mm": [
+            -0.95,
+            0.0
+          ],
+          "effective_copper_bbox_mm": [
+            -1.28,
+            -0.2,
+            -0.62,
+            0.2
+          ],
+          "copper_area_mm2": 0.25461471728,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "5",
+          "pcb_net": "5V_LED",
+          "schematic_net": "5V_LED",
+          "canonical_center_mm": [
+            -0.95,
+            0.599999
+          ],
+          "effective_copper_bbox_mm": [
+            -1.28,
+            0.399999,
+            -0.62,
+            0.799999
+          ],
+          "copper_area_mm2": 0.25461471728,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "6",
+          "pcb_net": "unconnected-(U1-NC-Pad6)",
+          "schematic_net": "unconnected-(U1-NC-Pad6)",
+          "canonical_center_mm": [
+            -0.95,
+            1.2
+          ],
+          "effective_copper_bbox_mm": [
+            -1.28,
+            1.0,
+            -0.62,
+            1.4
+          ],
+          "copper_area_mm2": 0.25461471727999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "7",
+          "pcb_net": "unconnected-(U1-NC-Pad7)",
+          "schematic_net": "unconnected-(U1-NC-Pad7)",
+          "canonical_center_mm": [
+            -0.95,
+            1.799999
+          ],
+          "effective_copper_bbox_mm": [
+            -1.28,
+            1.599999,
+            -0.62,
+            1.999999
+          ],
+          "copper_area_mm2": 0.25461471728,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "8",
+          "pcb_net": "unconnected-(U1-NC-Pad8)",
+          "schematic_net": "unconnected-(U1-NC-Pad8)",
+          "canonical_center_mm": [
+            0.95,
+            1.799999
+          ],
+          "effective_copper_bbox_mm": [
+            0.62,
+            1.599999,
+            1.28,
+            1.999999
+          ],
+          "copper_area_mm2": 0.25461471728,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "9",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "canonical_center_mm": [
+            0.95,
+            1.2
+          ],
+          "effective_copper_bbox_mm": [
+            0.62,
+            1.0,
+            1.28,
+            1.4
+          ],
+          "copper_area_mm2": 0.25461471727999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "10",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "canonical_center_mm": [
+            0.95,
+            0.599999
+          ],
+          "effective_copper_bbox_mm": [
+            0.62,
+            0.399999,
+            1.28,
+            0.799999
+          ],
+          "copper_area_mm2": 0.25461471728,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "11",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "canonical_center_mm": [
+            0.95,
+            0.0
+          ],
+          "effective_copper_bbox_mm": [
+            0.62,
+            -0.2,
+            1.28,
+            0.2
+          ],
+          "copper_area_mm2": 0.25461471728,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "12",
+          "pcb_net": "/VREF",
+          "schematic_net": "/VREF",
+          "canonical_center_mm": [
+            0.95,
+            -0.6
+          ],
+          "effective_copper_bbox_mm": [
+            0.62,
+            -0.8,
+            1.28,
+            -0.4
+          ],
+          "copper_area_mm2": 0.25461471727999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "13",
+          "pcb_net": "unconnected-(U1-GPIO-Pad13)",
+          "schematic_net": "unconnected-(U1-GPIO-Pad13)",
+          "canonical_center_mm": [
+            0.95,
+            -1.2
+          ],
+          "effective_copper_bbox_mm": [
+            0.62,
+            -1.4,
+            1.28,
+            -1.0
+          ],
+          "copper_area_mm2": 0.25461471727999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        },
+        {
+          "pin": "14",
+          "pcb_net": "unconnected-(U1-INTB-Pad14)",
+          "schematic_net": "unconnected-(U1-INTB-Pad14)",
+          "canonical_center_mm": [
+            0.95,
+            -1.8
+          ],
+          "effective_copper_bbox_mm": [
+            0.62,
+            -2.0,
+            1.28,
+            -1.6
+          ],
+          "copper_area_mm2": 0.25461471727999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.66,
+            0.4
+          ],
+          "shape": 4
+        }
+      ],
+      "metal_envelope": [
+        {
+          "pin": "1",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000012
+        },
+        {
+          "pin": "2",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000012
+        },
+        {
+          "pin": "3",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000006
+        },
+        {
+          "pin": "4",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000003
+        },
+        {
+          "pin": "5",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000006
+        },
+        {
+          "pin": "6",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000012
+        },
+        {
+          "pin": "7",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000012
+        },
+        {
+          "pin": "8",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000012
+        },
+        {
+          "pin": "9",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000012
+        },
+        {
+          "pin": "10",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000006
+        },
+        {
+          "pin": "11",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000003
+        },
+        {
+          "pin": "12",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000006
+        },
+        {
+          "pin": "13",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000012
+        },
+        {
+          "pin": "14",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.19250000000000012
+        }
+      ],
+      "metal_scope": "치수 한계에 따른 포락 검사. 실장 위치 오차·핀 위치 공차·땜납 번짐을 모두 합한 생산 공정 공차 검증은 아님.",
+      "notes": [
+        "OLGA-14 F142A4+1, 본체 2.9×4.3 mm, 14개 패드 0.66×0.40 mm, 피치0.60 mm, 열간격1.90 mm.",
+        "핀6/7/8은 납땜하되 외부 연결금지 NC. 실제 패드 모두 독립 미연결이며 페이스트가 있음.",
+        "핀13 GPIO 및14 INTB 미연결 상태는 설계 기능 선택이며 패키지 핀 누락 아님.",
+        "별도 중앙 EP 없음."
+      ],
+      "sources": [
+        {
+          "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/maxm86161.pdf",
+          "revision": "Rev1 (2023-04)",
+          "pages": [
+            7,
+            14
+          ]
+        },
+        {
+          "url": "https://mds.analog.com/api/public/content/90-100106.pdf",
+          "revision": "RevA",
+          "pages": [
+            1
+          ]
+        },
+        {
+          "url": "https://mds.analog.com/api/public/content/21-100309.pdf",
+          "revision": "RevB",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "visual_verification": {
+        "completed": true,
+        "method": "보존된 제조사 원문 21-100309 RevB/90-100106 RevA를 다시 렌더하여 윗면/아랫면 핀1, 단자 배열, 치수 대조. 권장랜드 공식URL도 재조회."
+      },
+      "mask_paste_overrides": {
+        "footprint": {
+          "GetLocalSolderMaskMargin": null,
+          "GetLocalSolderPasteMargin": null,
+          "GetLocalSolderPasteMarginRatio": null
+        },
+        "pads": {
+          "1": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "2": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "3": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "4": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "5": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "6": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "7": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "8": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "9": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "10": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "11": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "12": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "13": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "14": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          }
+        }
+      }
+    },
+    {
+      "ref": "U2",
+      "mpn": "STM32C011F6U6",
+      "status": "수치 및 핀맵 대조 일치",
+      "errors": [],
+      "pcb_side": "B.Cu",
+      "pcb_rotation_deg": 90.0,
+      "pads": [
+        {
+          "pin": "1",
+          "pcb_net": "unconnected-(U2-PC15-Pad1)",
+          "schematic_net": "unconnected-(U2-PC15-Pad1)",
+          "canonical_center_mm": [
+            -1.475,
+            -1.0
+          ],
+          "effective_copper_bbox_mm": [
+            -1.65,
+            -1.15,
+            -1.15,
+            -0.85
+          ],
+          "copper_area_mm2": 0.13874999999999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.35,
+            0.3
+          ],
+          "shape": 6
+        },
+        {
+          "pin": "2",
+          "pcb_net": "3V3",
+          "schematic_net": "3V3",
+          "canonical_center_mm": [
+            -1.3,
+            -0.5
+          ],
+          "effective_copper_bbox_mm": [
+            -1.65,
+            -0.65,
+            -0.95,
+            -0.35
+          ],
+          "copper_area_mm2": 0.21000000000000002,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.7,
+            0.3
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "3",
+          "pcb_net": "GND",
+          "schematic_net": "GND",
+          "canonical_center_mm": [
+            -1.3,
+            0.0
+          ],
+          "effective_copper_bbox_mm": [
+            -1.65,
+            -0.15,
+            -0.95,
+            0.15
+          ],
+          "copper_area_mm2": 0.21,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.7,
+            0.3
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "4",
+          "pcb_net": "/NRST",
+          "schematic_net": "/NRST",
+          "canonical_center_mm": [
+            -1.3,
+            0.5
+          ],
+          "effective_copper_bbox_mm": [
+            -1.65,
+            0.35,
+            -0.95,
+            0.65
+          ],
+          "copper_area_mm2": 0.21000000000000002,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.7,
+            0.3
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "5",
+          "pcb_net": "unconnected-(U2-PA0-Pad5)",
+          "schematic_net": "unconnected-(U2-PA0-Pad5)",
+          "canonical_center_mm": [
+            -1.475,
+            1.0
+          ],
+          "effective_copper_bbox_mm": [
+            -1.65,
+            0.85,
+            -1.15,
+            1.15
+          ],
+          "copper_area_mm2": 0.13874999999999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.35,
+            0.3
+          ],
+          "shape": 6
+        },
+        {
+          "pin": "6",
+          "pcb_net": "unconnected-(U2-PA1-Pad6)",
+          "schematic_net": "unconnected-(U2-PA1-Pad6)",
+          "canonical_center_mm": [
+            -1.0,
+            1.475
+          ],
+          "effective_copper_bbox_mm": [
+            -1.15,
+            1.15,
+            -0.85,
+            1.65
+          ],
+          "copper_area_mm2": 0.13874999999999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.3,
+            0.35
+          ],
+          "shape": 6
+        },
+        {
+          "pin": "7",
+          "pcb_net": "unconnected-(U2-PA2-Pad7)",
+          "schematic_net": "unconnected-(U2-PA2-Pad7)",
+          "canonical_center_mm": [
+            -0.5,
+            1.3
+          ],
+          "effective_copper_bbox_mm": [
+            -0.65,
+            0.95,
+            -0.35,
+            1.65
+          ],
+          "copper_area_mm2": 0.21000000000000002,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.3,
+            0.7
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "8",
+          "pcb_net": "unconnected-(U2-PA3-Pad8)",
+          "schematic_net": "unconnected-(U2-PA3-Pad8)",
+          "canonical_center_mm": [
+            0.0,
+            1.3
+          ],
+          "effective_copper_bbox_mm": [
+            -0.15,
+            0.95,
+            0.15,
+            1.65
+          ],
+          "copper_area_mm2": 0.21,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.3,
+            0.7
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "9",
+          "pcb_net": "unconnected-(U2-PA4-Pad9)",
+          "schematic_net": "unconnected-(U2-PA4-Pad9)",
+          "canonical_center_mm": [
+            0.5,
+            1.3
+          ],
+          "effective_copper_bbox_mm": [
+            0.35,
+            0.95,
+            0.65,
+            1.65
+          ],
+          "copper_area_mm2": 0.21000000000000002,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.3,
+            0.7
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "10",
+          "pcb_net": "unconnected-(U2-PA5-Pad10)",
+          "schematic_net": "unconnected-(U2-PA5-Pad10)",
+          "canonical_center_mm": [
+            1.0,
+            1.475
+          ],
+          "effective_copper_bbox_mm": [
+            0.85,
+            1.15,
+            1.15,
+            1.65
+          ],
+          "copper_area_mm2": 0.13874999999999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.3,
+            0.35
+          ],
+          "shape": 6
+        },
+        {
+          "pin": "11",
+          "pcb_net": "unconnected-(U2-PA6-Pad11)",
+          "schematic_net": "unconnected-(U2-PA6-Pad11)",
+          "canonical_center_mm": [
+            1.475,
+            1.0
+          ],
+          "effective_copper_bbox_mm": [
+            1.15,
+            0.85,
+            1.65,
+            1.15
+          ],
+          "copper_area_mm2": 0.13874999999999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.35,
+            0.3
+          ],
+          "shape": 6
+        },
+        {
+          "pin": "12",
+          "pcb_net": "/LDO_EN",
+          "schematic_net": "/LDO_EN",
+          "canonical_center_mm": [
+            1.3,
+            0.5
+          ],
+          "effective_copper_bbox_mm": [
+            0.95,
+            0.35,
+            1.65,
+            0.65
+          ],
+          "copper_area_mm2": 0.21000000000000002,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.7,
+            0.3
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "13",
+          "pcb_net": "unconnected-(U2-PA8-Pad13)",
+          "schematic_net": "unconnected-(U2-PA8-Pad13)",
+          "canonical_center_mm": [
+            1.3,
+            0.0
+          ],
+          "effective_copper_bbox_mm": [
+            0.95,
+            -0.15,
+            1.65,
+            0.15
+          ],
+          "copper_area_mm2": 0.21,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.7,
+            0.3
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "14",
+          "pcb_net": "/UART_TX",
+          "schematic_net": "/UART_TX",
+          "canonical_center_mm": [
+            1.3,
+            -0.5
+          ],
+          "effective_copper_bbox_mm": [
+            0.95,
+            -0.65,
+            1.65,
+            -0.35
+          ],
+          "copper_area_mm2": 0.21000000000000002,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.7,
+            0.3
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "15",
+          "pcb_net": "/UART_RX",
+          "schematic_net": "/UART_RX",
+          "canonical_center_mm": [
+            1.475,
+            -1.0
+          ],
+          "effective_copper_bbox_mm": [
+            1.15,
+            -1.15,
+            1.65,
+            -0.85
+          ],
+          "copper_area_mm2": 0.13874999999999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.35,
+            0.3
+          ],
+          "shape": 6
+        },
+        {
+          "pin": "16",
+          "pcb_net": "/SWDIO",
+          "schematic_net": "/SWDIO",
+          "canonical_center_mm": [
+            1.0,
+            -1.475
+          ],
+          "effective_copper_bbox_mm": [
+            0.85,
+            -1.65,
+            1.15,
+            -1.15
+          ],
+          "copper_area_mm2": 0.13874999999999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.3,
+            0.35
+          ],
+          "shape": 6
+        },
+        {
+          "pin": "17",
+          "pcb_net": "/SWCLK",
+          "schematic_net": "/SWCLK",
+          "canonical_center_mm": [
+            0.5,
+            -1.3
+          ],
+          "effective_copper_bbox_mm": [
+            0.35,
+            -1.65,
+            0.65,
+            -0.95
+          ],
+          "copper_area_mm2": 0.21000000000000002,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.3,
+            0.7
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "18",
+          "pcb_net": "/SCL",
+          "schematic_net": "/SCL",
+          "canonical_center_mm": [
+            0.0,
+            -1.3
+          ],
+          "effective_copper_bbox_mm": [
+            -0.15,
+            -1.65,
+            0.15,
+            -0.95
+          ],
+          "copper_area_mm2": 0.21,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.3,
+            0.7
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "19",
+          "pcb_net": "/SDA",
+          "schematic_net": "/SDA",
+          "canonical_center_mm": [
+            -0.5,
+            -1.3
+          ],
+          "effective_copper_bbox_mm": [
+            -0.65,
+            -1.65,
+            -0.35,
+            -0.95
+          ],
+          "copper_area_mm2": 0.21000000000000002,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.3,
+            0.7
+          ],
+          "shape": 1
+        },
+        {
+          "pin": "20",
+          "pcb_net": "unconnected-(U2-PC14-Pad20)",
+          "schematic_net": "unconnected-(U2-PC14-Pad20)",
+          "canonical_center_mm": [
+            -1.0,
+            -1.475
+          ],
+          "effective_copper_bbox_mm": [
+            -1.15,
+            -1.65,
+            -0.85,
+            -1.15
+          ],
+          "copper_area_mm2": 0.13874999999999996,
+          "mask": true,
+          "paste": true,
+          "anchor_size_mm": [
+            0.3,
+            0.35
+          ],
+          "shape": 6
+        }
+      ],
+      "metal_envelope": [
+        {
+          "pin": "1",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.036000000000000004
+        },
+        {
+          "pin": "2",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999995
+        },
+        {
+          "pin": "3",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999998
+        },
+        {
+          "pin": "4",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999995
+        },
+        {
+          "pin": "5",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.036000000000000004
+        },
+        {
+          "pin": "6",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.036000000000000004
+        },
+        {
+          "pin": "7",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999995
+        },
+        {
+          "pin": "8",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999998
+        },
+        {
+          "pin": "9",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999995
+        },
+        {
+          "pin": "10",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.036000000000000004
+        },
+        {
+          "pin": "11",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.036000000000000004
+        },
+        {
+          "pin": "12",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999995
+        },
+        {
+          "pin": "13",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999998
+        },
+        {
+          "pin": "14",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999995
+        },
+        {
+          "pin": "15",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.036000000000000004
+        },
+        {
+          "pin": "16",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.036000000000000004
+        },
+        {
+          "pin": "17",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999995
+        },
+        {
+          "pin": "18",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999998
+        },
+        {
+          "pin": "19",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.07199999999999995
+        },
+        {
+          "pin": "20",
+          "maximum_metal_overlap_foreign_net": [],
+          "minimum_contact_area_mm2": 0.036000000000000004
+        }
+      ],
+      "metal_scope": "치수 한계에 따른 포락 검사. 실장 위치 오차·핀 위치 공차·땜납 번짐을 모두 합한 생산 공정 공차 검증은 아님.",
+      "library_pad_difference": [
+        {
+          "pin": "1",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "2",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "3",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "4",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "5",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "6",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "7",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "8",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "9",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "10",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "11",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "12",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "13",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "14",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "15",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "16",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "17",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "18",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "19",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        },
+        {
+          "pin": "20",
+          "copper_symmetric_difference_mm2": 0.0,
+          "layer_set_equal": true
+        }
+      ],
+      "library_warning_cause": {
+        "board_graphics": 10,
+        "library_graphics": 17,
+        "difference": "보드에는 라이브러리의 실크 그래픽 7개가 없음. 패드 20개 실제 구리 대칭 차이 면적은 모두 0. 마스크/페이스트 층 설정 일치."
+      },
+      "notes": [
+        "UFQFPN20 A0A5, 3×3 mm, 0.5 mm 피치. 중앙 EP 없음.",
+        "코너 8개는 custom polygon이며 앵커 0.35×0.30과 실제 구리 0.50×0.30을 혼동하지 않음.",
+        "핀14/15의 PA11[PA9]/PA12[PA10] 리맵 조건은 펌웨어 사항이며 물리 핀 배열 오류 아님."
+      ],
+      "sources": [
+        {
+          "url": "https://www.st.com/resource/en/datasheet/stm32c011f6.pdf",
+          "revision": "DS13866 Rev 5 (2026-02)",
+          "pages": [
+            28,
+            29,
+            30,
+            89,
+            90,
+            91,
+            93
+          ],
+          "checked": "공식 웹 PDF 텍스트·표·랜드 도면 치수 재확인"
+        }
+      ],
+      "visual_verification": {
+        "completed": false,
+        "reason": "공식 PDF/이미지 직접 다운로드는 제한시간 내 0바이트, 웹 스크린샷 도구는 이미지 픽셀 없이 텍스트 참조만 반환. 현재 수치·핀맵 대조는 완료했으나 도면 픽셀 직접 재확인 공백은 남음."
+      },
+      "mask_paste_overrides": {
+        "footprint": {
+          "GetLocalSolderMaskMargin": null,
+          "GetLocalSolderPasteMargin": null,
+          "GetLocalSolderPasteMarginRatio": null
+        },
+        "pads": {
+          "1": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "2": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "3": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "4": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "5": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "6": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "7": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "8": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "9": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "10": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "11": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "12": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "13": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "14": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "15": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "16": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "17": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "18": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "19": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          },
+          "20": {
+            "GetLocalSolderMaskMargin": null,
+            "GetLocalSolderPasteMargin": null,
+            "GetLocalSolderPasteMarginRatio": null
+          }
+        }
+      }
+    }
+  ],
+  "source_unchanged": true
+}

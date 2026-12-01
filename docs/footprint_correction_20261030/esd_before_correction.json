@@ -1,0 +1,96 @@
+{
+  "ok": false,
+  "board_sha256": "d8ab57b499b6bec9f0e7d4ffc6dcf7341c4ac6b95dc3e1944c301da4cf5201eb",
+  "checked_paths": 3,
+  "required_paths": 3,
+  "error_count": 1,
+  "checks": {
+    "D6.1": {
+      "net": "/SWDIO",
+      "source": "J7.1",
+      "target": "U2.16",
+      "normal": {
+        "source_found": true,
+        "source_reaches_IC": true,
+        "source_reaches_vias": [
+          "5f17de3d-aede-4855-b5be-18ae5acf4a9d",
+          "a855db34-2e7b-4ecc-a2be-9db1fc7525f6"
+        ],
+        "source_via_count": 2,
+        "connected_item_count": 19
+      },
+      "without_TVS_signal_pad_copper": {
+        "source_found": true,
+        "source_reaches_IC": false,
+        "source_reaches_vias": [],
+        "source_via_count": 0,
+        "connected_item_count": 2
+      },
+      "TVS_landing_is_required_for_IC_path": true,
+      "no_via_before_TVS": true,
+      "no_via_before_TVS_required": true,
+      "entry_via_policy": "none"
+    },
+    "D7.1": {
+      "net": "/SWCLK",
+      "source": "J8.1",
+      "target": "U2.17",
+      "normal": {
+        "source_found": true,
+        "source_reaches_IC": true,
+        "source_reaches_vias": [
+          "41807256-542f-4e11-af12-f879e81dd8d3",
+          "91840650-4d9d-4f4e-8848-1688b00d7766"
+        ],
+        "source_via_count": 2,
+        "connected_item_count": 17
+      },
+      "without_TVS_signal_pad_copper": {
+        "source_found": true,
+        "source_reaches_IC": false,
+        "source_reaches_vias": [],
+        "source_via_count": 0,
+        "connected_item_count": 2
+      },
+      "TVS_landing_is_required_for_IC_path": true,
+      "no_via_before_TVS": true,
+      "no_via_before_TVS_required": true,
+      "entry_via_policy": "none"
+    },
+    "D8.1": {
+      "net": "/NRST",
+      "source": "J9.1",
+      "target": "U2.4",
+      "normal": {
+        "source_found": true,
+        "source_reaches_IC": true,
+        "source_reaches_vias": [
+          "14293515-030e-40be-aa53-bf1b8f4e4967"
+        ],
+        "source_via_count": 1,
+        "connected_item_count": 22
+      },
+      "without_TVS_signal_pad_copper": {
+        "source_found": true,
+        "source_reaches_IC": true,
+        "source_reaches_vias": [
+          "14293515-030e-40be-aa53-bf1b8f4e4967"
+        ],
+        "source_via_count": 1,
+        "connected_item_count": 21
+      },
+      "TVS_landing_is_required_for_IC_path": false,
+      "no_via_before_TVS": false,
+      "no_via_before_TVS_required": false,
+      "entry_via_policy": "allowed: D8 is on B.Cu"
+    }
+  },
+  "errors": [
+    {
+      "code": "ESD_TVS_PAD_BYPASS",
+      "message": "J9.1 reaches U2.4 without D8.1 copper",
+      "TVS_signal_pad": "D8.1"
+    }
+  ],
+  "method": "Native copper connectivity with only the TVS signal-pad object omitted on scratch boards; no transient ESD simulation."
+}

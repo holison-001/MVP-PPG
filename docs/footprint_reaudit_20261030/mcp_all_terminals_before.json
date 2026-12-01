@@ -1,0 +1,254 @@
+{
+  "time_kst": "2026-10-30T20:33:00",
+  "pcb_sha256": "d08114116627216c4faf02b03e067e9aa3ccc1bb5c4b4610bc459989487d2610",
+  "source": "Microchip DS20005122C pp.12,29–31, C04-123/C04-2123 Rev E",
+  "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1703-Data-Sheet-DS20005122.pdf",
+  "source_pdf_path": "C:\\Users\\LAPTOP\\AppData\\Local\\Temp\\ppg_ldo_candidates_20261029\\mcp1703a_C.pdf",
+  "source_pdf_sha256": "6fdfc2f20167c7292c92c9c4c8003fd4d8615e0f2f90e224e1e10dce6ed65b5f",
+  "visual_pages_reviewed": [
+    12,
+    29,
+    30,
+    31
+  ],
+  "method": "각 부품의 바닥면 미러/회전을 적용한 실제 금속 최대 포락선을 모든 동일면 패드·배선·비아·푸어와 교차 검사. NC 5개를 포함한 단자 8개와 EP 전체. 최소 단자 모형은 안쪽 반원단을 포함하며 외곽 포락선은 제조사 독립 최대 공차를 겹친 보수적 범위이다.",
+  "limitations": [
+    "부품 실장 위치 오차·납땜 페이스트 번짐·실물 단락은 포함하지 않음",
+    "제조사 타이바의 구체적 치수는 제시되지 않아 별도 금속 포락선으로 모델링하지 않음",
+    "최대 단자 길이와 최대 EP가 동시에 실현된다는 의미가 아니며 제조사의 K>=0.20 조건을 별도로 기록함"
+  ],
+  "components": {
+    "U4": {
+      "value": "MCP1703A-5002E/MC",
+      "side": "B.Cu",
+      "rotation_deg": 180.0,
+      "terminals": [
+        {
+          "pin": "1",
+          "net": "5V_LED",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466448,
+          "minimum_model_contact_fraction": 1.0000000000000113,
+          "pad_world_center_mm": [
+            19.9,
+            20.74
+          ]
+        },
+        {
+          "pin": "2",
+          "net": "unconnected-(U4-NC-Pad2)",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466448,
+          "minimum_model_contact_fraction": 1.0000000000000113,
+          "pad_world_center_mm": [
+            19.9,
+            21.24
+          ]
+        },
+        {
+          "pin": "3",
+          "net": "unconnected-(U4-NC-Pad3)",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466448,
+          "minimum_model_contact_fraction": 1.0000000000000113,
+          "pad_world_center_mm": [
+            19.9,
+            21.74
+          ]
+        },
+        {
+          "pin": "4",
+          "net": "GND",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466448,
+          "minimum_model_contact_fraction": 1.0000000000000113,
+          "pad_world_center_mm": [
+            19.9,
+            22.24
+          ]
+        },
+        {
+          "pin": "5",
+          "net": "unconnected-(U4-NC-Pad5)",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466453,
+          "minimum_model_contact_fraction": 1.0000000000000122,
+          "pad_world_center_mm": [
+            16.9,
+            22.24
+          ]
+        },
+        {
+          "pin": "6",
+          "net": "unconnected-(U4-NC-Pad6)",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466453,
+          "minimum_model_contact_fraction": 1.0000000000000122,
+          "pad_world_center_mm": [
+            16.9,
+            21.74
+          ]
+        },
+        {
+          "pin": "7",
+          "net": "unconnected-(U4-NC-Pad7)",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466453,
+          "minimum_model_contact_fraction": 1.0000000000000122,
+          "pad_world_center_mm": [
+            16.9,
+            21.24
+          ]
+        },
+        {
+          "pin": "8",
+          "net": "12V",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466453,
+          "minimum_model_contact_fraction": 1.0000000000000122,
+          "pad_world_center_mm": [
+            16.9,
+            20.74
+          ]
+        },
+        {
+          "pin": "9",
+          "net": "GND",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 1.9500000000000002,
+          "minimum_contact_area_mm2": 1.9499999999999957,
+          "minimum_model_contact_fraction": 0.9999999999999977,
+          "pad_world_center_mm": [
+            18.4,
+            21.49
+          ]
+        }
+      ]
+    },
+    "U5": {
+      "value": "MCP1703A-3302E/MC",
+      "side": "B.Cu",
+      "rotation_deg": -135.0,
+      "terminals": [
+        {
+          "pin": "1",
+          "net": "3V3",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466366,
+          "minimum_model_contact_fraction": 0.9999999999999967,
+          "pad_world_center_mm": [
+            23.58033,
+            19.45901
+          ]
+        },
+        {
+          "pin": "2",
+          "net": "unconnected-(U5-NC-Pad2)",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.055706386254663745,
+          "minimum_model_contact_fraction": 0.9999999999999981,
+          "pad_world_center_mm": [
+            23.933883,
+            19.812563
+          ]
+        },
+        {
+          "pin": "3",
+          "net": "unconnected-(U5-NC-Pad3)",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.055706386254663745,
+          "minimum_model_contact_fraction": 0.9999999999999981,
+          "pad_world_center_mm": [
+            24.287437,
+            20.166117
+          ]
+        },
+        {
+          "pin": "4",
+          "net": "GND",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466362,
+          "minimum_model_contact_fraction": 0.9999999999999959,
+          "pad_world_center_mm": [
+            24.64099,
+            20.51967
+          ]
+        },
+        {
+          "pin": "5",
+          "net": "unconnected-(U5-NC-Pad5)",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466368,
+          "minimum_model_contact_fraction": 0.999999999999997,
+          "pad_world_center_mm": [
+            22.51967,
+            22.64099
+          ]
+        },
+        {
+          "pin": "6",
+          "net": "unconnected-(U5-NC-Pad6)",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466377,
+          "minimum_model_contact_fraction": 0.9999999999999987,
+          "pad_world_center_mm": [
+            22.166117,
+            22.287437
+          ]
+        },
+        {
+          "pin": "7",
+          "net": "unconnected-(U5-NC-Pad7)",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466378,
+          "minimum_model_contact_fraction": 0.9999999999999988,
+          "pad_world_center_mm": [
+            21.812563,
+            21.933883
+          ]
+        },
+        {
+          "pin": "8",
+          "net": "5V_LED",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 0.05570638625466385,
+          "minimum_contact_area_mm2": 0.05570638625466365,
+          "minimum_model_contact_fraction": 0.9999999999999963,
+          "pad_world_center_mm": [
+            21.45901,
+            21.58033
+          ]
+        },
+        {
+          "pin": "9",
+          "net": "GND",
+          "max_metal_other_net_overlap": [],
+          "minimum_model_area_mm2": 1.9500000000000002,
+          "minimum_contact_area_mm2": 1.9500000000000064,
+          "minimum_model_contact_fraction": 1.000000000000003,
+          "pad_world_center_mm": [
+            23.05,
+            21.05
+          ]
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "ok": true
+}

@@ -1,0 +1,2137 @@
+{
+  "source": "C:\\WORK\\모두의창업\\2라운드\\귀장착부\\2차_260914\\PPG_PCB_v0.8\\kicad\\ppg_pcb_v08.kicad_pcb",
+  "sha256": "d08114116627216c4faf02b03e067e9aa3ccc1bb5c4b4610bc459989487d2610",
+  "footprints": [
+    {
+      "ref": "C1",
+      "value": "10 µF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "side": "B.Cu",
+      "angle_deg": 0.0,
+      "fields": {
+        "Reference": "C1",
+        "Value": "10 µF",
+        "Datasheet": "",
+        "Description": "VLED bulk / LDO1 output",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": "",
+        "Voltage": "6.3 V",
+        "Dielectric": "X5R"
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "5V_LED",
+          "size_mm": [
+            0.56,
+            0.62
+          ],
+          "position_mm": [
+            20.62,
+            18.5
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.14,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.56,
+            0.62
+          ],
+          "position_mm": [
+            21.58,
+            18.5
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.14,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    },
+    {
+      "ref": "C11",
+      "value": "100 nF",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 180.0,
+      "fields": {
+        "Reference": "C11",
+        "Value": "100 nF",
+        "Datasheet": "",
+        "Description": "U2 VDD bypass",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            19.165,
+            19.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            18.475,
+            19.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "3V3",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            19.14,
+            19.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            18.5,
+            19.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "C12",
+      "value": "1 µF",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 180.0,
+      "fields": {
+        "Reference": "C12",
+        "Value": "1 µF",
+        "Datasheet": "",
+        "Description": "U2 VDD bulk",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": "",
+        "Voltage": "6.3 V"
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            18.145,
+            11.6
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            17.455,
+            11.6
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "3V3",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            18.12,
+            11.6
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            17.48,
+            11.6
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "C13",
+      "value": "1 µF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "side": "B.Cu",
+      "angle_deg": 0.0,
+      "fields": {
+        "Reference": "C13",
+        "Value": "1 µF",
+        "Datasheet": "",
+        "Description": "LDO1 input",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": "",
+        "Voltage": "25 V",
+        "Dielectric": "X7R"
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "12V",
+          "size_mm": [
+            0.56,
+            0.62
+          ],
+          "position_mm": [
+            16.69,
+            19.75
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.14,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.56,
+            0.62
+          ],
+          "position_mm": [
+            17.65,
+            19.75
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.14,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    },
+    {
+      "ref": "C14",
+      "value": "1 µF",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 45.0,
+      "fields": {
+        "Reference": "C14",
+        "Value": "1 µF",
+        "Datasheet": "",
+        "Description": "LDO2 output",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": "",
+        "Voltage": "6.3 V"
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            22.231048,
+            19.593952
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            22.718952,
+            19.106048
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "3V3",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            22.248726,
+            19.576274
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            22.701274,
+            19.123726
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "C15",
+      "value": "100 nF",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 0.0,
+      "fields": {
+        "Reference": "C15",
+        "Value": "100 nF",
+        "Datasheet": "",
+        "Description": "Additional 3V3 local bypass at former D6 position; MLCC 100nF, 16V, X7R, +/-10%, metric 0603 (0.6 x 0.3 mm); generic MPN pending",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": "",
+        "Voltage": "16 V",
+        "Dielectric": "X7R"
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            19.925,
+            19.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            20.615,
+            19.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "3V3",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            19.95,
+            19.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            20.59,
+            19.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "C16",
+      "value": "100 nF",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 180.0,
+      "fields": {
+        "Reference": "C16",
+        "Value": "100 nF",
+        "Datasheet": "",
+        "Description": "Additional 3V3 local bypass at former D7 position; MLCC 100nF, 16V, X7R, +/-10%, metric 0603 (0.6 x 0.3 mm); generic MPN pending",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": "",
+        "Voltage": "16 V",
+        "Dielectric": "X7R"
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            24.645,
+            16.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            23.955,
+            16.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "3V3",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            24.62,
+            16.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            23.98,
+            16.4
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "C17",
+      "value": "100 nF",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 90.0,
+      "fields": {
+        "Reference": "C17",
+        "Value": "100 nF",
+        "Datasheet": "",
+        "Description": "U2 VDD bypass",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            21.35,
+            20.045
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            21.35,
+            19.355
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "5V_LED",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            21.35,
+            20.02
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            21.35,
+            19.38
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "C4",
+      "value": "1 µF",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 0.0,
+      "fields": {
+        "Reference": "C4",
+        "Value": "1 µF",
+        "Datasheet": "",
+        "Description": "U1 VLDO bypass",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": "",
+        "Voltage": "6.3 V"
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            20.055,
+            15.1
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            20.745,
+            15.1
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "/VLDO",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            20.08,
+            15.1
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            20.72,
+            15.1
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "C5",
+      "value": "1 µF",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 180.0,
+      "fields": {
+        "Reference": "C5",
+        "Value": "1 µF",
+        "Datasheet": "",
+        "Description": "U1 VREF bypass",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": "",
+        "Voltage": "6.3 V"
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            21.545,
+            16.2
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            20.855,
+            16.2
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "/VREF",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            21.52,
+            16.2
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            20.88,
+            16.2
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "C6",
+      "value": "100 nF",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 45.0,
+      "fields": {
+        "Reference": "C6",
+        "Value": "100 nF",
+        "Datasheet": "",
+        "Description": "U3 VCC bypass",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            20.556048,
+            13.343952
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            21.043952,
+            12.856048
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "3V3",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            20.573726,
+            13.326274
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            21.026274,
+            12.873726
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "C7",
+      "value": "100 nF",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 90.0,
+      "fields": {
+        "Reference": "C7",
+        "Value": "100 nF",
+        "Datasheet": "",
+        "Description": "U6 VCC bypass",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            20.025,
+            12.675
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            20.025,
+            11.985
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "3V3",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            20.025,
+            12.65
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            20.025,
+            12.01
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "D1",
+      "value": "SPHV15-01ETG",
+      "footprint": "SleepBud:TVS_SOD882_1x0.6",
+      "side": "B.Cu",
+      "angle_deg": 0.0,
+      "fields": {
+        "Reference": "D1",
+        "Value": "SPHV15-01ETG",
+        "Datasheet": "https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_array_sphv_datasheet.pdf?assetguid=4bdc7e09-5dd4-4010-a86a-0008bb6e228c",
+        "Description": "Littelfuse 15 V unidirectional input ESD TVS; K=1, A=2; 1.0x0.6 mm; transient residual at U4 VIN requires validation",
+        "MPN": "SPHV15-01ETG",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "/12V_IN",
+          "size_mm": [
+            0.325,
+            0.65
+          ],
+          "position_mm": [
+            20.775,
+            11.2
+          ],
+          "shape": 1,
+          "roundrect_radius_mm": 0.08125,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.325,
+            0.65
+          ],
+          "position_mm": [
+            21.425,
+            11.2
+          ],
+          "shape": 1,
+          "roundrect_radius_mm": 0.08125,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    },
+    {
+      "ref": "D6",
+      "value": "ESD351DPYR",
+      "footprint": "SleepBud:TI_DPY0002A_1x0.6",
+      "side": "F.Cu",
+      "angle_deg": 0.0,
+      "fields": {
+        "Reference": "D6",
+        "Value": "ESD351DPYR",
+        "Datasheet": "https://www.ti.com/lit/ds/symlink/esd351.pdf",
+        "Description": "TI unidirectional low-capacitance ESD TVS for SWDIO; K/IO=1, A/GND=2; VRWM 3.6 V, Ctyp 1.8 pF; DFN1006",
+        "MPN": "ESD351DPYR",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "/SWDIO",
+          "size_mm": [
+            0.3,
+            0.5
+          ],
+          "position_mm": [
+            19.3,
+            21.1
+          ],
+          "shape": 1,
+          "roundrect_radius_mm": 0.075,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.3,
+            0.5
+          ],
+          "position_mm": [
+            20.0,
+            21.1
+          ],
+          "shape": 1,
+          "roundrect_radius_mm": 0.075,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    },
+    {
+      "ref": "D7",
+      "value": "ESD351DPYR",
+      "footprint": "SleepBud:TI_DPY0002A_1x0.6",
+      "side": "F.Cu",
+      "angle_deg": 180.0,
+      "fields": {
+        "Reference": "D7",
+        "Value": "ESD351DPYR",
+        "Datasheet": "https://www.ti.com/lit/ds/symlink/esd351.pdf",
+        "Description": "TI unidirectional low-capacitance ESD TVS for SWCLK; K/IO=1, A/GND=2; VRWM 3.6 V, Ctyp 1.8 pF; DFN1006",
+        "MPN": "ESD351DPYR",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "/SWCLK",
+          "size_mm": [
+            0.3,
+            0.5
+          ],
+          "position_mm": [
+            21.649999,
+            21.0
+          ],
+          "shape": 1,
+          "roundrect_radius_mm": 0.075,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.3,
+            0.5
+          ],
+          "position_mm": [
+            20.950001,
+            21.0
+          ],
+          "shape": 1,
+          "roundrect_radius_mm": 0.075,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    },
+    {
+      "ref": "D8",
+      "value": "ESD351DPYR",
+      "footprint": "SleepBud:TI_DPY0002A_1x0.6",
+      "side": "B.Cu",
+      "angle_deg": 90.0,
+      "fields": {
+        "Reference": "D8",
+        "Value": "ESD351DPYR",
+        "Datasheet": "https://www.ti.com/lit/ds/symlink/esd351.pdf",
+        "Description": "TI unidirectional low-capacitance ESD TVS for NRST; K/IO=1, A/GND=2; VRWM 3.6 V, Ctyp 1.8 pF; DFN1006",
+        "MPN": "ESD351DPYR",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "/NRST",
+          "size_mm": [
+            0.3,
+            0.5
+          ],
+          "position_mm": [
+            15.77,
+            19.25
+          ],
+          "shape": 1,
+          "roundrect_radius_mm": 0.075,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "GND",
+          "size_mm": [
+            0.3,
+            0.5
+          ],
+          "position_mm": [
+            15.77,
+            18.55
+          ],
+          "shape": 1,
+          "roundrect_radius_mm": 0.075,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    },
+    {
+      "ref": "FB1",
+      "value": "BLM15PX601SN1D",
+      "footprint": "Inductor_SMD:L_0402_1005Metric",
+      "side": "B.Cu",
+      "angle_deg": -45.0,
+      "fields": {
+        "Reference": "FB1",
+        "Value": "BLM15PX601SN1D",
+        "Datasheet": "https://www.murata.com/en-us/products/productdetail?partno=BLM15PX601SN1%23",
+        "Description": "Murata ferrite bead 600 ohm at 100 MHz, 0.9 A at 85C, DCR 0.23 ohm max; metric 1005; C13 remains on filtered side",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "BLM15PX601SN1D",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "/12V_IN",
+          "size_mm": [
+            0.59,
+            0.64
+          ],
+          "position_mm": [
+            14.757054,
+            19.907053
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1475,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "12V",
+          "size_mm": [
+            0.59,
+            0.64
+          ],
+          "position_mm": [
+            15.442946,
+            20.592947
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1475,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    },
+    {
+      "ref": "R1",
+      "value": "4.7 kΩ",
+      "footprint": "Resistor_SMD:R_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 0.0,
+      "fields": {
+        "Reference": "R1",
+        "Value": "4.7 kΩ",
+        "Datasheet": "",
+        "Description": "I2C SDA pull-up",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            20.855,
+            17.6
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            21.545,
+            17.6
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "/SDA",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            20.88,
+            17.6
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "3V3",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            21.52,
+            17.6
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "R2",
+      "value": "4.7 kΩ",
+      "footprint": "Resistor_SMD:R_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 0.0,
+      "fields": {
+        "Reference": "R2",
+        "Value": "4.7 kΩ",
+        "Datasheet": "",
+        "Description": "I2C SCL pull-up",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            20.855,
+            16.9
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            21.545,
+            16.9
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "/SCL",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            20.88,
+            16.9
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "3V3",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            21.52,
+            16.9
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "R3",
+      "value": "120 Ω",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "side": "B.Cu",
+      "angle_deg": 90.0,
+      "fields": {
+        "Reference": "R3",
+        "Value": "120 Ω",
+        "Datasheet": "${KIPRJMOD}/../datasheet/pdf/Vishay_CRCW-HP_e3.pdf",
+        "Description": "RS-422 receive termination across cable RXP/RXN at U6; 120 ohm +/-1%, 0402, 0.2 W high-pulse series; cable-side of R7/R8; prototype pulse performance requires validation",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "CRCW0402120RFKEDHP",
+        "Manufacturer": "Vishay",
+        "Tolerance": "1%"
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RXP",
+          "size_mm": [
+            0.54,
+            0.64
+          ],
+          "position_mm": [
+            14.2,
+            17.31
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.135,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "/RXN",
+          "size_mm": [
+            0.54,
+            0.64
+          ],
+          "position_mm": [
+            14.2,
+            16.29
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.135,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    },
+    {
+      "ref": "R4",
+      "value": "10 kΩ",
+      "footprint": "Resistor_SMD:R_0201_0603Metric",
+      "side": "B.Cu",
+      "angle_deg": 180.0,
+      "fields": {
+        "Reference": "R4",
+        "Value": "10 kΩ",
+        "Datasheet": "",
+        "Description": "UART_TX idle-state pull-up to 3V3, 10 kohm +/-5%, 0201; max static loss 1.21 mW at 3.465 V; keeps U3 DI high during MCU reset; MPN pending",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "",
+        "Manufacturer": ""
+      },
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            22.945,
+            16.9
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "",
+          "net": "",
+          "size_mm": [
+            0.318,
+            0.36
+          ],
+          "position_mm": [
+            22.255,
+            16.9
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.0795,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": false,
+          "mask": false,
+          "paste": true
+        },
+        {
+          "number": "1",
+          "net": "/UART_TX",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            22.92,
+            16.9
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        },
+        {
+          "number": "2",
+          "net": "3V3",
+          "size_mm": [
+            0.46,
+            0.4
+          ],
+          "position_mm": [
+            22.28,
+            16.9
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.1,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": false
+        }
+      ]
+    },
+    {
+      "ref": "R5",
+      "value": "22 Ω",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "side": "B.Cu",
+      "angle_deg": 0.0,
+      "fields": {
+        "Reference": "R5",
+        "Value": "22 Ω",
+        "Datasheet": "${KIPRJMOD}/../datasheet/pdf/Vishay_CRCW-HP_e3.pdf",
+        "Description": "RS-422 IC-side series resistor, 22 ohm +/-5%, 0402, 0.2 W high-pulse series; prototype surge/ESD performance requires validation",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "CRCW040222R0JNEDHP",
+        "Manufacturer": "Vishay"
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "/TXP_DRV",
+          "size_mm": [
+            0.54,
+            0.64
+          ],
+          "position_mm": [
+            24.590001,
+            17.3
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.135,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "/TXP",
+          "size_mm": [
+            0.54,
+            0.64
+          ],
+          "position_mm": [
+            25.609999,
+            17.3
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.135,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    },
+    {
+      "ref": "R6",
+      "value": "22 Ω",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "side": "B.Cu",
+      "angle_deg": 0.0,
+      "fields": {
+        "Reference": "R6",
+        "Value": "22 Ω",
+        "Datasheet": "${KIPRJMOD}/../datasheet/pdf/Vishay_CRCW-HP_e3.pdf",
+        "Description": "RS-422 IC-side series resistor, 22 ohm +/-5%, 0402, 0.2 W high-pulse series; prototype surge/ESD performance requires validation",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "CRCW040222R0JNEDHP",
+        "Manufacturer": "Vishay"
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "/TXN_DRV",
+          "size_mm": [
+            0.54,
+            0.64
+          ],
+          "position_mm": [
+            22.690001,
+            18.1
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.135,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "/TXN",
+          "size_mm": [
+            0.54,
+            0.64
+          ],
+          "position_mm": [
+            23.709999,
+            18.1
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.135,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    },
+    {
+      "ref": "R7",
+      "value": "22 Ω",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "side": "B.Cu",
+      "angle_deg": 180.0,
+      "fields": {
+        "Reference": "R7",
+        "Value": "22 Ω",
+        "Datasheet": "${KIPRJMOD}/../datasheet/pdf/Vishay_CRCW-HP_e3.pdf",
+        "Description": "RS-422 IC-side series resistor, 22 ohm +/-5%, 0402, 0.2 W high-pulse series; prototype surge/ESD performance requires validation",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "CRCW040222R0JNEDHP",
+        "Manufacturer": "Vishay"
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RXP_RCV",
+          "size_mm": [
+            0.54,
+            0.64
+          ],
+          "position_mm": [
+            16.11,
+            17.3
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.135,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "/RXP",
+          "size_mm": [
+            0.54,
+            0.64
+          ],
+          "position_mm": [
+            15.09,
+            17.3
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.135,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    },
+    {
+      "ref": "R8",
+      "value": "22 Ω",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "side": "B.Cu",
+      "angle_deg": 180.0,
+      "fields": {
+        "Reference": "R8",
+        "Value": "22 Ω",
+        "Datasheet": "${KIPRJMOD}/../datasheet/pdf/Vishay_CRCW-HP_e3.pdf",
+        "Description": "RS-422 IC-side series resistor, 22 ohm +/-5%, 0402, 0.2 W high-pulse series; prototype surge/ESD performance requires validation",
+        "KiLib_Generator": "SMD_2terminal_chip_molded",
+        "MPN": "CRCW040222R0JNEDHP",
+        "Manufacturer": "Vishay"
+      },
+      "pads": [
+        {
+          "number": "1",
+          "net": "/RXN_RCV",
+          "size_mm": [
+            0.54,
+            0.64
+          ],
+          "position_mm": [
+            16.11,
+            16.3
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.135,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        },
+        {
+          "number": "2",
+          "net": "/RXN",
+          "size_mm": [
+            0.54,
+            0.64
+          ],
+          "position_mm": [
+            15.09,
+            16.3
+          ],
+          "shape": 4,
+          "roundrect_radius_mm": 0.135,
+          "mask_expansion_mm": 0.0,
+          "paste_margin_mm": [
+            0.0,
+            0.0
+          ],
+          "copper": true,
+          "mask": true,
+          "paste": true
+        }
+      ]
+    }
+  ]
+}
